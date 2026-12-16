@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "2.0",
   "language": "en",
   "notice": "Independent study aid, not IAM-endorsed training or official exam questions. Examples are fictional; no employer production procedures are implied. Read the current official syllabus and recommended references.",
   "sources": [
@@ -185,6 +185,78 @@
           "example": "A fleet reserve increases cost but supports readiness when multiple assets undergo maintenance simultaneously.",
           "trap": "Reducing OPEX while increasing unplanned downtime can destroy value.",
           "level": "Core"
+        },
+        {
+          "id": "M1-D01",
+          "topic": "1.01",
+          "title": "Tracing strategy into operational controls",
+          "theory": "Build a traceability matrix rather than merely repeating an organizational goal. Begin with the required outcome, its stakeholder and measurement boundary. Identify the asset capability that enables it, the associated service standard, risks and accountable owner. Translate the policy commitment into strategic choices: which capability to preserve, expand, replace or outsource. Translate the choice into an asset plan with scope, budget, deliverables and review date, then into work instructions. Reverse the chain when actual performance deviates: test whether execution, the plan, strategic assumptions or the goal itself needs adjustment. Horizontal alignment is essential when finance, procurement and operations use different time horizons. Record approved exceptions and who accepts risk.",
+          "example": "A fictional response service sets a 95% readiness target for 120 breathing sets. The required minimum is 114 ready units. If 111 are ready, the gap is three, not nine. Trace the gap to test capacity, parts delays or failed units, then fund the intervention most likely to close it without reducing assurance.",
+          "trap": "A completed activity is an output; the readiness it delivers is an outcome. A green task dashboard does not prove that the service objective has been achieved.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D02",
+          "topic": "1.02",
+          "title": "Asset management system, capability and maturity",
+          "theory": "Distinguish the physical equipment, the discipline coordinating its use, the governance system governing decisions, and the technology recording transactions. A software deployment can help the system without proving its effectiveness. ISO 55000:2024 provides concepts and vocabulary; ISO 55001:2024 specifies management system requirements; ISO 55002 provides guidance. Study the current edition rather than assuming old PAS 55 or 2014 terminology is identical. ISO/TC 251 highlights decision-making and value, SAMP, information and knowledge, lifecycle operations and predictive action in the 2024 revision. The IAM Anatomy v4 uses a broader capability view; its ten-box model and older six-box model are conceptual frameworks, not ten mandatory ISO clauses. A maturity assessment measures demonstrated capability, while a conformity audit tests specified requirements. Use gaps to prioritize an improvement roadmap.",
+          "example": "A company purchases a CMMS and has a complete asset list, but lacks agreed investment criteria and accountability for rejected safety tests. It has improved information capability, not established effective governance. Sample decisions and observed outcomes before judging maturity.",
+          "trap": "ISO 55001 certification applies to a defined organizational system; IAM qualifications recognize individual knowledge. Neither guarantees the reliability of a particular asset.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D03",
+          "topic": "1.03",
+          "title": "Economics, service and total business impact",
+          "theory": "Construct an incremental comparison against a credible baseline. Separate direct financial flows, such as procurement, labour and energy, from monetizable business impacts such as lost production, and impacts better expressed in service or risk terms. A cost model is not a value model unless differences in delivered service are considered. For a common period, calculate purchase plus operating and renewal costs plus disposal less residual proceeds. Discount future cash flows when comparing time profiles. Identify uncertainty in usage, energy prices, failure rates and residuals. Use feasibility gates for non-negotiable safety, statutory and service obligations before ranking options. Record assumptions and avoid double counting lost revenue and lost contribution margin.",
+          "example": "Option A costs 40k plus 8k/year for five years; B costs 52k plus 5k/year. Undiscounted totals are 80k versus 77k. B is 3k cheaper, assuming equal service, no other costs and five-year horizon. Test whether B's proprietary parts create a continuity exposure.",
+          "trap": "Lowest initial price, lowest total cost and greatest whole-life value are three different conclusions.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D04",
+          "topic": "1.04",
+          "title": "Operating plans, maintenance and retirement",
+          "theory": "Start with the operating envelope: capacity, duty, environmental conditions, required availability and limits for safe operation. Identify operating tasks, preventive work, condition monitoring, corrective restoration and statutory inspections. Match tasks to failure behaviour and qualified resources, not just calendar habits. Forecast demand for tools, spares, staff and outage windows. Use actual operating hours, condition readings, failed tests and downtime to assess the plan. A controlled life-extension decision requires evidence that remaining capability meets requirements, with technical authorization and updated inspection arrangements. Retirement requires safe withdrawal, handling of hazards, disposal or transfer of records, and review of residual obligations. Ensure that physical withdrawal and system status changes are reconciled.",
+          "example": "A standby generator has few operating hours but can fail on demand. A run-hours service alone may miss dormant failure modes. Assess appropriate functional tests and manufacturer and regulatory requirements, record outcomes, and retain an authorized fallback during work.",
+          "trap": "A low number of breakdowns can reflect low use, missing reporting or hidden failures rather than effective maintenance.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D05",
+          "topic": "1.05",
+          "title": "Supplier selection and retained accountability",
+          "theory": "Distinguish outsourcing the activity from outsourcing accountability. Define what service and evidence the organization needs, including acceptance criteria, traceability, competence, turnaround and failure reporting. Use risk-based prequalification, evaluate both current capacity and continuity of support, and identify dependencies such as proprietary tooling. A low-price vendor can create long lead times, unavailable spares or knowledge lock-in. Specify arrangements for nonconforming deliveries, escalation, audit access where appropriate, data handover and exit. During operation, monitor accepted outcomes as well as turnaround. Retain the internal ability to interpret evidence and decide whether an asset can be relied upon. Review supplier performance against the original business need.",
+          "example": "A contractor performs 100 inspections on schedule but six records omit serial numbers. The organization must establish which items were affected, assess whether the evidence is adequate, and arrange correction or repeat verification before release where required.",
+          "trap": "A supplier invoice, completed work order or penalty payment is not evidence that an asset satisfies acceptance criteria.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D06",
+          "topic": "1.06",
+          "title": "Life-cycle stages and decision gates",
+          "theory": "Treat the lifecycle as a connected sequence of decisions rather than fixed age bands. At concept stage examine whether the service is necessary and whether a non-asset solution is possible. Design determines maintainability, compatibility, energy demand and future spare availability. Procurement commits specifications and commercial conditions. Installation and commissioning verify actual performance, configuration and operational preparedness. During use, monitor service and deterioration; decide whether to maintain, modify or renew using current evidence. Retirement addresses isolation, environmental obligations, transfer or disposal, and remaining contractual or financial consequences. Define approval gates at which evidence, risk and funding are reviewed. Capture lessons from each stage to improve future designs.",
+          "example": "A fleet replacement specification can require replaceable components, accessible diagnostic connections, spare support for a defined period and digital handover records. A more expensive design can be justified if it reduces future downtime or service risk.",
+          "trap": "Commissioning is not merely installation completion. An installed asset may not be ready to provide authorized service.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D07",
+          "topic": "1.07",
+          "title": "Risk ownership and decision boundaries",
+          "theory": "Write a risk scenario as cause, uncertain event and effect on a defined objective. Identify inherent exposure, existing controls and residual exposure. Assess likelihood in a stated time frame, severity across relevant impact categories and confidence in evidence. Distinguish exposure from criticality: criticality describes importance or consequence of loss, whereas risk also depends on uncertainty and controls. A register entry needs an accountable owner, treatment, deadline and escalation threshold. Treat mandatory legal requirements and approved intolerable risks as constraints, not bargaining points in a weighted score. Recognize opportunities and uncertainty that may improve value, such as changed demand or a new technology. Review risk when condition, duty, suppliers or external threats change.",
+          "example": "Two identical pumps have different service roles: one has a tested redundant unit and one is the sole supply. Their failure modes may match but system consequences and residual risk differ. Decide interventions from system function rather than asset model alone.",
+          "trap": "A 4×4 risk matrix score is a prioritization aid, not a calibrated probability or monetary loss.",
+          "level": "Core"
+        },
+        {
+          "id": "M1-D08",
+          "topic": "1.08",
+          "title": "Information requirements from decisions",
+          "theory": "Define a decision-to-data map: for each decision specify the required fields, accuracy, update interval, source, accountable owner and consequence of error. A replacement decision might need condition, age, duty, supportability, cost history and service consequence; a technician needs current task instructions, identity and access controls. Do not collect every possible attribute just because an EAM screen permits it. Use persistent identifiers, controlled reference values, validation and reconciliation. Define system requirements as measurable acceptance conditions, including response time, access, availability, interfaces and recovery. Confirm that records remain current after installation, transfer, repair and retirement. Information value depends on decision usefulness, not record volume.",
+          "example": "A register of 500 assets has 480 populated serial numbers, but 15 of those are duplicates. Completeness is 96%; the duplicate problem is a separate uniqueness or accuracy issue. Validate against physical evidence and authoritative records.",
+          "trap": "A mandatory field can be complete and still wrong. A dashboard cannot compensate for uncontrolled source data.",
+          "level": "Core"
         }
       ],
       "certificate": true,
@@ -203,7 +275,7 @@
         8,
         9
       ],
-      "questionCount": 35
+      "questionCount": 43
     },
     {
       "id": "M2",
@@ -253,6 +325,51 @@
           "example": "An AMP for a fleet includes annual tests, overhaul programmes, stock, replacement dates, approved resources and readiness KPIs.",
           "trap": "An unfunded list of desired projects is not a credible delivery plan.",
           "level": "Core"
+        },
+        {
+          "id": "M2-D01",
+          "topic": "2.01",
+          "title": "Context analysis and governance design",
+          "theory": "Make the scope explicit: services, asset classes, lifecycle activities, locations, outsourced processes and interfaces. An internal context review examines capability, organizational structure, skills, funding, asset condition and information. An external review covers changing demand, regulation, markets, technology, climate and community expectations. A stakeholder matrix records needs, influence, constraints and consultation method; not every preference is a binding requirement. Translate mandatory obligations into controls and other needs into decision criteria or service targets. Governance assigns who can approve expenditure, accept residual risk, change technical standards and escalate conflicts. Document interfaces outside scope rather than pretending they do not affect the service.",
+          "example": "A service outsources cylinder testing but depends on a sole laboratory. Its asset system scope should still address procurement, acceptance, continuity and evidence interfaces even though the laboratory is outside organizational control.",
+          "trap": "Scope is not the same as an inventory of everything owned; it defines the management-system boundaries and relevant interfaces.",
+          "level": "Core"
+        },
+        {
+          "id": "M2-D02",
+          "topic": "2.02",
+          "title": "Developing and evaluating an effective policy",
+          "theory": "A policy sets direction and decision principles, not the detailed work programme. Draft it from purpose, stakeholder expectations and material risks. A useful policy defines how the organization will balance value, performance, cost and uncertainty; comply with applicable obligations; govern decisions; and improve capability. Consult finance, technical teams, operations, safety and relevant external parties. Compare candidate approaches against corporate aims, feasibility and impacts. Leadership approves, communicates and provides resources. Evaluate whether managers actually use the policy in asset decisions, whether staff understand escalation and whether conflicting incentives undermine it. Revise when strategy or context changes. Keep version, owner, approval date and communication records.",
+          "example": "An approved policy says all renewal decisions will compare alternatives over a common service horizon. An audit samples five replacement decisions; four only compare purchase price. The policy is present but is not effectively implemented. Investigate criteria, training and approval controls.",
+          "trap": "Do not confuse an aspirational statement, a measurable objective and an implementation plan.",
+          "level": "Core"
+        },
+        {
+          "id": "M2-D03",
+          "topic": "2.03",
+          "title": "SAMP and asset-group strategy",
+          "theory": "Build a strategic asset management plan from a service and capability baseline. Define measurable objectives, assumptions about demand and condition, major strategic choices and how the organization will achieve them. A multi-year SAMP can combine interventions on assets with improvements to the management system: data quality, competence, funding and assurance. Develop differentiated strategies for asset groups based on criticality, degradation and service needs; a uniform replacement age is seldom sufficient. Record constraints, risk appetite, decision rules, governance and long-term resource implications. Link strategic choices to asset plans and monitor whether results support corporate objectives. ISO 55001:2024 explicitly addresses the SAMP; consult clause 6.2.1 using an authorized copy.",
+          "example": "A fictional fleet strategy prioritizes modernization of unsupported critical units, standardizes spare families where justified, and improves the asset register. Its objective is 97% defined readiness by year three, while preserving required inspections and approved risk boundaries.",
+          "trap": "The SAMP explains the route to objectives. It is not simply a consolidated list of annual maintenance orders.",
+          "level": "Core"
+        },
+        {
+          "id": "M2-D04",
+          "topic": "2.04",
+          "title": "Feasibility and integrated portfolio planning",
+          "theory": "Use a rolling multi-year plan combining renewal, preventive maintenance, improvement and operating resources. Start with mandatory constraints and committed projects. Estimate volumes, unit costs, work duration, competence, spares and outage needs. Identify dependencies and bottlenecks before approving work. Financial budgets and delivery capacity are separate constraints: money cannot create an authorized specialist instantly. Rank feasible projects using service contribution, risk reduction and economics, and examine consequences of deferral. Test alternative budgets and demand scenarios; document who approves changes and risk acceptance. Establish milestones, forecast outturn and update the portfolio when assumptions change.",
+          "example": "A workshop has 400 effective specialist hours next month. Required safety tests need 240 hours and two discretionary improvements need 120 and 100. All three require 460 hours. Protect mandatory work, compare improvement value and consider authorized capacity or deferral.",
+          "trap": "A plan that is within budget can still be physically impossible to deliver.",
+          "level": "Core"
+        },
+        {
+          "id": "M2-D05",
+          "topic": "2.05",
+          "title": "Writing and communicating an actionable AMP",
+          "theory": "An asset management plan should be usable by its delivery teams. Include asset or system scope, current performance and condition, objectives, prioritized interventions, cost and resource estimates, schedule, dependencies, risks, responsibilities, acceptance criteria and review triggers. Assign an accountable plan owner and named delivery owners. Define how progress and actual outcomes are measured, and how changes are controlled. Communicate the baseline and its impacts to operations, finance, procurement, suppliers and affected users; provide role-specific work packages rather than broadcasting a single document. Review planned versus actual volumes, costs, risks and service results, and update the plan using evidence.",
+          "example": "A renewal AMP specifies six units to replace, outage windows, required handover records, approved budget, competent acceptance personnel and a readiness baseline. It includes a review if vendor lead time exceeds the agreed contingency.",
+          "trap": "A budget line alone is not an AMP; it does not define the required result, responsibilities or evidence.",
+          "level": "Core"
         }
       ],
       "certificate": true,
@@ -271,7 +388,7 @@
         8,
         9
       ],
-      "questionCount": 21
+      "questionCount": 26
     },
     {
       "id": "M3",
@@ -339,6 +456,69 @@
           "example": "An asset costs 20,000 now and 4,000 per year for five years; undiscounted cost is 40,000 before disposal or salvage.",
           "trap": "Do not add accounting depreciation to the full purchase cash flow in a cash-flow model.",
           "level": "Core"
+        },
+        {
+          "id": "M3-D01",
+          "topic": "3.01",
+          "title": "Decision criteria throughout the life cycle",
+          "theory": "For any asset decision, define the required function, feasible options, evaluation boundary, decision owner and decision deadline. Check mandatory performance, compliance and risk criteria before scoring options. Compare retain, repair, refurbish, replace, share or change the service model. Use forward costs and benefits rather than defending sunk investment. At each lifecycle gate, test whether evidence justifies the next commitment. A condition assessment is evidence for a decision, not the decision itself. Consider system dependencies, obsolescence, future demand and transition risk. Document rejected alternatives and triggers for review. Review early decisions after implementation so that assumptions improve over time.",
+          "example": "A ten-year-old unit has low book value but passes its required tests and has supported spares. A newer unit is unsupported and has high downtime. Age alone would rank the wrong candidate for replacement. Use service and risk evidence.",
+          "trap": "Remaining accounting life and remaining technical service life are not interchangeable.",
+          "level": "Core"
+        },
+        {
+          "id": "M3-D02",
+          "topic": "3.02",
+          "title": "Functional specification and operational readiness",
+          "theory": "Translate a service need into measurable functional and non-functional requirements before selecting equipment. Define normal and abnormal duty, availability, capacity, interfaces, maintainability, environmental conditions, training and evidence. Avoid specifying a favored design unless justified by compatibility or other constraints. Use acceptance criteria that can be tested, and trace every critical requirement to a verification method. Evaluate acquisition options with a business case that includes installation, commissioning, operational disruption and transition costs. Prepare a handover package covering unique identity, configuration, approved technical information, maintenance plan, spares, warranties, user competence and unresolved exceptions. Obtain authorization before relying on the asset.",
+          "example": "A new test bench must process a defined workload and produce traceable results. A useful acceptance test checks representative assets, records and failure handling, not simply whether the machine powers on.",
+          "trap": "A technical datasheet is a claim; verification evidence demonstrates that agreed requirements are met.",
+          "level": "Core"
+        },
+        {
+          "id": "M3-D03",
+          "topic": "3.03",
+          "title": "Procurement evaluation and design for maintainability",
+          "theory": "Choose a procurement approach proportionate to value, complexity and risk: competitive tender, framework call-off, negotiated specialist procurement or other authorized route. Establish evaluation criteria and weights before reviewing bids; use pass/fail for mandatory requirements. Assess whole-life cost, reliability evidence, maintenance access, spare availability, technical documentation, competence transfer and contractual support. Review practical installation constraints such as physical access, utilities, interfaces and outage windows. Define milestones, acceptance, change control and warranty response in the contract. Document conflicts of interest, scoring and approval. Review supplier performance after award and preserve the design rationale for future modifications.",
+          "example": "A cheaper pump needs a proprietary tool and seven-day specialist call-out; the alternative uses standard parts. Compare service impact and lifecycle costs under realistic failure and support scenarios before selecting.",
+          "trap": "Weighted scoring cannot compensate for failure to meet a mandatory legal or technical requirement.",
+          "level": "Core"
+        },
+        {
+          "id": "M3-D04",
+          "topic": "3.04",
+          "title": "Selecting maintenance and inventory strategies",
+          "theory": "Begin with required functions, functional failures, failure modes, effects and consequences. Select a condition-based task only where degradation is detectable with enough time for action; select scheduled replacement or restoration where age-related failure and an effective interval justify it. Hidden failures may require an appropriate failure-finding task. Run-to-failure can be rational for low-consequence items with practical restoration arrangements, but not where mandatory controls or intolerable risk prohibit it. Review task effectiveness from data. Classify spare parts by failure impact, lead time, demand variability, repairability and obsolescence. For steady demand, a simple reorder point is lead-time demand plus safety stock; use a different model where demand is intermittent or uncertain.",
+          "example": "A part averages four issues per week, supplier lead time is three weeks and approved safety stock is five. The simplified reorder point is 4×3+5=17 units; inventory position includes outstanding orders and backorders as defined by policy.",
+          "trap": "Criticality is not purchase value. A cheap seal with long lead time may have severe service consequences.",
+          "level": "Core"
+        },
+        {
+          "id": "M3-D05",
+          "topic": "3.05",
+          "title": "Rationalization, renewal and post-investment appraisal",
+          "theory": "Evaluate asset capacity, utilization, service need, condition, obsolescence, redundancy and system dependencies. Rationalization may consolidate, standardize, relocate or retire assets, but reduced asset count is not inherently better. Compare a future-state configuration with the baseline and simulate normal operation, peak demand and credible outages. Include transition costs, spare conversion, training and contractual impacts. Plan decommissioning with authorized isolation, environmental handling, record retention and financial reconciliation. Define expected benefits before approval, then perform a post-investment appraisal comparing actual costs, service, risks and outcomes with the baseline. Record unintended consequences and adjust remaining plans.",
+          "example": "A service can consolidate two lightly used testing benches into one. Average demand fits one bench, but the second supplies contingency when calibration or repair takes the primary out of service. Evaluate outage exposure and verified alternative capacity before disposal.",
+          "trap": "Low utilization of a reserve asset can be intentional and valuable.",
+          "level": "Core"
+        },
+        {
+          "id": "M3-D06",
+          "topic": "3.06",
+          "title": "Work management and scheduling controls",
+          "theory": "Distinguish planning from scheduling. Planning defines the job scope, sequence, competence, parts, tools, safety controls, duration and acceptance evidence. Scheduling assigns executable work to time and resources after checking readiness and production constraints. Separate requested, approved, planned, scheduled, in-progress, technically complete and closed states according to the organization's workflow. Prioritize emergent work by consequence and risk, protect critical planned work and communicate changed commitments. Capture actual labour, parts, downtime, failure mode and test results. Review backlog by risk and age, not count alone. Use feedback to revise job plans and resource assumptions. Track reasons for schedule breaks without incentivizing false closure.",
+          "example": "An overdue job lacks a required specialist and spare. Scheduling it repeatedly creates false compliance expectations. Flag its readiness constraint, assign an owner, arrange supply and competence, and escalate the residual service risk.",
+          "trap": "Closing a work order is an administrative action; technical completion and successful verification may be separate gates.",
+          "level": "Core"
+        },
+        {
+          "id": "M3-D07",
+          "topic": "3.07",
+          "title": "Whole-life cost model construction and validation",
+          "theory": "Define the purpose, service boundary, horizon, base date and discount convention before collecting costs. Structure costs into acquisition, installation, operation, energy, planned maintenance, failures, spares, renewals, disposal and residual proceeds. Identify shared overheads and avoid charging both a fully burdened labour rate and the same overhead separately. Use quantities times verified unit costs, with source, date and confidence. Discount cash flows consistently. Test major assumptions independently and in coherent scenarios; show the break-even point where choices reverse. Compare actual costs with modeled values during operations and update the model rather than retaining obsolete assumptions. Keep non-monetary service and risk effects visible.",
+          "example": "A unit costs 10k now, 2k at each of years 1 and 2, and has 1k residual at year 2. At 5%, present cost = 10,000+2,000/1.05+(2,000−1,000)/1.05² ≈ 12,812. Use end-year timing as assumed.",
+          "trap": "Salvage is a net receipt; disposal is a cost. Their signs matter.",
+          "level": "Core"
         }
       ],
       "certificate": true,
@@ -357,7 +537,7 @@
         8,
         9
       ],
-      "questionCount": 27
+      "questionCount": 34
     },
     {
       "id": "M4",
@@ -407,6 +587,33 @@
           "example": "Sample inspection records against applicable criteria, investigate repeated gaps and verify corrective action with fresh evidence.",
           "trap": "Correcting one record is correction; removing its systemic cause is corrective action.",
           "level": "Core"
+        },
+        {
+          "id": "M4-D01",
+          "topic": "4.01",
+          "title": "Risk assessment methods and control effectiveness",
+          "theory": "Specify risk criteria, time frame, impact dimensions, data quality and authority before scoring. A qualitative matrix helps rank scenarios but ordinal scales do not behave like measured monetary values. FMEA begins with functions and modes; fault-tree analysis starts with an undesired event and explores contributing combinations; bow-tie analysis connects threats, barriers and consequences. Assess control effectiveness through evidence of design, implementation and ongoing performance. Consider common-cause failures and dependencies. For a simplified scenario, expected loss is probability times consequence; compare before and after treatment, plus treatment cost, while keeping severe nonfinancial consequences and mandatory obligations separate. Assign risk owners, escalate beyond authority and review after change.",
+          "example": "A 20% annual outage probability and 50k financial consequence imply 10k expected annual loss. A 3k/year control reduces probability to 8%, implying 4k remaining expected loss and 3k net expected benefit. Validate assumptions and safety requirements separately.",
+          "trap": "Multiplying ordinal severity and likelihood ranks does not produce a probability or a currency amount.",
+          "level": "Core"
+        },
+        {
+          "id": "M4-D02",
+          "topic": "4.02",
+          "title": "Continuity planning and exercising recovery",
+          "theory": "Use a business impact analysis to identify critical services, dependencies, acceptable disruption and recovery requirements. Define response roles, communications, alternate service capacity, required resources, escalation, recovery sequence and criteria for safe return to normal. Distinguish maximum tolerable disruption from an RTO target; RPO concerns permissible data loss in time units. Evaluate dependencies such as common power, location, network or supplier: two assets sharing a single point of failure may not provide independent redundancy. Exercise plans at suitable levels, record observations, assign corrective actions and test closure. Update arrangements after changed conditions and verify that contact lists, contracts and resources remain available.",
+          "example": "A service can tolerate eight hours without a testing system and targets restoration in four hours. Backup processing is at another site but both sites use the same authentication service. Test shared dependency failure, access, capacity and reconciled records during an exercise.",
+          "trap": "A recovery plan that exists on paper is not evidence of tested capability.",
+          "level": "Core"
+        },
+        {
+          "id": "M4-D03",
+          "topic": "4.03",
+          "title": "Assurance, stewardship and management review",
+          "theory": "Define audit criteria, scope, sampling method, evidence and impartiality. A finding should identify the requirement, observed evidence and gap; distinguish correction of the immediate issue from corrective action addressing its cause. Management review considers results, changing context, risk, performance, resources and improvement decisions; it is not the same as auditing individual records. Stewardship reporting demonstrates how entrusted assets, funds, risks and outcomes are being managed. Combine leading control indicators with lagging service outcomes and explain uncertainty or exceptions. Track actions with owners, due dates, verification criteria and escalation; test effectiveness after a suitable period.",
+          "example": "An audit finds 12 overdue critical tests. Correcting the individual records or completing tests is immediate action. Investigate why work generation, scheduling or escalation failed, change the relevant control, and verify recurrence over several cycles.",
+          "trap": "An action marked closed is not necessarily effective; verify the intended outcome.",
+          "level": "Core"
         }
       ],
       "certificate": true,
@@ -425,7 +632,7 @@
         8,
         9
       ],
-      "questionCount": 24
+      "questionCount": 27
     },
     {
       "id": "M5",
@@ -475,6 +682,42 @@
           "example": "A new RFID workflow estimates time savings, fewer identification errors and better evidence, then measures actual outcomes after rollout.",
           "trap": "A business case is not a sales brochure; projected benefits are not realized benefits.",
           "level": "Core"
+        },
+        {
+          "id": "M5-D01",
+          "topic": "5.01",
+          "title": "Strategic finance, asset registers and underinvestment",
+          "theory": "Connect service objectives and expected demand to the financial consequences of maintaining, renewing or deferring assets. Distinguish asset condition, remaining technical service, depreciation and accounting carrying value. Reconcile physical identifiers with fixed-asset records using agreed mapping; one accounting asset may correspond to several maintainable components. Estimate both direct expenditure and the consequences of underinvestment, including increased failure risk, capacity restrictions and accelerated renewals. Coordinate finance and technical assumptions for useful lives, replacement profiles and budget timing. ISO/TS 55010:2024 provides guidance on alignment of financial and non-financial functions. Use approved accounting policy rather than assuming all long-lived equipment is capitalized.",
+          "example": "A fully depreciated machine remains fit for service, while a recently purchased unit suffers repeated unsupported failures. Accounting carrying value alone cannot rank technical renewal need. Compare future service, risk and cost.",
+          "trap": "A maintenance underspend can create a deferred obligation rather than an efficiency.",
+          "level": "Core"
+        },
+        {
+          "id": "M5-D02",
+          "topic": "5.02",
+          "title": "Investment appraisal, NPV and sensitivity",
+          "theory": "Use incremental cash flows relative to a baseline and consistent timing. NPV equals the sum of discounted net cash flows including initial investment. Positive NPV indicates that monetized benefits exceed costs at the chosen discount rate under assumptions, but does not establish feasibility. Simple payback ignores discounting and flows after payback; IRR is the discount rate at which NPV equals zero and may mislead for mutually exclusive or non-conventional cash flows. Use the organization's approved rate; real cash flows require a real rate and nominal cash flows a nominal rate. Compare risk and service constraints and run sensitivity analysis for cost, savings, timing and demand. Document benefit ownership and confidence.",
+          "example": "A 20k project yields 8k at year end for three years. At 5%, PV savings ≈ 21,786 and NPV ≈ +1,786. If annual savings fall to 7k, NPV ≈ −938. The decision depends strongly on realized savings.",
+          "trap": "A positive NPV is not permission to violate safety, service or legal constraints.",
+          "level": "Core"
+        },
+        {
+          "id": "M5-D03",
+          "topic": "5.03",
+          "title": "Budget variance, resource constraints and forecast outturn",
+          "theory": "Build a baseline from planned activity volumes and validated unit costs. Distinguish capital and operating budgets and the actual capacity to deliver work. Track committed purchase orders, accrued costs, actual costs and forecast remaining work separately. Explain differences by volume, price, productivity, timing and scope. A favorable spending variance may arise because essential work was deferred; evaluate service and risk together with budget performance. Use estimate-at-completion to identify likely overspend before year end. Set authorized contingency for uncertainty rather than concealing unapproved scope. Update resources and cash flow forecasts, document approvals and protect mandatory work.",
+          "example": "A maintenance plan budgeted 100 jobs at 100 each. Actual work completed is 80 jobs costing 110 each, total 8,800. Against full budget there is 1,200 underspend, but the 80 completed jobs cost 800 more than their planned unit cost. Twenty jobs remain.",
+          "trap": "Budget underspend is not evidence of productivity without completed volume and quality.",
+          "level": "Core"
+        },
+        {
+          "id": "M5-D04",
+          "topic": "5.04",
+          "title": "Business case, benefits ownership and verification",
+          "theory": "Build the case around a decision, not a preferred product. State the problem, baseline, required outcomes, scope, feasible alternatives including do-minimum, mandatory constraints and evaluation criteria. Present lifecycle financial flows, uncertainty, nonfinancial effects, implementation risks, dependencies, resources and proposed governance. Define approval gates, procurement and transition approach. Assign benefit owners, baseline dates and measures before implementation; distinguish theoretical capacity released from cashable savings. Include a post-investment review date and criteria for corrective action if expected value is not achieved. Revisit the case when scope, cost or demand changes materially.",
+          "example": "An EAM workflow saves five minutes per job over 12,000 jobs/year: 1,000 hours of potential capacity. At 50/hour this is 50k equivalent labour value, not automatically a 50k cash saving. Verify actual adoption, volumes, quality, additional support costs and redeployment.",
+          "trap": "Time saved becomes financial benefit only under documented assumptions about avoided cost or productive redeployment.",
+          "level": "Core"
         }
       ],
       "certificate": true,
@@ -493,7 +736,7 @@
         8,
         9
       ],
-      "questionCount": 30
+      "questionCount": 34
     },
     {
       "id": "M6",
@@ -588,6 +831,96 @@
           "example": "An approved repair provider repeatedly misses turnaround targets, reducing fleet availability.",
           "trap": "A penalty payment is not a substitute for restoring service capability.",
           "level": "Diploma"
+        },
+        {
+          "id": "M6-D01",
+          "topic": "6.01",
+          "title": "Judgement: retain, refurbish or replace",
+          "theory": "Begin with a comparable service requirement and mandatory constraints. Separate the remaining technical life from depreciation, and determine whether repair restores function or merely postpones an obsolescence issue. Compare forward cash flows, expected downtime, spare support, transition and residual risk. Record which assumptions would reverse the recommendation. When evidence is weak, consider a condition survey or staged investment before committing irreversible capital. The decision owner must accept residual risk and set a review trigger.",
+          "example": "A repair costs 12k now and 8k/year for three years; replacement costs 30k and 1k/year. Undiscounted totals are 36k and 33k. Replacement looks better only if service is equivalent and support, transition and safety requirements are satisfied.",
+          "trap": "Do not ignore the future cost of retaining an asset just because it has already been paid for.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D02",
+          "topic": "6.02",
+          "title": "Judgement: prioritizing competing risks",
+          "theory": "When resources are limited, compare specific risk scenarios under common criteria rather than comparing equipment ages or generic risk scores. First identify mandatory actions and intolerable exposures requiring containment. Then evaluate expected risk reduction, urgency, control effectiveness, service dependencies and resource requirements. A deferral needs an owner, documented residual risk and review deadline. Consider whether one action removes a common cause affecting several assets. Do not equate an inexpensive control with a low priority: high risk reduction per resource may be decisive.",
+          "example": "One overdue statutory verification and three cosmetic repairs compete for a specialist. Preserve mandatory verification or arrange an authorized alternative; defer cosmetic work according to the consequences of delay.",
+          "trap": "A high numerical risk score is not authority to breach a mandatory constraint elsewhere.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D03",
+          "topic": "6.03",
+          "title": "Judgement: policy conflict and strategic alignment",
+          "theory": "When departmental targets conflict, identify the organizational outcome and the decision rights specified in policy. A maintenance saving can increase operating downtime, or a procurement saving can increase spare dependence. Construct options with common boundaries and a transparent account of transferred costs and risks. Escalate unresolved trade-offs to authorized governance rather than letting each department optimize locally. Translate the decision into revised asset plans, funding and measurable outcomes. If repeated conflicts occur, examine whether the policy, SAMP or incentive system is defective.",
+          "example": "Procurement is rewarded for purchase savings while operations is penalized for downtime. Establish joint lifecycle and service criteria before the next tender, and track actual support performance.",
+          "trap": "Local KPI improvement can reduce enterprise value.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D04",
+          "topic": "6.04",
+          "title": "Judgement: finance and business consequences",
+          "theory": "Present investment options using incremental cash flows and service impacts; distinguish capital expenditure, operating expenditure, cash savings and noncash accounting effects. Assess both the base case and credible adverse assumptions. Where a benefit is staff time, establish whether it releases cash, increases capacity or improves service. If the preferred option exceeds budget, investigate staged delivery, alternative funding and consequences of delay. Make the decision explicit: approve, reject, defer or request evidence. Name benefit owners and post-investment review dates.",
+          "example": "A digital workflow costs 18k and releases 600 hours per year. At 45/hour the equivalent capacity value is 27k, but it does not automatically reduce payroll. Determine actual avoided overtime or redeployed work before claiming savings.",
+          "trap": "Do not report a theoretical capacity gain as realized cash.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D05",
+          "topic": "6.05",
+          "title": "Judgement: investment portfolio constraints",
+          "theory": "Build a portfolio from service obligations, strategic contribution, risk reduction and investment returns. Remove infeasible options or redesign them before ranking. Check dependencies, competent labour, procurement lead times and funding in each period; two individually attractive projects can compete for the same outage window. Consider risk of deferral and opportunity cost. Use scenario analysis to understand how funding or demand changes priorities. Establish approval gates, baseline and review process. An optimizer or scorecard is decision support, not a substitute for governance.",
+          "example": "Three optional projects have positive NPV, but only one can use the annual outage. Select the combination and timing with highest feasible value, considering dependencies and consequences of postponement.",
+          "trap": "Ranking projects independently does not necessarily optimize a constrained portfolio.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D06",
+          "topic": "6.06",
+          "title": "Judgement: EAM implementation and organizational change",
+          "theory": "Start by observing actual work and interviewing users; map current and future workflows, decision rights, data and interfaces. Define requirements and acceptance scenarios before configuring software. Establish configuration control, segregated environments and authorized changes. Pilot representative cases including exceptions and failed transactions, reconcile imported data, train users and define cutover criteria and fallback. Measure adoption and delivered outcomes, not only logins or completed training. Address root causes of workarounds and assign operational ownership after project closure.",
+          "example": "An RFID pilot identifies equipment correctly in normal use but duplicates transactions when connectivity returns. Include offline/retry and reconciliation tests before production approval; preserve traceability and process fallback.",
+          "trap": "A successful demonstration is not representative acceptance testing.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D07",
+          "topic": "6.07",
+          "title": "Judgement: whole-life value and sustainability",
+          "theory": "Define service, horizon and stakeholder outcomes; screen mandatory requirements. Compare lifecycle costs, risk exposure, environmental impacts and service quality in explicit units. If using multi-criteria scoring, normalize scales, justify weights, prevent double counting correlated criteria and run sensitivity analysis. A ranking that changes under small plausible weight adjustments is not robust. Include transition and disposal effects, supplier dependencies and changes in future demand. Present residual uncertainty and the rationale for the preferred option to decision authority.",
+          "example": "A repair option has lower embodied material demand but higher operating energy and downtime. Compare impacts over the equivalent service horizon rather than declaring either option automatically sustainable.",
+          "trap": "Low carbon at acquisition does not establish lowest lifecycle impact.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D08",
+          "topic": "6.08",
+          "title": "Judgement: failure investigation and recurrence",
+          "theory": "Preserve relevant evidence through authorized procedures and define the failed function and conditions. Establish a timeline from records and interviews; distinguish failure mode, direct cause, contributing factors and systemic causes. Develop competing hypotheses and seek evidence that would disconfirm each. Select controls targeted at the verified mechanism, with owners and completion criteria. Monitor recurrence and unintended effects across similar assets. Where immediate evidence is insufficient, make proportionate containment decisions and escalate uncertainty. Do not blame an operator before investigating workload, instructions, competence and equipment design.",
+          "example": "A batch of assets fails after a process change. Compare dates, configurations, material lots, work instructions and other changes. A temporal association is a hypothesis, not proof.",
+          "trap": "A repeated repair restores service but may leave the root cause intact.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D09",
+          "topic": "6.09",
+          "title": "Judgement: information migration and assurance",
+          "theory": "Define authoritative identifiers and field-level ownership before transferring records. Profile nulls, invalid codes, duplicates and orphaned relationships. Map source-to-target values and record conversion rules, transformations and rejected rows. Dry-run imports; reconcile counts by status and class, not only total count. Sample critical assets against physical evidence, verify linked maintenance and document acceptance criteria. Use authorized cutover, backup and rollback, and monitor exceptions after release. Preserve record lineage and avoid overwriting source history without governance.",
+          "example": "An import contains 1,000 records, matching the source count, but 30 child assets reference nonexistent parents. Count reconciliation alone is insufficient. Correct relationships or quarantine exceptions before relying on the hierarchy.",
+          "trap": "A successful import message is not proof of correct data.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M6-D10",
+          "topic": "6.10",
+          "title": "Judgement: supplier failure and recovery",
+          "theory": "Assess the contract, actual nonconformity, service consequence and immediate containment needs. Distinguish contractual remedies from operational continuity: a penalty does not restore service. Determine affected assets, verify alternate capacity, communicate to owners and initiate corrective action with evidence. Evaluate the supplier's systemic causes, proposed recovery and effectiveness criteria. Escalate through contract governance, consider qualified alternative sources, and secure documentation and spares if exit is needed. Retain the owner's ability to decide on safe acceptance.",
+          "example": "A sole supplier misses turnaround by two weeks and records are incomplete. Activate verified contingency, identify affected assets, request recovery and traceability evidence, then assess contractual remedies.",
+          "trap": "Never assume a nominal second supplier is qualified or has available capacity.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
@@ -606,7 +939,7 @@
         8,
         9
       ],
-      "questionCount": 23
+      "questionCount": 33
     },
     {
       "id": "M7",
@@ -656,6 +989,42 @@
           "example": "A senior technician documents diagnostic reasoning and trains colleagues rather than leaving knowledge in a personal notebook.",
           "trap": "A backup is not a substitute for version control or tested recovery; a role name does not authorize all system access.",
           "level": "Diploma"
+        },
+        {
+          "id": "M7-D01",
+          "topic": "7.01",
+          "title": "Information strategy, ownership and governance",
+          "theory": "Begin with decision use cases and specify what information is needed, by whom, at what quality, frequency and cost. Map information flows from design, procurement, commissioning, operations, maintenance and retirement. Assign a data owner who approves definitions and quality rules, a steward who maintains them and a custodian responsible for technical services. Document authoritative sources, access rights, retention and escalation. Establish a roadmap for gaps based on the risk and value of decisions affected. Measure quality and adoption; periodically reconsider whether costly data collection still serves a business need. ISO 55001:2024 treats data, information and knowledge as management-system concerns.",
+          "example": "For replacement planning, the owner requires condition grades updated annually, verified failure history and support status. For a daily check, current status and the correct asset ID matter more. Different decisions justify different information quality and cadence.",
+          "trap": "Data governance is a decision-rights and accountability framework, not simply IT administration.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M7-D02",
+          "topic": "7.02",
+          "title": "Asset information standards, taxonomy and configuration",
+          "theory": "Design an asset information standard by class and lifecycle stage. Define unique IDs, descriptions, units, controlled classifications, required attributes, relationships and validation rules. Separate serialized physical assets from functional positions and inventory catalogue items. Hierarchies should reflect a defined purpose; physical decomposition, location and functional systems may need separate relationships. Maintain configuration baselines and controlled changes when components are installed, moved or replaced. Apply consistent naming and failure coding, and distinguish missing, unknown and not applicable values. Test referential integrity and avoid duplicate or recycled identifiers. Document how information is handed over and updated.",
+          "example": "A regulator can move between breathing sets. Keep its serial identity as a component asset, record installation history and link to the current parent; do not rename it to match the parent each time.",
+          "trap": "An asset hierarchy cannot represent every relationship by one parent-child tree alone.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M7-D03",
+          "topic": "7.03",
+          "title": "Selecting and integrating EAM systems",
+          "theory": "Start with business processes and fit-gap analysis before choosing technology. Identify functional requirements for assets, work, planning, inventory and reporting, plus nonfunctional needs for security, availability, usability and performance. Establish a system-of-record matrix: ERP may own purchasing and financial accounts, EAM may own maintenance status, and a technical repository may own approved documents. Interfaces need keys, field mapping, validation, duplicate handling, error queues, retry and reconciliation. Evaluate configuration versus customization, lifecycle upgrade costs and vendor lock-in. Use representative acceptance tests, migration rehearsal, role testing and recovery validation. Define operational support and ownership after go-live.",
+          "example": "A purchase order originates in ERP and receipts update EAM inventory. Test duplicate messages, partial receipts and failed delivery as well as normal success; reconcile quantities and exceptions.",
+          "trap": "An API connection is not a complete integration unless semantic mapping, error handling and reconciliation are managed.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M7-D04",
+          "topic": "7.04",
+          "title": "Quality, acquisition, reporting and knowledge retention",
+          "theory": "Define data quality dimensions and measure them separately: completeness, accuracy, validity, consistency, uniqueness and timeliness. Establish sampling or automated tests and thresholds proportionate to decision risk. Acquire data at source using controlled procedures; verify commissioning handover and change updates. Document lineage and reconcile conflicts against authoritative evidence. Reporting should specify population, period, numerator, denominator and exclusions, and explain uncertainty. Knowledge management captures tacit judgement through mentoring, structured failure reviews, work instructions and controlled lessons learned. Protect information with least privilege, backups, retention and tested recovery; ensure people can access required knowledge during disruption.",
+          "example": "Of 250 critical records, 240 have a populated inspection date, but a sample finds three dates inconsistent with approved reports. Completeness is 96%; accuracy requires a distinct verification sample and confidence assessment.",
+          "trap": "A complete field is not necessarily accurate, and a correct snapshot may become stale.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
@@ -674,7 +1043,7 @@
         8,
         9
       ],
-      "questionCount": 15
+      "questionCount": 19
     },
     {
       "id": "M8",
@@ -769,6 +1138,87 @@
           "example": "An inspection requirement changes; update approved task plans and affected assets, train users and verify implementation.",
           "trap": "An EAM due date is not itself the source of a legal obligation. Check the actual applicable requirement.",
           "level": "Diploma"
+        },
+        {
+          "id": "M8-D01",
+          "topic": "8.01",
+          "title": "Sustainable lifecycle management",
+          "theory": "Define environmental, social, economic and service objectives over the entire lifecycle. Identify material extraction, manufacturing, transport, use-phase energy, maintenance, repair, renewal and end-of-life impacts. Compare alternatives using a common functional unit and system boundary; avoid transferring impacts between departments or stages. Consider resource efficiency, repairability, circular strategies, worker safety, resilience and accessibility. Quantify where evidence allows and document uncertainty. Integrate sustainability into specifications, supplier assessment, asset plans and investment criteria. Track actual outcomes and avoid claims based only on one attribute.",
+          "example": "Two appliances provide identical service. One uses less energy but has a short unsupported lifetime. Compare energy per service unit, replacement frequency, embodied impacts and disposal before deciding.",
+          "trap": "Recycling alone does not establish a circular or sustainable lifecycle strategy.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D02",
+          "topic": "8.02",
+          "title": "Maintenance effectiveness, reliability and stores",
+          "theory": "Select interventions by function, failure consequences and failure behaviour. RCM evaluates functional failures and suitable tasks; condition-based maintenance needs a detectable warning and sufficient lead time to act. Reliability is probability of performing the required function under stated conditions for a specified time; with a constant hazard assumption, R(t)=exp(−λt). MTBF is operating exposure divided by failures for a repairable population; MTTR is restoration time per repair under the chosen boundary. Inherent availability is approximately MTBF/(MTBF+MTTR) for a simple steady-state repairable model. Operational availability also includes relevant delays. Inventory planning weighs demand, lead time, service level, carrying cost and obsolescence; use actual stockout and failure data.",
+          "example": "An asset runs 1,200 hours with six failures and 60 hours of active repair. MTBF=200 h, MTTR=10 h and simplified inherent availability=95.24%. If logistics adds 120 h downtime, observed operational availability over 1,380 total hours is 86.96%.",
+          "trap": "Do not use the constant-hazard model when age-related failure dominates or assume inherent availability equals observed service readiness.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D03",
+          "topic": "8.03",
+          "title": "Capacity, utilization and asset rationalization",
+          "theory": "Define demand profile, effective capacity, bottleneck resources and reserve policy. Distinguish theoretical capacity from sustainable capacity after maintenance, staffing and availability losses. Utilization is actual output or occupied time divided by the defined capacity; a high rate can increase queues and reduce recovery capability. Assess peak and seasonal loads, alternate resources and common dependencies. Compare consolidation, sharing, reconfiguration, process improvement and retirement under normal and disruption scenarios. Track realized service and costs after rationalization.",
+          "example": "Two stations each have capacity for 500 jobs annually, but peak weeks and shared specialist labour constrain output. Before closing one, simulate outage and peak requirements; annual averages alone may miss service failure.",
+          "trap": "A reserve asset can create resilience even if utilization is low.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D04",
+          "topic": "8.04",
+          "title": "Renewal, life extension and retirement strategy",
+          "theory": "Build renewal profiles from condition, degradation, functional performance, supportability, risk, demand and legal constraints. Use condition trends and uncertainty rather than age alone. Evaluate repair, refurbishment, modification, replacement and retirement over a suitable horizon; include transition and decommissioning. Life extension requires a documented technical assessment and approved limits and monitoring, not just deferred capital. Where remaining useful life is uncertain, set inspection or decision triggers. Retirement should address safe withdrawal, hazardous materials, reuse or disposal, data retention and financial reconciliation. Compare actual outcomes to renewal assumptions.",
+          "example": "A critical unit is unsupported after year ten although its condition is good. Assess availability of qualified parts and contingency, then consider planned replacement or approved life extension before support failure.",
+          "trap": "Life extension is not a generic authorization to exceed a manufacturer's or legal limit.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D05",
+          "topic": "8.05",
+          "title": "Performance measures, benchmarking and improvement",
+          "theory": "Start with the objective, then define the metric precisely: population, period, numerator, denominator, data source, owner, target and response threshold. Balance leading controls, lagging outcomes, service, quality, cost, risk and sustainability. Benchmark only against comparable duty, asset type, measurement boundary and context. Use trends and segmentation to understand differences; investigate data changes and special causes before action. A dashboard should identify decisions and accountability, not merely display numbers. Review unintended incentives and prevent gaming such as closing jobs without acceptance evidence.",
+          "example": "90 of 100 due jobs were completed on time; 10 late jobs were later closed. On-time compliance stays 90% for that period under the original definition. Reporting 100% closed conflates completion and timeliness.",
+          "trap": "A KPI denominator should not be changed after the period to improve performance.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D06",
+          "topic": "8.06",
+          "title": "Root cause analysis and reliability learning",
+          "theory": "Use evidence-led failure investigation to separate symptoms, modes, effects and causes. Apply methods proportionate to complexity: timeline, Pareto, fishbone, 5 Whys, FMEA or fault tree. A fishbone generates hypotheses, not confirmed causes; a fault tree explores logic combinations and assumptions. Quantify frequency and consequences with exposure-adjusted data where possible. Identify common-cause patterns and examine design, maintenance, operational and organizational factors. Specify corrective actions with owners, dates and verification measures. Share transferable findings across asset classes and update job plans, specifications and risk registers through controlled processes.",
+          "example": "A repair category accounts for 60% of failures but only 10% of lost service hours. A second category causes fewer failures but most downtime. Prioritization depends on the objective, not the count Pareto alone.",
+          "trap": "Five Whys is not a requirement to stop at exactly five questions or force a single cause.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D07",
+          "topic": "8.07",
+          "title": "Quality assurance, control and continuous improvement",
+          "theory": "Quality assurance designs processes and competence to produce reliable outcomes; quality control verifies outputs against criteria. Use PDCA for iterative improvement and DMAIC when a measurable chronic process problem requires structured analysis. Establish a reliable baseline and operational definitions; analyze causes, pilot changes and create a control plan. Distinguish common-cause variation from special-cause signals with suitable time-series methods; avoid reacting to every fluctuation. Use standard work, error-proofing and verification to sustain results. Evaluate safety and service balancing measures during improvements.",
+          "example": "A work-order cycle time varies around five days. A pilot reduces average time but also increases missing acceptance records. The project is not successful until quality is protected and the new process is stable.",
+          "trap": "Faster execution is not improvement if defects or risk increase.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D08",
+          "topic": "8.08",
+          "title": "Workforce capability and resource planning",
+          "theory": "Estimate demand in work hours by task, complexity, competence and time window. Compare against effective available hours after leave, training, emergency cover and other obligations. Identify skill bottlenecks separately from total headcount. Build a competence matrix with required role, verified level, authorization, expiry and development plan; attendance is not the same as competence. Use succession, cross-training and qualified contracting to reduce single-person dependencies. Monitor workload, fatigue, quality and service performance. Review changes in technology and work mix and update capability forecasts.",
+          "example": "Four staff each have 120 effective hours per month, but only one is authorized for a task requiring 150 hours. Total capacity is 480 hours, yet the specialist bottleneck is 30 hours. Arrange approved capacity or change schedule.",
+          "trap": "Nominal staffing and effective competent capacity are not equivalent.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M8-D09",
+          "topic": "8.09",
+          "title": "Compliance, ethical decisions and assurance",
+          "theory": "Identify applicable legal, contractual, technical and internal obligations for each asset class and activity; do not assume one jurisdiction's requirements apply everywhere. Translate obligations into procedures, competence, inspection, records and escalation. Establish monitoring and evidence, assign accountable owners and review changes. Where nonconformity occurs, contain consequences, correct and investigate causes, report as required and verify effectiveness. Ethical decision-making requires transparency about risk, conflicts of interest, data manipulation and affected stakeholders. Independent assurance should be proportionate to criticality. Management review considers systemic weaknesses, resources and improvement priorities.",
+          "example": "A contractor offers a shortcut that would save time but omits required evidence. Decline unauthorized deviation, escalate the constraint and seek a compliant alternative rather than hiding the exception.",
+          "trap": "A financial benefit cannot make an unlawful or unauthorized action acceptable.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
@@ -787,7 +1237,7 @@
         8,
         9
       ],
-      "questionCount": 39
+      "questionCount": 48
     },
     {
       "id": "M9",
@@ -819,6 +1269,24 @@
           "example": "Operators are more likely to record defects if reporting leads to timely action rather than blame or duplicated paperwork.",
           "trap": "Resistance can reveal poor process design; it is not always unwillingness to change.",
           "level": "Diploma"
+        },
+        {
+          "id": "M9-D01",
+          "topic": "9.01",
+          "title": "Organization design, change and capability transition",
+          "theory": "Map current responsibilities, decision bottlenecks, duplicated work and interfaces. Define the desired operating model from strategic objectives rather than starting with an organization chart. Assign accountability, authority, required competence and escalation; RACI can clarify who is responsible, accountable, consulted and informed. Assess affected people, processes, technology and records, and identify transition risks. Create phased implementation, communication, training, pilots, acceptance and fallback. Ensure managers have resources and authority to sustain the new model. Monitor process outcomes, adoption, rework and unresolved decisions; adapt based on evidence.",
+          "example": "A new centralized asset team owns standards while local teams execute work. Explicitly define who approves local exceptions, updates master data and accepts maintenance risk; test handovers in a pilot.",
+          "trap": "A RACI matrix without authority or resources will not resolve accountability gaps.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M9-D02",
+          "topic": "9.02",
+          "title": "Culture, leadership and sustained adoption",
+          "theory": "Culture is reflected in actual choices when targets conflict, not slogans. Identify the behaviours needed for value, safety, collaboration and learning: report defects, use evidence, protect critical controls and consider lifecycle consequences. Diagnose current incentives, trust, workload and capability. Engage leaders and users in designing feasible changes, provide coaching and practical tools, and align performance measures and recognition. Establish feedback loops and psychological safety for reporting problems while maintaining accountability. Monitor behaviour and outcomes such as correct workflow use, issue resolution and cross-functional decisions; revisit barriers after implementation.",
+          "example": "Users bypass a digital workflow because it duplicates paper and increases work. Observe their tasks, remove unnecessary duplication where authorized, demonstrate benefits and verify correct use rather than simply mandating more training.",
+          "trap": "Attendance, logins and communications are activity indicators, not proof of sustained culture change.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
@@ -837,7 +1305,7 @@
         8,
         9
       ],
-      "questionCount": 13
+      "questionCount": 15
     },
     {
       "id": "M10",
@@ -869,6 +1337,24 @@
           "example": "A recurring defect in supplied parts requires containment, traceability of affected lots and a verified corrective action, not merely a credit note.",
           "trap": "A supplier certificate does not eliminate the need for appropriate acceptance evidence.",
           "level": "Diploma"
+        },
+        {
+          "id": "M10-D01",
+          "topic": "10.01",
+          "title": "Supplier strategy, contracting and performance governance",
+          "theory": "Segment supply by business impact, scarcity, spend, lead time and substitutability. Establish technical and service requirements, acceptance evidence, competence, supportability, safety and sustainability expectations. Evaluate suppliers before award using transparent criteria and assess financial and continuity exposure. Design contracts with roles, deliverables, measurable SLAs, pricing, warranty, data rights, change control, escalation, audit provisions where relevant and exit arrangements. Monitor outcomes, quality and delivery, not only invoice cost. Manage contract changes and dependencies over time, including second-source qualification and knowledge transfer.",
+          "example": "A sole-source specialist promises 95% turnaround in ten days. Define the denominator, clock start and stop, permitted exclusions, acceptance criteria and escalation. Verify alternate capacity before assuming a contingency exists.",
+          "trap": "An SLA penalty is not an operational control or guarantee of availability.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M10-D02",
+          "topic": "10.02",
+          "title": "Quality assurance and supplier development",
+          "theory": "Use risk-based assurance across supplier selection, production, delivery and service. Define inspection or acceptance criteria, traceability, competence and evidence before delivery. Evaluate nonconformities according to consequence and contractual requirements; contain affected items and request evidence-based corrective action. Use supplier scorecards with consistent populations, trend analysis and balanced measures. For chronic issues, agree improvement plans with milestones and verification; consider joint process improvement or alternative sourcing. Ensure that independent verification and authorized acceptance remain available for critical outputs. Review effectiveness and update procurement strategy when risk changes.",
+          "example": "A supplier's on-time rate rises from 80% to 95%, but returned units have more traceability defects. Evaluate quality separately, investigate incentives and require corrective action; do not reward delivery at the expense of conformity.",
+          "trap": "Averages can hide critical individual defects.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
@@ -887,7 +1373,7 @@
         8,
         9
       ],
-      "questionCount": 13
+      "questionCount": 15
     },
     {
       "id": "M11",
@@ -919,6 +1405,24 @@
           "example": "A multi-year fleet programme staggers replacement to align budget, training, delivery and operational readiness.",
           "trap": "A project ranking based only on NPV may exclude essential compliance projects or ignore resource constraints.",
           "level": "Diploma"
+        },
+        {
+          "id": "M11-D01",
+          "topic": "11.01",
+          "title": "Forecasting, capacity and uncertainty",
+          "theory": "Define the demand variable, horizon, segmentation and units. Review historical actual demand, seasonality, trends, structural shifts and external drivers. Observed usage can be censored by capacity constraints, so include unmet demand and stakeholder plans. Compare simple forecasts such as moving average and trend with scenario-based judgement; validate on held-out periods and measure errors such as MAE, bias and where appropriate MAPE (problematic at zero demand). Translate forecast into effective capacity considering availability, skill, downtime, peak demand and service level. Set expansion triggers and review frequency rather than assuming a single forecast is certain.",
+          "example": "Actual demand over three months is 100, 120 and 140. A three-period mean forecasts 120, but the upward trend suggests it may lag. Compare a trend model and validate on later periods before using it for capital decisions.",
+          "trap": "A precise forecast number is not a guarantee; avoid false precision and account for peaks.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M11-D02",
+          "topic": "11.02",
+          "title": "CAPEX planning and investment governance",
+          "theory": "Develop capital proposals from forecast service gaps, condition, obsolescence, risk and strategy. Compare non-asset options, phased expansion, renewal and new capacity. Apply feasibility constraints, lifecycle economics, risk and sustainability, and identify funding and delivery dependencies. Build a multi-year investment register with timing, costs, contingency, approvals and benefit ownership. Evaluate deferral and real flexibility where uncertainty is high, such as a staged expansion with triggers. Review at decision gates when costs or demand change. Compare actual spending, service and benefits to the approved case after delivery.",
+          "example": "A base forecast needs two units, high scenario needs three. If lead time permits, procure two with an approved trigger for the third; if the lead time exceeds service tolerance, consider reserving capacity or another risk treatment.",
+          "trap": "CAPEX approval does not prove demand or benefits will materialize.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
@@ -937,7 +1441,7 @@
         8,
         9
       ],
-      "questionCount": 16
+      "questionCount": 18
     },
     {
       "id": "M12",
@@ -969,13 +1473,31 @@
           "example": "A maintenance task takes 2.5 hours at 80 per hour plus 60 in parts, giving 260 direct cost before other relevant costs.",
           "trap": "A precise spreadsheet does not make uncertain inputs accurate.",
           "level": "Diploma"
+        },
+        {
+          "id": "M12-D01",
+          "topic": "12.01",
+          "title": "Whole-life value, decision analysis and constraints",
+          "theory": "Define value from organizational objectives and stakeholder outcomes. Compare feasible alternatives using a common service boundary, horizon and assumptions; include costs, service, risk, sustainability and capability. Where monetization is credible, use incremental discounted flows; otherwise retain explicit nonfinancial criteria. Multi-criteria decision analysis requires transparent scales, weights and sensitivity analysis. Remove mandatory noncompliance before scoring; do not let cheap cost compensate for unacceptable risk. Account for interactions and avoid double counting correlated benefits. Record rationale, residual uncertainty, approvals and review triggers. Reassess after implementation to learn from realized outcomes.",
+          "example": "A scoring model gives cost 40%, service 35% and sustainability 25%. A candidate fails a mandatory acceptance test. Exclude it from scoring unless the requirement is legitimately resolved, regardless of its total points.",
+          "trap": "Weighted scores are decision aids, not objective measurements of value.",
+          "level": "Diploma"
+        },
+        {
+          "id": "M12-D02",
+          "topic": "12.02",
+          "title": "Discounted whole-life cost, EAC and model assurance",
+          "theory": "Define base date, common service, cost breakdown, timing, discount rate and residual assumptions. Calculate present cost as initial cost plus discounted future net costs, subtracting receipts. For equivalent repeatable service alternatives with different lives, equivalent annual cost is PV cost × r/[1−(1+r)^−n]; at zero rate divide by years. If repeatability or service equivalence is invalid, use a common horizon and explicit replacement or residual assumptions instead. Construct activity estimates from quantities and verified unit costs, distinguish incremental and allocated cost, and avoid double counting overhead. Perform sensitivity, break-even and scenario analysis, document evidence and compare actual costs against the model.",
+          "example": "A repeatable option has PV cost 50,000, five-year life and rate 5%; EAC ≈ 11,549/year. Compare to alternatives only if equivalent service and assumptions justify annualization.",
+          "trap": "EAC is not simply PV divided by years unless discount rate is zero.",
+          "level": "Diploma"
         }
       ],
       "certificate": false,
       "case": {
         "title": "Equivalent annual cost and uncertainty",
         "scenario": "Compare two repeatable equivalent-service options at 5%. A has present value cost CHF 60,000 over five years. B has PV cost CHF 80,000 over eight years. Calculate EAC and explain when the comparison is valid.",
-        "solution": "EAC = PV × r/[1−(1+r)^−n]. A ≈ 60,000 × 0.230975 = CHF 13,859/year. B ≈ 80,000 × 0.154722 = CHF 12,378/year. B is cheaper per equivalent year on these assumptions. Validity depends on comparable service, repeatability or appropriate horizon adjustment, discount rate, future costs and residual assumptions. Test sensitivity and consider nonfinancial risk, sustainability, compliance and obsolescence. Review costs after implementation."
+        "solution": "EAC = PV × r/[1−(1+r)^−n]. A ≈ 60,000 × 0.230975 = CHF 13,858/year. B ≈ 80,000 × 0.154722 = CHF 12,378/year. B is cheaper per equivalent year on these assumptions. Validity depends on comparable service, repeatability or appropriate horizon adjustment, discount rate, future costs and residual assumptions. Test sensitivity and consider nonfinancial risk, sustainability, compliance and obsolescence. Review costs after implementation."
       },
       "sources": [
         0,
@@ -987,7 +1509,7 @@
         8,
         9
       ],
-      "questionCount": 17
+      "questionCount": 19
     }
   ],
   "questions": [
@@ -5085,6 +5607,876 @@
       ],
       "answer": 2,
       "explanation": "EAC = 75,000 × 0.07/[1−(1+0.07)^−7] ≈ CHF 13,916/year."
+    },
+    {
+      "id": "M1-D01-Q1",
+      "module": "M1",
+      "lesson": "M1-D01",
+      "level": "Core",
+      "question": "A department reports 100% scheduled work completion but readiness remains below target. What is the best management response?",
+      "options": [
+        "Trace the shortfall through service requirements, asset capability and actual work outcomes before revising plans.",
+        "Increase the completion target to 110%.",
+        "Replace the service KPI with work completion.",
+        "Purchase more assets without investigating the gap."
+      ],
+      "answer": 0,
+      "explanation": "An activity KPI is not sufficient evidence of delivered value; diagnose the gap and adjust the chain of decisions."
+    },
+    {
+      "id": "M1-D02-Q1",
+      "module": "M1",
+      "lesson": "M1-D02",
+      "level": "Core",
+      "question": "An organization has excellent software but inconsistent investment approvals. Which conclusion is justified?",
+      "options": [
+        "The asset management system is mature because the software is installed.",
+        "The software vendor is responsible for investment approvals.",
+        "Certification of individual users establishes organizational conformity.",
+        "Information capability may be strong, but decision governance and system effectiveness still need evidence."
+      ],
+      "answer": 3,
+      "explanation": "Maturity and conformity are distinct from tool adoption. Test the governance process and the results."
+    },
+    {
+      "id": "M1-D03-Q1",
+      "module": "M1",
+      "lesson": "M1-D03",
+      "level": "Core",
+      "question": "Two compliant pumps have equal duty. A costs 20k and 4k/year; B costs 28k and 2k/year. Over five years with no discount or residuals, which has lower cost and by how much?",
+      "options": [
+        "B, by 10k.",
+        "They are equal.",
+        "B, by 2k.",
+        "A, by 8k."
+      ],
+      "answer": 2,
+      "explanation": "A = 40k; B = 38k. This is a cost comparison, not a complete risk or performance assessment."
+    },
+    {
+      "id": "M1-D04-Q1",
+      "module": "M1",
+      "lesson": "M1-D04",
+      "level": "Core",
+      "question": "A standby asset has never failed in normal operation. Which evidence is most useful for judging readiness?",
+      "options": [
+        "Its accounting book value alone.",
+        "Evidence from relevant functional tests, condition and operating requirements.",
+        "The absence of corrective work orders alone.",
+        "Its purchase date alone."
+      ],
+      "answer": 1,
+      "explanation": "Readiness of standby equipment depends on ability to perform when required, not simply observed failure count."
+    },
+    {
+      "id": "M1-D05-Q1",
+      "module": "M1",
+      "lesson": "M1-D05",
+      "level": "Core",
+      "question": "A contracted inspection is completed on time but the report cannot identify the inspected asset. What should the owner do?",
+      "options": [
+        "Treat traceability as a conformity issue and verify affected assets before relying on the report.",
+        "Accept it because the SLA was met.",
+        "Transfer all risk to the contractor and close the record.",
+        "Delete the incomplete report and assume the test passed."
+      ],
+      "answer": 0,
+      "explanation": "The owner retains responsibility for assurance; schedule compliance and technical conformity are separate measures."
+    },
+    {
+      "id": "M1-D06-Q1",
+      "module": "M1",
+      "lesson": "M1-D06",
+      "level": "Core",
+      "question": "A machine has passed the supplier's factory test. What is still required before operational handover?",
+      "options": [
+        "No further evidence because factory acceptance proves site performance.",
+        "Only an accounting asset number.",
+        "A replacement plan for the next machine.",
+        "Site acceptance, configuration records, maintenance readiness and authorized release as applicable."
+      ],
+      "answer": 3,
+      "explanation": "Acceptance at the factory and operational readiness at the site address different risks."
+    },
+    {
+      "id": "M1-D07-Q1",
+      "module": "M1",
+      "lesson": "M1-D07",
+      "level": "Core",
+      "question": "Two identical assets have the same failure frequency but one has no backup. What is the best conclusion?",
+      "options": [
+        "The asset with backup must have higher criticality.",
+        "Their maintenance tasks must always be identical.",
+        "Their system consequences and risk treatment priorities may differ.",
+        "Their risks must be identical."
+      ],
+      "answer": 2,
+      "explanation": "System context changes the impact of failure even when equipment characteristics are identical."
+    },
+    {
+      "id": "M1-D08-Q1",
+      "module": "M1",
+      "lesson": "M1-D08",
+      "level": "Core",
+      "question": "Which requirement best supports a defensible decision on critical equipment replacement?",
+      "options": [
+        "Rely on a monthly screenshot of the register.",
+        "Verified condition, failure and cost history, service consequence and an identified data owner.",
+        "Populate every optional field regardless of use.",
+        "Use purchase price as the only attribute."
+      ],
+      "answer": 1,
+      "explanation": "Requirements should be tied to the decision and include ownership and data quality."
+    },
+    {
+      "id": "M2-D01-Q1",
+      "module": "M2",
+      "lesson": "M2-D01",
+      "level": "Core",
+      "question": "A regulator introduces a new inspection requirement affecting outsourced assets. What should happen first?",
+      "options": [
+        "Wait for the next five-year strategy cycle.",
+        "Add the requirement to a dashboard without changing procedures.",
+        "Assess applicability, update obligations and decision controls, and engage the accountable stakeholders.",
+        "Leave the issue to the supplier because the assets are outsourced."
+      ],
+      "answer": 2,
+      "explanation": "Context and obligations must be translated into managed responsibilities and operational controls."
+    },
+    {
+      "id": "M2-D02-Q1",
+      "module": "M2",
+      "lesson": "M2-D02",
+      "level": "Core",
+      "question": "Which is the strongest evidence that an asset management policy is effective?",
+      "options": [
+        "Every maintenance task appears in the policy.",
+        "Recent investment decisions demonstrably use its approved principles and exceptions are escalated.",
+        "The policy is signed and displayed in every office.",
+        "It is 20 pages long."
+      ],
+      "answer": 1,
+      "explanation": "Approval and communication are necessary but evidence of application is stronger."
+    },
+    {
+      "id": "M2-D03-Q1",
+      "module": "M2",
+      "lesson": "M2-D03",
+      "level": "Core",
+      "question": "Which item belongs primarily in a SAMP rather than a technician's task plan?",
+      "options": [
+        "The multi-year strategy for sustaining service, funding renewal and developing capabilities.",
+        "The torque value for a specific fastener.",
+        "The date a single job was closed.",
+        "The bin number of one spare."
+      ],
+      "answer": 0,
+      "explanation": "The SAMP connects organizational goals to asset strategy and capability decisions."
+    },
+    {
+      "id": "M2-D04-Q1",
+      "module": "M2",
+      "lesson": "M2-D04",
+      "level": "Core",
+      "question": "A funded project portfolio exceeds available qualified labour by 60 hours. Which response is most defensible?",
+      "options": [
+        "Schedule all work because funding is already available.",
+        "Hide the labour gap in contingency.",
+        "Remove mandatory inspections to balance the schedule.",
+        "Replan against mandatory work, dependencies, risk and realistic capacity, then approve changes."
+      ],
+      "answer": 3,
+      "explanation": "An executable plan requires both funding and competent resources within risk and service constraints."
+    },
+    {
+      "id": "M2-D05-Q1",
+      "module": "M2",
+      "lesson": "M2-D05",
+      "level": "Core",
+      "question": "A renewal plan lists assets and dates but has no acceptance criteria or owners. What is missing?",
+      "options": [
+        "Only a more attractive spreadsheet.",
+        "A second asset register.",
+        "Delivery accountability and verifiable completion and outcome requirements.",
+        "A new corporate mission statement."
+      ],
+      "answer": 2,
+      "explanation": "An executable AMP identifies who delivers work and how success will be verified."
+    },
+    {
+      "id": "M3-D01-Q1",
+      "module": "M3",
+      "lesson": "M3-D01",
+      "level": "Core",
+      "question": "Which decision framework best supports a repair-or-replace choice?",
+      "options": [
+        "Compare feasible alternatives using future cost, service, risk, condition and supportability.",
+        "Replace every asset when fully depreciated.",
+        "Choose the option that maximizes utilization alone.",
+        "Treat the previous purchase price as a future cost."
+      ],
+      "answer": 0,
+      "explanation": "The decision is forward-looking and should reflect required outcomes, not a single proxy."
+    },
+    {
+      "id": "M3-D02-Q1",
+      "module": "M3",
+      "lesson": "M3-D02",
+      "level": "Core",
+      "question": "A new testing system meets its factory throughput specification but fails to export traceable results. What is the correct approach?",
+      "options": [
+        "Accept it because throughput is the most visible KPI.",
+        "Delete the traceability requirement after delivery.",
+        "Close commissioning because the invoice was paid.",
+        "Record the failed acceptance requirement and resolve or formally approve the exception before operational reliance."
+      ],
+      "answer": 3,
+      "explanation": "Acceptance should be based on agreed criteria and authorized exception management."
+    },
+    {
+      "id": "M3-D03-Q1",
+      "module": "M3",
+      "lesson": "M3-D03",
+      "level": "Core",
+      "question": "A bidder scores highest on price and service but fails a mandatory compatibility requirement. What is the defensible selection action?",
+      "options": [
+        "Average the incompatibility with a better warranty.",
+        "Ask the maintenance team to solve compatibility after award.",
+        "Treat it as noncompliant unless the requirement is lawfully and transparently revised before evaluation.",
+        "Award automatically because its weighted score is highest."
+      ],
+      "answer": 2,
+      "explanation": "Mandatory constraints are screening gates, not compensable points."
+    },
+    {
+      "id": "M3-D04-Q1",
+      "module": "M3",
+      "lesson": "M3-D04",
+      "level": "Core",
+      "question": "Average demand is six parts/week, lead time two weeks and safety stock four. What is the simple reorder point?",
+      "options": [
+        "24 units.",
+        "16 units.",
+        "12 units.",
+        "10 units."
+      ],
+      "answer": 1,
+      "explanation": "Lead-time demand is 12; adding safety stock gives 16, subject to the model assumptions."
+    },
+    {
+      "id": "M3-D05-Q1",
+      "module": "M3",
+      "lesson": "M3-D05",
+      "level": "Core",
+      "question": "Two benches operate at 30% average utilization each. Before removing one, what is the most important additional analysis?",
+      "options": [
+        "Peak demand, outage scenarios, shared dependencies and required contingency capacity.",
+        "Their combined historical depreciation.",
+        "Which bench is painted more recently.",
+        "The lowest average utilization alone."
+      ],
+      "answer": 0,
+      "explanation": "Average utilization cannot establish whether redundancy is necessary for service resilience."
+    },
+    {
+      "id": "M3-D06-Q1",
+      "module": "M3",
+      "lesson": "M3-D06",
+      "level": "Core",
+      "question": "Which measure best prevents repeatedly scheduling non-executable maintenance work?",
+      "options": [
+        "A target of zero open work orders by Friday.",
+        "Removing all long-duration tasks.",
+        "A rule that every request must be scheduled immediately.",
+        "A readiness check confirming parts, skills, access and required controls before scheduling."
+      ],
+      "answer": 3,
+      "explanation": "Effective scheduling requires prepared work and realistic available resources."
+    },
+    {
+      "id": "M3-D07-Q1",
+      "module": "M3",
+      "lesson": "M3-D07",
+      "level": "Core",
+      "question": "At 10%, a disposal cost of 1,100 and salvage receipt of 550 both occur in one year. What is their net present cost?",
+      "options": [
+        "550.",
+        "−500.",
+        "500.",
+        "1,500."
+      ],
+      "answer": 2,
+      "explanation": "Net future cost is 550; discounting by 1.10 gives 500."
+    },
+    {
+      "id": "M4-D01-Q1",
+      "module": "M4",
+      "lesson": "M4-D01",
+      "level": "Core",
+      "question": "A control costs 4k/year and reduces expected loss from 12k to 5k. What is its net expected annual financial benefit?",
+      "options": [
+        "8k.",
+        "−1k.",
+        "3k.",
+        "7k."
+      ],
+      "answer": 2,
+      "explanation": "Expected avoided loss is 7k; subtract annual control cost of 4k."
+    },
+    {
+      "id": "M4-D02-Q1",
+      "module": "M4",
+      "lesson": "M4-D02",
+      "level": "Core",
+      "question": "An alternative facility has separate machines but shares the only power feed with the main facility. What should be assessed?",
+      "options": [
+        "Whether two facilities have different names.",
+        "Common-cause loss of both facilities and the adequacy of the contingency.",
+        "Only the purchase cost of the spare machine.",
+        "The number of written procedures."
+      ],
+      "answer": 1,
+      "explanation": "Redundancy is only useful for a scenario if shared dependencies do not defeat it."
+    },
+    {
+      "id": "M4-D03-Q1",
+      "module": "M4",
+      "lesson": "M4-D03",
+      "level": "Core",
+      "question": "A supervisor completes all overdue inspections found during an audit. What further step supports corrective action?",
+      "options": [
+        "Determine the systemic cause, implement controls and verify that recurrence is prevented or reduced.",
+        "Close the finding solely because all tasks are now complete.",
+        "Change the audit sample to exclude the affected equipment.",
+        "Remove the overdue status from the system."
+      ],
+      "answer": 0,
+      "explanation": "Correction resolves the immediate condition; corrective action addresses cause and effectiveness."
+    },
+    {
+      "id": "M5-D01-Q1",
+      "module": "M5",
+      "lesson": "M5-D01",
+      "level": "Core",
+      "question": "Which statement is most defensible when a critical asset is fully depreciated but performs reliably?",
+      "options": [
+        "It has no maintenance cost.",
+        "It is no longer an asset for operational management.",
+        "Its technical renewal decision should be based on future service, risk and cost, not book value alone.",
+        "It must be removed immediately."
+      ],
+      "answer": 2,
+      "explanation": "Depreciation is an accounting allocation; technical value and remaining service require separate assessment."
+    },
+    {
+      "id": "M5-D02-Q1",
+      "module": "M5",
+      "lesson": "M5-D02",
+      "level": "Core",
+      "question": "A project costs 30k now and produces 33k at the end of one year. At a 10% discount rate, what is NPV?",
+      "options": [
+        "33k.",
+        "0.",
+        "3k.",
+        "−3k."
+      ],
+      "answer": 1,
+      "explanation": "33k/1.10=30k, so NPV equals zero."
+    },
+    {
+      "id": "M5-D03-Q1",
+      "module": "M5",
+      "lesson": "M5-D03",
+      "level": "Core",
+      "question": "A team budgets 200 jobs at 50 each; it completes 150 at 60 each. What is the cost variance for completed volume?",
+      "options": [
+        "1,500 unfavorable.",
+        "1,000 favorable.",
+        "3,000 unfavorable.",
+        "No variance."
+      ],
+      "answer": 0,
+      "explanation": "150×(60−50)=1,500 unfavorable; total spending of 9,000 is misleading without outstanding work."
+    },
+    {
+      "id": "M5-D04-Q1",
+      "module": "M5",
+      "lesson": "M5-D04",
+      "level": "Core",
+      "question": "A new workflow saves 1,000 staff hours but staffing expenditure is unchanged. What is the strongest benefits claim?",
+      "options": [
+        "A guaranteed cash saving equal to salary times hours.",
+        "No possible benefit because headcount is unchanged.",
+        "An automatic capital gain on the software.",
+        "Potential capacity or productivity gain, with cash savings only if actually evidenced."
+      ],
+      "answer": 3,
+      "explanation": "Capacity released and cashable savings are different benefits; measure actual outcomes."
+    },
+    {
+      "id": "M6-D01-Q1",
+      "module": "M6",
+      "lesson": "M6-D01",
+      "level": "Diploma",
+      "question": "A replacement option is financially superior but requires an unvalidated safety interface. What should the decision note recommend?",
+      "options": [
+        "Reject financial analysis entirely.",
+        "Conditional approval only after the mandatory interface is verified, with an authorized interim arrangement.",
+        "Immediate operation because the NPV is positive.",
+        "Remove the interface requirement."
+      ],
+      "answer": 1,
+      "explanation": "Feasibility and safe transition are independent of financial ranking."
+    },
+    {
+      "id": "M6-D02-Q1",
+      "module": "M6",
+      "lesson": "M6-D02",
+      "level": "Diploma",
+      "question": "Two projects have equal risk scores, but one removes a common cause affecting all critical assets. What should the decision maker examine?",
+      "options": [
+        "System-wide exposure, control effectiveness, urgency and resource requirements.",
+        "Only their purchase prices.",
+        "Only the age of the assets.",
+        "Treat the scores as proof of equal benefit."
+      ],
+      "answer": 0,
+      "explanation": "Equal ordinal scores do not imply equal reduction in system risk."
+    },
+    {
+      "id": "M6-D03-Q1",
+      "module": "M6",
+      "lesson": "M6-D03",
+      "level": "Diploma",
+      "question": "Procurement selects the lowest-cost bidder while maintenance predicts higher downtime. What is the best next step?",
+      "options": [
+        "Let each department maintain its own unrelated business case.",
+        "Always choose maintenance's preferred vendor.",
+        "Ignore the purchase price entirely.",
+        "Apply agreed whole-life and service criteria jointly and escalate unresolved trade-offs."
+      ],
+      "answer": 3,
+      "explanation": "Cross-functional decision criteria prevent transfer of cost and risk."
+    },
+    {
+      "id": "M6-D04-Q1",
+      "module": "M6",
+      "lesson": "M6-D04",
+      "level": "Diploma",
+      "question": "A project claims 50k annual payroll savings but no staff, overtime or contracted cost changes. How should the benefit be presented?",
+      "options": [
+        "As depreciation savings.",
+        "As a realized capital gain.",
+        "As potential capacity value until cash savings or other outcomes are evidenced.",
+        "As guaranteed net cash flow."
+      ],
+      "answer": 2,
+      "explanation": "The economic classification must match the evidence."
+    },
+    {
+      "id": "M6-D05-Q1",
+      "module": "M6",
+      "lesson": "M6-D05",
+      "level": "Diploma",
+      "question": "Two projects each need the same exclusive outage window. What should the portfolio owner do?",
+      "options": [
+        "Ignore the outage dependency.",
+        "Evaluate mutually feasible schedules and total value rather than approving both independently.",
+        "Approve both because each has positive NPV.",
+        "Assign both to the same window and hope capacity increases."
+      ],
+      "answer": 1,
+      "explanation": "Portfolio feasibility includes shared resources and sequencing."
+    },
+    {
+      "id": "M6-D06-Q1",
+      "module": "M6",
+      "lesson": "M6-D06",
+      "level": "Diploma",
+      "question": "A pilot passes normal scanning but duplicates records after a network interruption. What should happen?",
+      "options": [
+        "Investigate idempotency and reconciliation, fix and retest the exception before release.",
+        "Go live because normal scans passed.",
+        "Delete duplicate records without addressing their source.",
+        "Disable all testing after the pilot."
+      ],
+      "answer": 0,
+      "explanation": "An exception-path defect threatens data integrity and must be addressed before reliance."
+    },
+    {
+      "id": "M6-D07-Q1",
+      "module": "M6",
+      "lesson": "M6-D07",
+      "level": "Diploma",
+      "question": "A weighted ranking changes whenever a criterion weight shifts by 5%. What is the correct interpretation?",
+      "options": [
+        "The model must be hidden from stakeholders.",
+        "The initial winner is objectively correct.",
+        "All weights should be set to zero.",
+        "The decision is sensitive; investigate assumptions and report uncertainty rather than claiming a decisive winner."
+      ],
+      "answer": 3,
+      "explanation": "Sensitivity exposes fragility and supports transparent judgement."
+    },
+    {
+      "id": "M6-D08-Q1",
+      "module": "M6",
+      "lesson": "M6-D08",
+      "level": "Diploma",
+      "question": "A failure investigation identifies both a worn component and an inadequate inspection instruction. Which action best prevents recurrence?",
+      "options": [
+        "Discipline the last user without investigating.",
+        "Increase reporting frequency only.",
+        "Address the component mechanism and improve the instruction, then verify effectiveness.",
+        "Replace the component and discard the evidence."
+      ],
+      "answer": 2,
+      "explanation": "Corrective action should address verified technical and systemic causes."
+    },
+    {
+      "id": "M6-D09-Q1",
+      "module": "M6",
+      "lesson": "M6-D09",
+      "level": "Diploma",
+      "question": "The total number of imported records matches the source, but several critical maintenance plans are missing. What is required?",
+      "options": [
+        "Delete the affected assets.",
+        "Field and relationship reconciliation and resolution of critical exceptions before acceptance.",
+        "Approve solely on record count.",
+        "Recreate the plans from memory after go-live."
+      ],
+      "answer": 1,
+      "explanation": "Reconciliation must cover semantics and dependencies as well as counts."
+    },
+    {
+      "id": "M6-D10-Q1",
+      "module": "M6",
+      "lesson": "M6-D10",
+      "level": "Diploma",
+      "question": "A supplier agrees to pay an SLA penalty but still cannot provide a critical part. What remains necessary?",
+      "options": [
+        "An operational recovery plan and qualified supply alternative.",
+        "Close the risk because the penalty was paid.",
+        "Remove the asset's criticality rating.",
+        "Accept an unverified substitute."
+      ],
+      "answer": 0,
+      "explanation": "Financial compensation does not resolve service continuity or conformity."
+    },
+    {
+      "id": "M7-D01-Q1",
+      "module": "M7",
+      "lesson": "M7-D01",
+      "level": "Diploma",
+      "question": "Who should approve the business definition of asset readiness?",
+      "options": [
+        "Any user who changes the report.",
+        "The hardware supplier.",
+        "The designated business data or process owner, with relevant stakeholders.",
+        "The database administrator alone."
+      ],
+      "answer": 2,
+      "explanation": "Business ownership determines meaning; technical custodians implement and protect it."
+    },
+    {
+      "id": "M7-D02-Q1",
+      "module": "M7",
+      "lesson": "M7-D02",
+      "level": "Diploma",
+      "question": "A serialized component is moved to another parent. Which data practice preserves traceability?",
+      "options": [
+        "Reuse the former parent's identifier.",
+        "Retain its persistent identifier and update the controlled installation relationship.",
+        "Create a new serial identifier every move.",
+        "Delete its prior work history."
+      ],
+      "answer": 1,
+      "explanation": "Identity remains stable; relationships and configuration change over time."
+    },
+    {
+      "id": "M7-D03-Q1",
+      "module": "M7",
+      "lesson": "M7-D03",
+      "level": "Diploma",
+      "question": "Which interface control prevents a retried receipt message from increasing stock twice?",
+      "options": [
+        "A unique transaction key and idempotent processing with reconciliation.",
+        "A faster network connection only.",
+        "A nightly deletion of all errors.",
+        "More user passwords."
+      ],
+      "answer": 0,
+      "explanation": "Idempotency prevents repeat processing from creating duplicate business transactions."
+    },
+    {
+      "id": "M7-D04-Q1",
+      "module": "M7",
+      "lesson": "M7-D04",
+      "level": "Diploma",
+      "question": "An EAM report shows 99% completeness but users report incorrect asset locations. Which quality dimension requires investigation?",
+      "options": [
+        "Completeness alone proves the report correct.",
+        "Data volume.",
+        "Only system uptime.",
+        "Accuracy and possibly timeliness, separate from completeness."
+      ],
+      "answer": 3,
+      "explanation": "Different dimensions capture different failure modes in information."
+    },
+    {
+      "id": "M8-D01-Q1",
+      "module": "M8",
+      "lesson": "M8-D01",
+      "level": "Diploma",
+      "question": "A product uses less material at purchase but must be replaced twice as often. What comparison is needed?",
+      "options": [
+        "Only purchase cost.",
+        "Lifecycle impacts per equivalent delivered service.",
+        "Only initial mass.",
+        "Only supplier advertising."
+      ],
+      "answer": 1,
+      "explanation": "A consistent functional unit and boundary prevent misleading comparisons."
+    },
+    {
+      "id": "M8-D02-Q1",
+      "module": "M8",
+      "lesson": "M8-D02",
+      "level": "Diploma",
+      "question": "A unit has 900 operating hours, 30 active repair hours and 70 logistics downtime hours. What is observed availability over the stated 1,000-hour period?",
+      "options": [
+        "90%.",
+        "96.77%.",
+        "97%.",
+        "70%."
+      ],
+      "answer": 0,
+      "explanation": "Operational exposure includes all stated downtime; 900/1000=90%."
+    },
+    {
+      "id": "M8-D03-Q1",
+      "module": "M8",
+      "lesson": "M8-D03",
+      "level": "Diploma",
+      "question": "A facility is at 99% utilization with variable arrivals. Which concern should be examined?",
+      "options": [
+        "Only the positive utilization KPI.",
+        "Whether depreciation is complete.",
+        "Whether to eliminate all maintenance windows.",
+        "Queue growth, delay and lack of recovery capacity."
+      ],
+      "answer": 3,
+      "explanation": "Near-saturation with variability can create disproportionate waiting and reduced resilience."
+    },
+    {
+      "id": "M8-D04-Q1",
+      "module": "M8",
+      "lesson": "M8-D04",
+      "level": "Diploma",
+      "question": "An asset is in good condition but spare support ends next year. Which factor should the renewal assessment include?",
+      "options": [
+        "Book value only.",
+        "The number of historical inspections only.",
+        "Obsolescence and restoration capability under credible failures.",
+        "Condition only."
+      ],
+      "answer": 2,
+      "explanation": "Supportability can determine future service risk even with good current condition."
+    },
+    {
+      "id": "M8-D05-Q1",
+      "module": "M8",
+      "lesson": "M8-D05",
+      "level": "Diploma",
+      "question": "A team excludes overdue critical jobs from its denominator without an approved rule. What is the primary problem?",
+      "options": [
+        "The dashboard must be made more colorful.",
+        "The KPI no longer measures the defined population consistently.",
+        "The target is too high by definition.",
+        "The numerator should also be deleted."
+      ],
+      "answer": 1,
+      "explanation": "Changing the denominator undermines comparability and assurance."
+    },
+    {
+      "id": "M8-D06-Q1",
+      "module": "M8",
+      "lesson": "M8-D06",
+      "level": "Diploma",
+      "question": "A fishbone suggests poor training as a possible cause. What is the next step?",
+      "options": [
+        "Test the hypothesis against evidence before selecting corrective action.",
+        "Treat the diagram as proof.",
+        "Replace every employee involved.",
+        "Ignore equipment and process factors."
+      ],
+      "answer": 0,
+      "explanation": "Hypothesis generation and causal verification are separate steps."
+    },
+    {
+      "id": "M8-D07-Q1",
+      "module": "M8",
+      "lesson": "M8-D07",
+      "level": "Diploma",
+      "question": "A new process reduces cycle time by 30% but doubles missing test evidence. What should the project team do?",
+      "options": [
+        "Declare success using cycle time only.",
+        "Remove the evidence requirement.",
+        "Ignore the pilot data.",
+        "Assess the balancing measure, correct the defect mechanism and validate both speed and quality."
+      ],
+      "answer": 3,
+      "explanation": "Improvement must protect essential quality and risk controls."
+    },
+    {
+      "id": "M8-D08-Q1",
+      "module": "M8",
+      "lesson": "M8-D08",
+      "level": "Diploma",
+      "question": "A department has spare general labour but insufficient authorized specialists. What is the relevant capacity constraint?",
+      "options": [
+        "Number of assets alone.",
+        "Average staff age.",
+        "Available qualified hours for the specific work.",
+        "Total payroll hours alone."
+      ],
+      "answer": 2,
+      "explanation": "A resource plan must account for competence and authorization."
+    },
+    {
+      "id": "M8-D09-Q1",
+      "module": "M8",
+      "lesson": "M8-D09",
+      "level": "Diploma",
+      "question": "An asset is subject to a mandatory inspection and the interval has expired. What should an asset manager do?",
+      "options": [
+        "Accept the supplier's verbal reassurance as sufficient in all cases.",
+        "Follow applicable requirements and authorized containment or escalation, rather than inventing an extension.",
+        "Automatically extend it because it looks undamaged.",
+        "Change the date in EAM."
+      ],
+      "answer": 1,
+      "explanation": "Compliance and evidence must be handled under the applicable authorized framework."
+    },
+    {
+      "id": "M9-D01-Q1",
+      "module": "M9",
+      "lesson": "M9-D01",
+      "level": "Diploma",
+      "question": "Two teams both believe the other approves changes to asset master data. What should be corrected?",
+      "options": [
+        "Decision rights, accountable ownership and the escalation process.",
+        "The dashboard font.",
+        "Only the number of staff.",
+        "The asset ID format alone."
+      ],
+      "answer": 0,
+      "explanation": "Governance ambiguity is a structural issue, not a reporting defect."
+    },
+    {
+      "id": "M9-D02-Q1",
+      "module": "M9",
+      "lesson": "M9-D02",
+      "level": "Diploma",
+      "question": "A training campaign achieves 100% attendance but users continue workarounds. What is the best response?",
+      "options": [
+        "Repeat the identical presentation indefinitely.",
+        "Declare full adoption.",
+        "Punish all users without diagnosis.",
+        "Investigate workflow barriers, incentives and competence, and measure actual behaviour."
+      ],
+      "answer": 3,
+      "explanation": "Sustained adoption depends on feasible processes, incentives and leadership, not attendance alone."
+    },
+    {
+      "id": "M10-D01-Q1",
+      "module": "M10",
+      "lesson": "M10-D01",
+      "level": "Diploma",
+      "question": "A contract has a ten-day turnaround target but no definition of start or completion. What is missing?",
+      "options": [
+        "An operationally measurable SLA definition and acceptance criteria.",
+        "A higher penalty only.",
+        "A different supplier name.",
+        "An extra invoice field only."
+      ],
+      "answer": 0,
+      "explanation": "Without a clear measurement boundary, performance cannot be evaluated fairly."
+    },
+    {
+      "id": "M10-D02-Q1",
+      "module": "M10",
+      "lesson": "M10-D02",
+      "level": "Diploma",
+      "question": "A supplier achieves the delivery SLA but returns safety-critical items without required documentation. What is the correct assessment?",
+      "options": [
+        "All contractual performance is satisfactory.",
+        "Documentation can always be waived.",
+        "No further evidence is required.",
+        "Delivery performance is satisfactory but technical conformity needs separate containment and correction."
+      ],
+      "answer": 3,
+      "explanation": "Different performance dimensions must be evaluated independently."
+    },
+    {
+      "id": "M11-D01-Q1",
+      "module": "M11",
+      "lesson": "M11-D01",
+      "level": "Diploma",
+      "question": "Forecasts consistently fall below actual demand. Which error property should be examined?",
+      "options": [
+        "Systematic bias and whether the model misses trend or unmet demand.",
+        "Only the largest individual error.",
+        "Whether the model has more decimal places.",
+        "Whether the forecast was approved last year."
+      ],
+      "answer": 0,
+      "explanation": "Persistent directional error indicates bias and may reflect a misspecified model."
+    },
+    {
+      "id": "M11-D02-Q1",
+      "module": "M11",
+      "lesson": "M11-D02",
+      "level": "Diploma",
+      "question": "Which approach is appropriate when demand is highly uncertain and expansion can be staged quickly?",
+      "options": [
+        "Buy maximum capacity automatically.",
+        "Ignore future demand entirely.",
+        "Use the most optimistic forecast only.",
+        "Evaluate staged investment and define evidence-based expansion triggers."
+      ],
+      "answer": 3,
+      "explanation": "Staging can preserve flexibility when service risk and lead time allow it."
+    },
+    {
+      "id": "M12-D01-Q1",
+      "module": "M12",
+      "lesson": "M12-D01",
+      "level": "Diploma",
+      "question": "A candidate scores 95/100 but fails a non-negotiable safety requirement. What is the appropriate decision?",
+      "options": [
+        "Treat it as infeasible until the requirement is resolved through authorized means.",
+        "Approve because total score is highest.",
+        "Reduce the safety weight after scoring.",
+        "Ignore mandatory screening."
+      ],
+      "answer": 0,
+      "explanation": "Hard constraints cannot be traded against other criteria."
+    },
+    {
+      "id": "M12-D02-Q1",
+      "module": "M12",
+      "lesson": "M12-D02",
+      "level": "Diploma",
+      "question": "PV cost is 21,000 for three years at zero discount, with equal repeatable service. What is EAC?",
+      "options": [
+        "21,000/year.",
+        "0/year.",
+        "63,000/year.",
+        "7,000/year."
+      ],
+      "answer": 3,
+      "explanation": "At zero discount, the annuity formula limit is PV/n."
     }
   ],
   "glossary": [

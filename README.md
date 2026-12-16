@@ -23,3 +23,8 @@ Independent study aid, version 1.0, December 2026. English-language content. Not
 ## Test scope
 
 Checked data validity, unique IDs/questions, availability of required questions in each module and JavaScript syntax. A Chromium mobile-viewport test (390 px, page loaded via set_content, storage simulated because the environment blocked file/HTTPS navigation) verified dashboard, lessons, practice correction, both exam question counts, module threshold, Diploma distinction and history/state restoration without JavaScript errors. Actual deployment, iOS Safari storage and real browser persistence across reloads have not been verified. No changes were made to any existing repository.
+
+
+## v2.0 — December 2026
+
+58 additional detailed lessons, one for each numbered IAM syllabus topic, and 58 applied questions. Original progress IDs and localStorage key retained. New learners start in Diploma mode. Existing users retain their selected level. The independent mock exam does not model IAM's discretionary borderline moderation. Consult the official syllabus and current references.
