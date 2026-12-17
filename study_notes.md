@@ -8,6 +8,26 @@ Independent study aid, not IAM-endorsed training or official exam questions. Exa
 
 ### 1.01 · Line of sight (M1-L01)
 
+#### From a business driver to a policy that changes decisions
+
+*IAM Qualifications Syllabi v2.0 · 1.01, p. 4 · fictional case*
+
+A regional emergency service is taking responsibility for a second district. Its current fleet meets the average workload, yet simultaneous calls leave one district uncovered. The change in demand is a business driver. The required outcome is continuity of cover in each district. Buying a vehicle is one possible response. Committing to the purchase before defining the outcome would close off alternatives such as a shared reserve.
+
+First interview dispatchers and users to define what coverage means. Agree on the district boundary, hours, qualifying resources and acceptable interruptions. Ask finance about affordability and the operations lead about constraints. Compare the promise with evidence from busy periods. Resolve conflicting requirements through the authorised decision maker and record the assumptions behind the decision.
+
+A policy gives a durable rule for choices. For example, maintain agreed cover when planning downtime and refer exceptions to the service owner. A strategy explains how to achieve that commitment over time. Compare staggered maintenance, reserve sharing and expansion against demand, response capability, dependencies, cost and uncertainty. A plan commits people, funding and dates. The planner might reserve a workshop slot, arrange cover and check dispatch readiness before release. These are illustrative roles and document choices.
+
+En français, demande-toi ce qui restera vrai si le fournisseur change. Le principe de continuité relève de la politique. Le choix de mutualiser les réserves relève de la stratégie. Le créneau réservé et le responsable relèvent du plan.
+
+**A director proposes a policy requiring a specific supplier to deliver two vehicles next March. What would you ask before approval?**
+
+<details><summary>Check your reasoning</summary>
+
+Ask which outcome is at risk and what evidence rules out alternative responses. Keep the durable decision principle in policy, justify the preferred sourcing model in strategy, and put approved quantities and dates in a funded plan or agreement. Check lead time and interim cover. An existing binding commitment is a constraint to record.
+
+</details>
+
 #### Start with a service that someone needs
 
 Imagine an emergency service buying ten pumps. The pumps are assets because they can contribute value. Water delivery when requested is a service. Asset management connects decisions about those pumps to that service over time. An asset management system is the organisation’s arrangements for directing and controlling those decisions. HxGN EAM could support records and workflows within that system.
@@ -269,6 +289,26 @@ Optimization does not mean minimizing each cost or maximizing each KPI independe
 **Exam trap** · Reducing OPEX while increasing unplanned downtime can destroy value.
 
 ### 1.01 · Tracing strategy into operational controls (M1-D01)
+
+#### Audit a decision in both directions
+
+*IAM Qualifications Syllabi v2.0 · 1.01, p. 4 · application*
+
+Choose a work order in a fictional HxGN EAM implementation. Trace its asset identifier to the service function, the failure it is meant to prevent, the approved plan, the resource decision and the organisational outcome. Then work downwards from that outcome and look for functions without a funded task or alternative control. The first test detects unjustified activity. The second detects missing provision.
+
+Suppose the service promises two usable vehicles throughout each required shift. Define one observation per shift, regardless of how many work orders it contains. Reconcile dispatch records with maintenance release times using the same clock. A signed work order establishes completion of the recorded work. A separate service record establishes whether the vehicle was actually available. A vehicle awaiting acceptance can therefore be maintained yet unavailable.
+
+In 120 required shifts, 108 met the commitment, eight clearly failed and four have incomplete records. Verified coverage is 108 ÷ 120 = 90%. The best possible coverage is (108 + 4) ÷ 120 = 93.33%. Dividing by 116 gives 93.10% among observed shifts only. That changes the population and may bias the result if failures were harder to document. Even the upper bound falls below a 95% target, which requires 114 successful shifts.
+
+For each failure, test three explanations. Were approved tasks missed? Did the plan create concurrent downtime even when followed? Did the demand assumption cease to hold? Assign the correction to the person who controls that decision. Recheck cover after implementation and monitor whether transfer delays in the other district increased.
+
+**All eight failures occurred during planned servicing. Does the evidence justify replacing the maintenance contractor?**
+
+<details><summary>Check your reasoning</summary>
+
+Timing warrants investigation. Compare promised and actual release times, authorised overlaps, reserve deployment and dispatch decisions. If the contractor met its window but both districts relied on one reserve, the planning assumption needs review. If release repeatedly exceeded the agreed window, examine contractual evidence and recovery arrangements. Preserve the service outcome as the acceptance test for either intervention.
+
+</details>
 
 **Traceability of objectives**
 

@@ -57,3 +57,10 @@ assert 2+4+1+2+5+1==15 and 2+4+5+1==12 and 2+max(4,5)+1==8
 assert ((10-4)*2+(10-8)*3)/(13-10)==6
 assert 60+5+5*8+3==108 and 108-6==102
 print('Book exercises, outage, recovery and TOTEX OK')
+
+from fractions import Fraction
+assert 96+94-(100-2)==92
+assert Fraction(108,120)==Fraction(9,10)
+assert round(10800/116,2)==93.10 and round(11200/120,2)==93.33
+assert 120*95//100==114>112
+print("1.01 · coverage and missing data bounds OK")

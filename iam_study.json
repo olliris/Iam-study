@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "language": "en",
   "notice": "Independent study aid, not IAM-endorsed training or official exam questions. Examples are fictional; no employer production procedures are implied. Read the current official syllabus and recommended references.",
   "sources": [
@@ -126,6 +126,21 @@
               "ref": "IAM Syllabi v2.0 · 1.01 · p. 4–5",
               "ask": "All ten pumps pass inspection but only six crews are available. Can you report readiness for eight simultaneous deployments?",
               "answer": "Assuming one crew per pump, six deployments are feasible. Report technical availability separately, escalate the capability gap and test cover before promising eight."
+            }
+          ],
+          "book": [
+            {
+              "title": "From a business driver to a policy that changes decisions",
+              "body": [
+                "A regional emergency service is taking responsibility for a second district. Its current fleet meets the average workload, yet simultaneous calls leave one district uncovered. The change in demand is a business driver. The required outcome is continuity of cover in each district. Buying a vehicle is one possible response. Committing to the purchase before defining the outcome would close off alternatives such as a shared reserve.",
+                "First interview dispatchers and users to define what coverage means. Agree on the district boundary, hours, qualifying resources and acceptable interruptions. Ask finance about affordability and the operations lead about constraints. Compare the promise with evidence from busy periods. Resolve conflicting requirements through the authorised decision maker and record the assumptions behind the decision.",
+                "A policy gives a durable rule for choices. For example, maintain agreed cover when planning downtime and refer exceptions to the service owner. A strategy explains how to achieve that commitment over time. Compare staggered maintenance, reserve sharing and expansion against demand, response capability, dependencies, cost and uncertainty. A plan commits people, funding and dates. The planner might reserve a workshop slot, arrange cover and check dispatch readiness before release. These are illustrative roles and document choices.",
+                "En français, demande-toi ce qui restera vrai si le fournisseur change. Le principe de continuité relève de la politique. Le choix de mutualiser les réserves relève de la stratégie. Le créneau réservé et le responsable relèvent du plan."
+              ],
+              "ref": "IAM Qualifications Syllabi v2.0 · 1.01, p. 4 · fictional case",
+              "ask": "A director proposes a policy requiring a specific supplier to deliver two vehicles next March. What would you ask before approval?",
+              "answer": "Ask which outcome is at risk and what evidence rules out alternative responses. Keep the durable decision principle in policy, justify the preferred sourcing model in strategy, and put approved quantities and dates in a funded plan or agreement. Check lead time and interim cover. An existing binding commitment is a constraint to record.",
+              "order": 0.0
             }
           ]
         },
@@ -353,7 +368,22 @@
             "fr": "Relie chaque tâche à un résultat de service.",
             "method": "Service target and task rationale"
           },
-          "pages": "4–5"
+          "pages": "4–5",
+          "book": [
+            {
+              "title": "Audit a decision in both directions",
+              "body": [
+                "Choose a work order in a fictional HxGN EAM implementation. Trace its asset identifier to the service function, the failure it is meant to prevent, the approved plan, the resource decision and the organisational outcome. Then work downwards from that outcome and look for functions without a funded task or alternative control. The first test detects unjustified activity. The second detects missing provision.",
+                "Suppose the service promises two usable vehicles throughout each required shift. Define one observation per shift, regardless of how many work orders it contains. Reconcile dispatch records with maintenance release times using the same clock. A signed work order establishes completion of the recorded work. A separate service record establishes whether the vehicle was actually available. A vehicle awaiting acceptance can therefore be maintained yet unavailable.",
+                "In 120 required shifts, 108 met the commitment, eight clearly failed and four have incomplete records. Verified coverage is 108 ÷ 120 = 90%. The best possible coverage is (108 + 4) ÷ 120 = 93.33%. Dividing by 116 gives 93.10% among observed shifts only. That changes the population and may bias the result if failures were harder to document. Even the upper bound falls below a 95% target, which requires 114 successful shifts.",
+                "For each failure, test three explanations. Were approved tasks missed? Did the plan create concurrent downtime even when followed? Did the demand assumption cease to hold? Assign the correction to the person who controls that decision. Recheck cover after implementation and monitor whether transfer delays in the other district increased."
+              ],
+              "ref": "IAM Qualifications Syllabi v2.0 · 1.01, p. 4 · application",
+              "ask": "All eight failures occurred during planned servicing. Does the evidence justify replacing the maintenance contractor?",
+              "answer": "Timing warrants investigation. Compare promised and actual release times, authorised overlaps, reserve deployment and dispatch decisions. If the contractor met its window but both districts relied on one reserve, the planning assumption needs review. If release repeatedly exceeded the agreed window, examine contractual evidence and recovery arrangements. Preserve the service outcome as the acceptance test for either intervention.",
+              "order": 0.1
+            }
+          ]
         },
         {
           "id": "M1-D02",
@@ -6183,15 +6213,21 @@
       "module": "M1",
       "lesson": "M1-D01",
       "level": "Core",
-      "question": "What is the most appropriate response when asset objectives conflict?",
+      "question": "Two service objectives compete for the same reserve. Neither is legally mandatory. What should the service manager do first?",
       "options": [
-        "Optimize the cheapest objective first",
-        "Apply approved decision criteria, assess trade-offs and escalate unresolved conflicts",
-        "Assign identical priority to all objectives permanently",
-        "Allow each department to optimize separately without review"
+        "Prioritise the objective with the lowest marginal cost",
+        "Use the approved criteria and escalate any unresolved conflict",
+        "Divide the reserve equally between the services",
+        "Let each service draw on the reserve using its local priorities"
       ],
       "answer": 1,
-      "explanation": "Conflicting objectives require coordinated, transparent decisions."
+      "explanation": "Compare consequences on a common basis. If the choice exceeds delegated authority, send the evidence to the accountable decision maker.",
+      "reasons": [
+        "Cost is one criterion. It omits service impact and risk.",
+        "Compare consequences on a common basis. If the choice exceeds delegated authority, send the evidence to the accountable decision maker.",
+        "An equal share may leave both services below their minimum operating level.",
+        "Independent plans can both commit the same capacity."
+      ]
     },
     {
       "id": "M1-Q034",
@@ -8018,15 +8054,21 @@
       "module": "M1",
       "lesson": "M1-D01",
       "level": "Core",
-      "question": "A department reports 100% scheduled work completion but readiness remains below target. What is the best management response?",
+      "question": "Scheduled work completion is 100% but readiness remains below target. What evidence should guide a change to the plan?",
       "options": [
-        "Trace the shortfall through service requirements, asset capability and actual work outcomes before revising plans.",
-        "Increase the completion target to 110%.",
-        "Replace the service KPI with work completion.",
-        "Purchase more assets without investigating the gap."
+        "Match each shortfall to the required capability and actual release record",
+        "Compare hours charged to the annual labour budget",
+        "Compare the work completion rate with peer organisations",
+        "Use fleet age to identify units for replacement"
       ],
       "answer": 0,
-      "explanation": "An activity KPI is not sufficient evidence of delivered value; diagnose the gap and adjust the chain of decisions."
+      "explanation": "Matching service losses to the work performed can distinguish late release, wrong task selection and insufficient capacity.",
+      "reasons": [
+        "Matching service losses to the work performed can distinguish late release, wrong task selection and insufficient capacity.",
+        "Spend may explain a constraint but cannot identify which capability was missing.",
+        "Another completion rate cannot explain why a completed task failed to restore service.",
+        "Age is only a possible driver. Replacing assets will not resolve a scheduling conflict."
+      ]
     },
     {
       "id": "M1-D02-Q1",
@@ -8888,15 +8930,21 @@
       "lesson": "M1-D01",
       "level": "Core",
       "options": [
-        "Units purchased",
-        "Shifts requiring service",
-        "Jobs raised",
-        "Inspections signed"
+        "Number of shifts with an incident",
+        "Number of shifts requiring cover",
+        "Number of shifts with a signed handover",
+        "Number of vehicle assignments to shifts"
       ],
       "answer": 1,
-      "explanation": "Shifts requiring service — Start with the service promise. Translate it into the number of functional units needed at each location by shift start. Measure fulfilled shifts against required shifts, then explain shortfalls through test queues, repair delays and release errors. A manager can close jobs early while the units remain unavailable. Reconcile a sample of closures to physical handovers and investigate mismatches.",
+      "explanation": "Each required shift is one opportunity to meet the promise, even without demand.",
       "module": "M1",
-      "question": "A director wants 98% of inspections closed on time. What would prove that users benefited? Which denominator measures shift coverage?"
+      "question": "The service promises a ready unit throughout every required shift. Which denominator belongs in its coverage rate?",
+      "reasons": [
+        "Idle shifts still require standby capacity.",
+        "Each required shift is one opportunity to meet the promise, even without demand.",
+        "Missing evidence could remove failures from the denominator.",
+        "Multiple assignments may support a single shift. Counting assignments changes the unit."
+      ]
     },
     {
       "id": "Case-M1-D02",
@@ -9774,21 +9822,21 @@
       "lesson": "M1-D01",
       "level": "Core",
       "options": [
-        "Incremental discounted cash flows",
-        "Service target and task rationale",
-        "Contractual acceptance criteria",
-        "Declared boundaries and interfaces"
+        "Discounted costs of the two work orders",
+        "Service requirement and the failure each task addresses",
+        "Contractor acceptance and handover criteria",
+        "Boundaries of the asset register"
       ],
       "answer": 1,
       "reasons": [
-        "Compare the future differences between options against one reference case. Record dates and signs before discounting. Show released staff capacity separately if the staffing bill stays unchanged.",
-        "Start at the required service, identify the asset function and trace the failure consequence to a specific funded task. A chain breaks when a team cannot explain what a missed task would change.",
-        "Define the required outcome, documentary evidence, witness arrangements and authority for exceptions. A performance incentive can change behaviour without changing what the customer has a right to receive.",
-        "Scope sets services, locations, responsibilities and interactions. Legal title tells you little about dependence on a leased service. Record who controls each boundary and how performance crosses it."
+        "Cost differences cannot explain which loss of function threatens cover.",
+        "Connect the required outcome to the specific consequence each task controls. The approved priority should reflect that consequence.",
+        "These determine whether work is acceptable once performed.",
+        "The register defines which assets are recorded. It does not rank the outcomes they enable."
       ],
-      "explanation": "Start at the required service, identify the asset function and trace the failure consequence to a specific funded task. A chain breaks when a team cannot explain what a missed task would change.",
+      "explanation": "Connect the required outcome to the specific consequence each task controls. The approved priority should reflect that consequence.",
       "module": "M1",
-      "question": "A shift supervisor wants to know why reserve tests take precedence over cosmetic repairs. Which link should be shown?"
+      "question": "A supervisor asks why reserve tests take precedence over cosmetic repairs. Which evidence most directly explains their strategic priority?"
     },
     {
       "id": "Field-M1-D02-1",
@@ -11595,6 +11643,69 @@
         "This consumes the protected reserve."
       ],
       "explanation": "(90 − 30)/10 − 3 − 1 = 2 weeks."
+    },
+    {
+      "id": "Trace-101-A",
+      "lesson": "M1-L01",
+      "module": "M1",
+      "level": "Core",
+      "question": "A second district needs cover during planned outages. Which decision belongs most directly in the asset management strategy?",
+      "answer": 2,
+      "options": [
+        "Schedule the next reserve handover for Friday",
+        "Adopt a principle of protecting continuity in decisions",
+        "Use pooled reserves across districts over the planning period",
+        "Record the time of each workshop release"
+      ],
+      "reasons": [
+        "This is an implementation date in an operational plan.",
+        "This enduring commitment belongs at policy level.",
+        "Selecting how the organisation will sustain the required capability is a strategic choice.",
+        "This is operational evidence for later review."
+      ],
+      "explanation": "Selecting how the organisation will sustain the required capability is a strategic choice."
+    },
+    {
+      "id": "Trace-101-B",
+      "lesson": "M1-D01",
+      "module": "M1",
+      "level": "Core",
+      "question": "Of 120 required shifts, 108 had confirmed cover, 8 lost cover and 4 lack evidence. Which conclusion can be defended against a 95% target?",
+      "answer": 3,
+      "options": [
+        "The target could still be met if all four unknown shifts qualify",
+        "Use 108 out of 116 as the definitive full-period result",
+        "Report the four missing records as confirmed service failures",
+        "The target was missed even under the best case"
+      ],
+      "reasons": [
+        "Even 112 successes fall short of the 114 required.",
+        "The observed subset may systematically exclude problematic shifts.",
+        "An evidence gap is not proof of service loss.",
+        "The upper bound is (108 + 4) / 120 = 93.33%. Investigate the records as well as the loss of cover."
+      ],
+      "explanation": "The upper bound is (108 + 4) / 120 = 93.33%. Investigate the records as well as the loss of cover."
+    },
+    {
+      "id": "Trace-101-C",
+      "lesson": "M1-D01",
+      "module": "M1",
+      "level": "Core",
+      "question": "Both districts book the same reserve during overlapping service windows. Both suppliers meet their release commitments. Which response addresses the demonstrated gap?",
+      "answer": 1,
+      "options": [
+        "Shorten each supplier’s contractual release window",
+        "Reconcile joint demand and assign authority over shared bookings",
+        "Increase the frequency of supplier compliance reporting",
+        "Measure combined monthly utilisation of the reserve"
+      ],
+      "reasons": [
+        "Faster release may still leave both districts without cover during the overlap.",
+        "One decision maker must see both commitments and resolve competing demands or escalate a shortfall.",
+        "Both met the existing commitments. More reporting alone cannot allocate a shared resource.",
+        "Aggregation can hide the simultaneous demand that caused the failure."
+      ],
+      "explanation": "One decision maker must see both commitments and resolve competing demands or escalate a shortfall."
     }
   ],
   "glossary": [
