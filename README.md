@@ -1,16 +1,18 @@
 # Asset Management Study Lab — IAM Certificate & Diploma
 
-Independent study aid, version 1.0, December 2026. English-language content. Not affiliated with or endorsed by the IAM. All questions and examples are independently written, not official examination items; synthetic scenarios do not represent any employer's actual procedures or data.
+Version 3.0 · December 2026
 
-## Open and publish
+Independent English study material. The [IAM syllabi](https://theiam.org/self-study-syllabi/) remain the reference for scope. Scenarios are fictional. Practice questions are original and do not predict the official result.
 
-- `index.html` is a fully self-contained static website. Open it in a regular browser, or upload it as the root `index.html` of a **new** GitHub repository (suggested name `iam-study`). No build, server, dependencies or API keys are needed. Enable GitHub Pages from the repository's main branch/root. Do not overwrite the index in the TA or cafetier site. If you prefer a subsection of an existing site, place the file in a new `iam/` subdirectory and add a link from its homepage.
-- `iam_study.json` is the structured source for integration in another quiz site: it includes `modules`, `lessons`, `case`, `questions`, `exams`, `glossary` and `sources`. Each question has a stable ID, module, optional lesson, level, four options, zero-based correct option index and explanation. The Certificate mode uses `level=Core`; Diploma includes all questions. The existing cafetier JavaScript schema was not changed; a mapping may be needed if importing into that engine.
-- `lessons.txt`, `exercises.txt`, `extra.txt`, `build.py` and `index.template.html` are editable sources. Run `python build.py` to regenerate the JSON, then replace `__DATA__` in the HTML template with the JSON content (escape `</` as `<\/` before embedding). IDs depend on question ordering; avoid reordering existing rows if preserving progress.
+## Study route
 
-## Features
+Use Topic review on Home or Syllabus to track the 58 numbered topics in this course. Certificate covers M1–M5, Diploma M1–M12. Start with the short lessons, then work through the decision exercises before revealing the reasoning. Check assumptions and units on paper. Use the module quiz and repeat missed items before taking a timed mock.
 
-12 modules; 70 compact lessons; 273 practice questions (117 core, 156 advanced); 12 worked case studies; 50 vocabulary flashcards. Some calculation questions are parameter variations of the same method. Certificate mocks sample 60 questions (20/10/10/10/10); Diploma mocks sample 70 (15 for M1, five for each other module). Scores use unrounded ratios: at least 65% overall and 50% in every module; Diploma distinction at 75% overall with every module passed. Exam timers continue against wall-clock time; on return to a timed exam, an expired exam is submitted. Practice feedback is immediate; exam feedback is delayed until submission. Progress, bookmarks and history are kept in localStorage. Export/import a JSON backup for moving devices. Data are local only; not synchronized across browsers/devices. Some browsers may restrict persistence when opening a local HTML file, so GitHub Pages or another normal HTTPS host is recommended.
+128 lessons, 59 additional decision exercises, 12 module cases, 390 questions and 50 vocabulary cards. Mocks sample across lessons within each module. Passing the practice threshold requires at least 65% overall and 50% per module. A five-question module therefore requires three correct answers. Diploma distinction starts at 75% overall with every module passed. No discretionary moderation is simulated.
+
+## Files
+
+Open index.html or serve the root through GitHub Pages. Progress remains in browser storage. Export a backup before moving browsers. Existing question identifiers are preserved. The editable data are in iam_study.json. Embed their JSON at the __DATA__ marker in index.template.html, escaping closing script tags, to regenerate index.html. Keep study_notes.md aligned when editing the course.
 
 ## Learning approach
 
@@ -20,11 +22,3 @@ Independent study aid, version 1.0, December 2026. English-language content. Not
 4. Use new scenarios and the original references to avoid memorizing answers. For Diploma, emphasize cross-functional judgment, financial appraisal, risk trade-offs, sustainability, change, suppliers and information governance. The IAM suggests about 150 hours for Certificate or 200 hours for Diploma depending on experience. This compact course is a revision framework and application workbook, not a claim to replace all of that study time or the complete official references.
 5. The module numbers and topic references follow the published IAM detailed syllabus v2.0. Read the current IAM exam pages and recommended references before booking; the study aid incorporates newer 2024 asset management terminology where appropriate, and does not reproduce the paywalled ISO standards. Sources are linked in the app.
 
-## Test scope
-
-Checked data validity, unique IDs/questions, availability of required questions in each module and JavaScript syntax. A Chromium mobile-viewport test (390 px, page loaded via set_content, storage simulated because the environment blocked file/HTTPS navigation) verified dashboard, lessons, practice correction, both exam question counts, module threshold, Diploma distinction and history/state restoration without JavaScript errors. Actual deployment, iOS Safari storage and real browser persistence across reloads have not been verified. No changes were made to any existing repository.
-
-
-## v2.0 — December 2026
-
-58 additional detailed lessons, one for each numbered IAM syllabus topic, and 58 applied questions. Original progress IDs and localStorage key retained. New learners start in Diploma mode. Existing users retain their selected level. The independent mock exam does not model IAM's discretionary borderline moderation. Consult the official syllabus and current references.
