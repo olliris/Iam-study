@@ -26,3 +26,13 @@ for k,z in vals.items():
  s=q['options'][q['answer']].replace('−','-').replace(',','')
  assert abs(float(re.search(r'-?[0-9]+(?:\.[0-9]+)?',s)[0])-z)<.00501,(k,s,z)
 print(len(vals),'additional numeric answer checks')
+transfer=[30-4-14-5-3,100*(1-.95*(1-.2**2)),32-18+4,round(6000*1.1**-1+6000*1.1**-2-10000),58-12-42,2*(85-75),100-62-8*5-3+9,9*5000/(15*2000),240-18-15+6,(90-30)/10-4]
+assert round(sum(4000*1.1**-t for t in (1,2,3))-10000,2)==-52.59
+assert abs((1-.98*.99)-.0298)<1e-10
+assert 24-19-2==3 and 30-12+5==23 and 55-10-8<39
+assert 130-120==10 and 65+24+2-4==87 and 8*6000/(2000*12)==2
+assert 24+16-7==33 and (48-12)/6-4==2
+for q,val in zip([q for q in qs if q['id'].startswith('Transfer-')],transfer,strict=True):
+ hits=[j for j,o in enumerate(q['options']) if abs(val-nums(o)[0]*(-1 if o.startswith('−') else 1))<.00001]
+ assert hits==[q['answer']],(q['id'],val,hits)
+print('10 transfer questions + case checkpoints OK')

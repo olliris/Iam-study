@@ -1180,6 +1180,20 @@ Annualised capital is 20 versus 15 for repeatable equivalent service. But a site
 
 </details>
 
+#### The last responsible purchase date
+
+An emergency fleet loses vendor support at the end of month 24. Procurement takes 5 months, delivery 9, qualification 3 and transition 2. Stages are sequential. No extension is signed. When would you commit if the board requires a two-month reserve? Identify the evidence that could change your plan.
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Work backwards. The chain takes 5 + 9 + 3 + 2 = 19 months. Readiness is required by month 24 − 2 = 22, so authorise procurement by month 3. This is a latest start, not a financial optimum. Have engineering confirm remaining life, purchasing validate lead times and operations witness acceptance before release. Compare an approved support bridge with earlier renewal on the same service horizon.
+
+Qualification now takes six months. The chain grows to 22 months. Start immediately to keep the reserve, or secure a validated bridge. A letter expressing interest in support is weak evidence. En français, la marge protège la date de mise en service, pas seulement la livraison.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
+
 ### 6.02 · Judgement: prioritizing competing risks (M6-D02)
 
 **Common cause**
@@ -1201,6 +1215,20 @@ When resources are limited, compare specific risk scenarios under common criteri
 <details><summary>Compare your answer</summary>
 
 Identify whether primary and fallback can be lost together. Compare service consequences against tolerance and determine whether any immediate escalation is required. Frequency rankings obscure single points of failure. Preserve a separate improvement stream for recurring losses and document the consequence of delaying it.
+
+</details>
+
+#### The common power feed
+
+Two dispatch consoles each have a 10% probability of failure during a shift conditional on site power working. Assume conditional independence. A power outage with probability 2% disables both. Estimate the probability of losing both and identify a useful control.
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Separate mutually exclusive paths. Power loss contributes 0.02. With power available, both fail with probability 0.10 × 0.10 = 0.01. Weight by 0.98 for power available. Total = 0.02 + 0.98 × 0.01 = 0.0298 or 2.98%. A third identical console still shares the power path. Investigate independent supply and test switchover under representative load.
+
+A shared network is discovered. The original 2.98% is conditional on the old model. Map dependencies and estimate joint outages before ranking options. En français, la redondance matérielle ne supprime pas une cause commune.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
 
 </details>
 
@@ -1228,6 +1256,20 @@ Define the surge scenario and minimum spare capacity. If 20 of 100 units must re
 
 </details>
 
+#### Buying availability
+
+Policy requires at least 98% availability over 1,000 scheduled hours. Offer A costs CHF 70k with 30 hours down, B costs 80k with 16 hours down. A standby service costs 6k and recovers 12 of A’s lost hours. Compare combinations using the lowest compliant cost. Assume the contract counts standby as available and all other outcomes match.
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+The loss allowance is (1 − 0.98) × 1,000 = 20 hours. A fails. A with cover costs 76k and loses 30 − 12 = 18 hours. B costs 4k more and loses 16 hours. Recommend A with cover subject to evidence of response time and capacity. Assign the service owner to reconcile downtime and standby records each period.
+
+If standby overlaps normal operations for five of the twelve hours, only seven are recovered. Loss becomes 23 hours and B is the only admissible offer. En français, vérifie les heures réellement récupérées avant de comparer les prix.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
+
 ### 6.04 · Judgement: finance and business consequences (M6-D04)
 
 **Financial judgement**
@@ -1252,6 +1294,20 @@ Net annual benefit is 20. Simple payback equals the horizon. At any positive dis
 
 </details>
 
+#### Released hours and cash
+
+A digital work order saves 600 hours per year. Of these, 200 eliminate paid overtime at CHF 60 per hour. The remaining staff stay on payroll. Annual support costs CHF 8,000 and implementation costs CHF 10,000 today. Is there a positive cash case over three years at 10% with year-end flows and no residual value?
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Avoided cash = 200 × 60 = 12,000. Net annual cash = 12,000 − 8,000 = 4,000. Present values = 4,000/1.1 + 4,000/1.21 + 4,000/1.331 = 3,636.36 + 3,305.79 + 3,005.26. Rounded total from unrounded terms = 9,947.41. Net present value = −52.59 CHF. Keep the 400 hours in a separate capacity ledger. Validate overtime against payroll and measure the backlog effect separately.
+
+One more avoided overtime hour per year adds 60 × 2.48685 ≈ CHF 149.21. The result changes sign. Ask for payroll evidence before claiming the benefit. La rentabilité dépend ici d’une hypothèse très fragile.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
+
 ### 6.05 · Judgement: investment portfolio constraints (M6-D05)
 
 **Portfolio judgement**
@@ -1267,6 +1323,20 @@ Build a portfolio from service obligations, strategic contribution, risk reducti
 **Example** · Three optional projects have positive NPV, but only one can use the annual outage. Select the combination and timing with highest feasible value, considering dependencies and consequences of postponement.
 
 **Exam trap** · Ranking projects independently does not necessarily optimize a constrained portfolio.
+
+#### A portfolio that can actually run
+
+Budget CHF 100k. Mandatory renewal M costs 30k. Data platform P costs 25k and has NPV −10k. Analytics A costs 45k, NPV +55k and requires P. Stock optimisation S costs 50k, NPV +39k. Benefits are incremental and independent where feasible. Which package maximises NPV? Ignore the common value of M.
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+After M, capacity is 70k. Feasible discretionary choices are nothing (0), P (−10), S (+39), P+A (+45). P+S costs 75 and A alone cannot operate. Approve M+P+A, conditional on platform acceptance before analytics. Do not subtract investment twice because NPV already includes it. Track actual adoption and forecast accuracy.
+
+If delay reduces the value of A by 8k, P+A falls to 37k. S now wins at 39k. An adverse shift over 6k reverses the ranking. Le coût d’opportunité est la valeur du meilleur ensemble abandonné.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
 
 #### Diploma case conference · constrained renewal
 
@@ -1326,6 +1396,20 @@ Sample decisions from initial report to resource allocation. Compare transaction
 
 </details>
 
+#### Offline work-order replay
+
+A fictional HxGN EAM pilot has 120 distinct signed completions. A disconnected device retries ten messages. The target shows 130 rows and 120 distinct source event IDs. How do you decide whether to release?
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Reconcile business events and consequences separately. Ten excess rows follow from 130 − 120, but distinct counts cannot prove that the correct 120 events arrived. Compare ID sets and payloads, then check status transitions, labour postings, parts issues and PM dates. Require a reproducible retry test with a stable event identifier, one intended effect and a controlled exception path. Retain the prior process until the owner witnesses recovery.
+
+Identical retries now update one row but stock is debited twice. Keep the gate closed. Trace downstream transactions and reconcile inventory before accepting. En français, une seule ligne visible ne garantit pas une seule opération métier.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
+
 ### 6.07 · Judgement: whole-life value and sustainability (M6-D07)
 
 **Value judgement**
@@ -1347,6 +1431,20 @@ Define service, horizon and stakeholder outcomes; screen mandatory requirements.
 <details><summary>Compare your answer</summary>
 
 Choose a functional unit such as 1,000 fulfilled requests. Include materials, transport, operation and retirement on the same boundary. If production saves 500 kg CO₂e and operation adds 0.1 kg per request, the advantage disappears after 5,000 requests before other impacts. Test actual utilisation and avoid counting recycling credits twice.
+
+</details>
+
+#### Value of making repairs possible
+
+Compare two equal-service options over four years with zero discount for this exercise. Sealed units cost CHF 50k now and 9k per year, disposal 6k. Repairable units cost 65k now and 6k per year, disposal 2k and a guaranteed 4k resale receipt. Which wins and what might reverse the result?
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Use a common boundary. Sealed = 50 + 4 × 9 + 6 = 92k. Repairable = 65 + 4 × 6 + 2 − 4 = 87k. Saving = 5k. Verify that disposal and resale relate to different components, and confirm the guarantee terms. Track waste and service continuity separately unless valued consistently. Avoid counting resale twice as a circularity credit.
+
+A training package costs 6k up front. The repairable option now costs 93k. Reassess non-financial value against the incremental 1k and check whether training serves more than one project. Un transfert de charges ne crée pas une économie.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
 
 </details>
 
@@ -1374,6 +1472,20 @@ Preserve versions, event times and exposure. Compare affected and unaffected con
 
 </details>
 
+#### Fewer failures, worse performance
+
+After retraining, failures fell from 12 to 8. Operating hours fell from 6,000 to 2,000. Compare observed rates and design a check on effectiveness.
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Before = 12/6,000 × 1,000 = 2 failures per thousand hours. After = 8/2,000 × 1,000 = 4. The rate doubled despite fewer events. Check event definitions, changing duties, unit mix and uncertainty with small counts. Trace the failure mechanism and observe the revised task. Do not infer the training caused deterioration.
+
+If a new alarm now detects minor events previously missed, reconstruct comparable severity classes. Preserve raw events and register any change in definition. Une hausse de détection peut ressembler à une baisse de fiabilité.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
+
 ### 6.09 · Judgement: information migration and assurance (M6-D09)
 
 **Migration judgement**
@@ -1398,6 +1510,20 @@ Reconcile identifiers, parent-child edges, effective dates, open jobs, next due 
 
 </details>
 
+#### Migration exceptions without double counting
+
+Among 500 assets, 24 lack verified dates, 16 have unresolved parent links and 7 have both issues. How many assets require investigation? Design a release gate.
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Add each list then remove the overlap once. 24 + 16 − 7 = 33 unique assets, or 33/500 = 6.6%. Quarantine affected decisions, reconcile to signed records, check hierarchy and regenerate due lists in a test area. The other 467 clear these two flags only. Sample for silent errors and obtain owner approval before switching over.
+
+A clean-looking parent carries an incorrect inherited maintenance rule. Trace all descendants and reconsider which services can be released independently. En français, l’absence d’exception détectée ne prouve pas l’exactitude.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
+
+</details>
+
 ### 6.10 · Judgement: supplier failure and recovery (M6-D10)
 
 **Supplier judgement**
@@ -1419,6 +1545,20 @@ Assess the contract, actual nonconformity, service consequence and immediate con
 <details><summary>Compare your answer</summary>
 
 Map rights to technical data, configuration, tooling, software, stock, warranties and subcontractors. Confirm lawful access and competence of the fallback provider. Prioritise minimum service and track temporary approvals. Exercise the transition with an actual data import and timed sample job.
+
+</details>
+
+#### When to activate a fallback
+
+A store has 48 serviceable kits and consumes six per week at a fixed rate. Twelve must remain in reserve. The incumbent will deliver at week 8. A qualified alternative needs four weeks after activation. When must you act?
+
+<details><summary>Reasoning and changed assumptions</summary>
+
+Usable buffer = 48 − 12 = 36 kits. Coverage = 36/6 = 6 weeks. The incumbent is two weeks late relative to the reserve boundary. Latest activation = 6 − 4 = week 2 if replacement stock becomes usable immediately. Confirm quantity, transport, qualification and actual receipt. Monitor weekly and trigger earlier if demand is uncertain.
+
+Two weeks of incoming checks now follow delivery. Start at week zero. If any slippage occurs, escalate to the service owner for other qualified cover. Le délai pertinent se termine à la disponibilité réelle en magasin.
+
+[IAM syllabus v2.0 · M6 · p. 13](https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13)
 
 </details>
 

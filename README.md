@@ -12,7 +12,7 @@ Independent English study material. The [IAM syllabi](https://theiam.org/self-st
 
 Use Topic review on Home or Syllabus to track the 58 numbered topics in this course. Certificate covers M1–M5, Diploma M1–M12. Start with the short lessons, then work through the decision exercises before revealing the reasoning. Check assumptions and units on paper. Use the module quiz and repeat missed items before taking a timed mock.
 
-128 lessons, 59 additional decision exercises, 12 module cases, 467 questions and 108 vocabulary cards. Mocks sample across lessons within each module. Passing the practice threshold requires at least 65% overall and 50% per module. A five-question module therefore requires three correct answers. Diploma distinction starts at 75% overall with every module passed. No discretionary moderation is simulated.
+128 lessons, 59 additional decision exercises, 12 module cases, 477 questions, 10 additional M6 decision cases and 108 vocabulary cards. Mocks sample across lessons within each module. Passing the practice threshold requires at least 65% overall and 50% per module. A five-question module therefore requires three correct answers. Diploma distinction starts at 75% overall with every module passed. No discretionary moderation is simulated.
 
 ## Files
 

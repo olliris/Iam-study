@@ -2,6 +2,14 @@
 
 **Partial assurance.** The 58 numbered topics have mapped study material. The mapping establishes where to study. It does not certify performance on unseen IAM questions. Starting revision 1773b544c4526eeffff4fb37bcbb16a68cbcdf49.
 
+## Second review · v3.2
+
+467 → 477 questions. Reworked 20 M6 items and added 10 independent calculations. 179 items now have option feedback. 348/477 keys are among the longest choices including ties. Counts in the first review below are historical.
+
+M6-D01 through M6-D10 each add a worked decision, a changed assumption and a French reminder. Search by title in the matrix. The syllabus identifies the topic. All operational rules and data in the new cases are fictional. Coverage stays partial until learners can transfer judgement to unfamiliar cases. Neither the financial assumptions nor the EAM acceptance checks are prescribed by IAM.
+
+Node tests with simulated DOM and storage exercise case rendering and mock regressions. Python checks ten additional question results. No physical iOS test. Previous attempt indices are retained and reviews display updated wording.
+
 ## Findings and changes
 
 - 12 modules and 128 lesson records retained. Added 12 extended seminars within those records, 58 bilingual topic guides and 77 questions. The bank moved from 390 to 467, the glossary from 50 to 108. The 12 original module cases remain available.
@@ -52,16 +60,16 @@ A = absent, I = insufficient, P = partial, C = correctly covered for the stated 
 | 5.02 | 12 | Investment comparison | M5-L02, M5-L03, M5-D02 | 23 | C | Rebuild cash or resource baseline |
 | 5.03 | 12 | Financial control | M5-L04, M5-D03 | 7 | C | Rebuild cash or resource baseline |
 | 5.04 | 12 | Business justification | M5-L05, M5-D04 | 7 | C | Rebuild cash or resource baseline |
-| 6.01 | 13 | Replacement timing | M6-L01, M6-D01 | 5 | P | Write a recommendation under new constraints |
-| 6.02 | 13 | Common cause | M6-L02, M6-D02 | 5 | P | Write a recommendation under new constraints |
-| 6.03 | 13 | Policy conflict | M6-L03, M6-D03 | 5 | P | Write a recommendation under new constraints |
-| 6.04 | 13 | Financial judgement | M6-L04, M6-D04 | 5 | P | Write a recommendation under new constraints |
-| 6.05 | 13 | Portfolio judgement | M6-L05, M6-D05 | 6 | P | Write a recommendation under new constraints |
-| 6.06 | 13 | Change judgement | M6-L06, M6-D06 | 5 | P | Write a recommendation under new constraints |
-| 6.07 | 13 | Value judgement | M6-L07, M6-D07 | 6 | P | Write a recommendation under new constraints |
-| 6.08 | 13 | Failure judgement | M6-L08, M6-D08 | 6 | P | Write a recommendation under new constraints |
-| 6.09 | 13 | Migration judgement | M6-L09, M6-D09 | 6 | P | Write a recommendation under new constraints |
-| 6.10 | 13 | Supplier judgement | M6-L10, M6-D10 | 5 | P | Write a recommendation under new constraints |
+| 6.01 | 13 | Replacement timing | M6-L01, M6-D01 | 6 | P | The last responsible purchase date · practise an unseen variant |
+| 6.02 | 13 | Common cause | M6-L02, M6-D02 | 6 | P | The common power feed · practise an unseen variant |
+| 6.03 | 13 | Policy conflict | M6-L03, M6-D03 | 6 | P | Buying availability · practise an unseen variant |
+| 6.04 | 13 | Financial judgement | M6-L04, M6-D04 | 6 | P | Released hours and cash · practise an unseen variant |
+| 6.05 | 13 | Portfolio judgement | M6-L05, M6-D05 | 7 | P | A portfolio that can actually run · practise an unseen variant |
+| 6.06 | 13 | Change judgement | M6-L06, M6-D06 | 6 | P | Offline work-order replay · practise an unseen variant |
+| 6.07 | 13 | Value judgement | M6-L07, M6-D07 | 7 | P | Value of making repairs possible · practise an unseen variant |
+| 6.08 | 13 | Failure judgement | M6-L08, M6-D08 | 7 | P | Fewer failures, worse performance · practise an unseen variant |
+| 6.09 | 13 | Migration judgement | M6-L09, M6-D09 | 7 | P | Migration exceptions without double counting · practise an unseen variant |
+| 6.10 | 13 | Supplier judgement | M6-L10, M6-D10 | 6 | P | When to activate a fallback · practise an unseen variant |
 | 7.01 | 14–15 | Information governance | M7-L01, M7-D01 | 6 | P | Test configuration and ownership on a migration |
 | 7.02 | 14–15 | Condition standards | M7-L02, M7-D02 | 7 | C | Test configuration and ownership on a migration |
 | 7.03 | 14–15 | System integration | M7-L03, M7-D03 | 6 | P | Test configuration and ownership on a migration |

@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "language": "en",
   "notice": "Independent study aid, not IAM-endorsed training or official exam questions. Examples are fictional; no employer production procedures are implied. Read the current official syllabus and recommended references.",
   "sources": [
@@ -1218,7 +1218,17 @@
             "fr": "La fermeture change la valeur terminale.",
             "method": "Common-horizon terminal value analysis"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "The last responsible purchase date",
+              "prompt": "An emergency fleet loses vendor support at the end of month 24. Procurement takes 5 months, delivery 9, qualification 3 and transition 2. Stages are sequential. No extension is signed. When would you commit if the board requires a two-month reserve? Identify the evidence that could change your plan.",
+              "work": "Work backwards. The chain takes 5 + 9 + 3 + 2 = 19 months. Readiness is required by month 24 − 2 = 22, so authorise procurement by month 3. This is a latest start, not a financial optimum. Have engineering confirm remaining life, purchasing validate lead times and operations witness acceptance before release. Compare an approved support bridge with earlier renewal on the same service horizon.",
+              "change": "Qualification now takes six months. The chain grows to 22 months. Start immediately to keep the reserve, or secure a validated bridge. A letter expressing interest in support is weak evidence. En français, la marge protège la date de mise en service, pas seulement la livraison.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D02",
@@ -1238,7 +1248,17 @@
             "fr": "Cherche ce qui peut neutraliser les deux secours.",
             "method": "Shared dependencies"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "The common power feed",
+              "prompt": "Two dispatch consoles each have a 10% probability of failure during a shift conditional on site power working. Assume conditional independence. A power outage with probability 2% disables both. Estimate the probability of losing both and identify a useful control.",
+              "work": "Separate mutually exclusive paths. Power loss contributes 0.02. With power available, both fail with probability 0.10 × 0.10 = 0.01. Weight by 0.98 for power available. Total = 0.02 + 0.98 × 0.01 = 0.0298 or 2.98%. A third identical console still shares the power path. Investigate independent supply and test switchover under representative load.",
+              "change": "A shared network is discovered. The original 2.98% is conditional on the old model. Map dependencies and estimate joint outages before ranking options. En français, la redondance matérielle ne supprime pas une cause commune.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D03",
@@ -1258,7 +1278,17 @@
             "fr": "Deux indicateurs peuvent pousser en sens opposés.",
             "method": "Reconcile incentives and authority"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "Buying availability",
+              "prompt": "Policy requires at least 98% availability over 1,000 scheduled hours. Offer A costs CHF 70k with 30 hours down, B costs 80k with 16 hours down. A standby service costs 6k and recovers 12 of A’s lost hours. Compare combinations using the lowest compliant cost. Assume the contract counts standby as available and all other outcomes match.",
+              "work": "The loss allowance is (1 − 0.98) × 1,000 = 20 hours. A fails. A with cover costs 76k and loses 30 − 12 = 18 hours. B costs 4k more and loses 16 hours. Recommend A with cover subject to evidence of response time and capacity. Assign the service owner to reconcile downtime and standby records each period.",
+              "change": "If standby overlaps normal operations for five of the twelve hours, only seven are recovered. Loss becomes 23 hours and B is the only admissible offer. En français, vérifie les heures réellement récupérées avant de comparer les prix.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D04",
@@ -1278,7 +1308,17 @@
             "fr": "Cherche la facture qui disparaît.",
             "method": "Expenditure actually displaced"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "Released hours and cash",
+              "prompt": "A digital work order saves 600 hours per year. Of these, 200 eliminate paid overtime at CHF 60 per hour. The remaining staff stay on payroll. Annual support costs CHF 8,000 and implementation costs CHF 10,000 today. Is there a positive cash case over three years at 10% with year-end flows and no residual value?",
+              "work": "Avoided cash = 200 × 60 = 12,000. Net annual cash = 12,000 − 8,000 = 4,000. Present values = 4,000/1.1 + 4,000/1.21 + 4,000/1.331 = 3,636.36 + 3,305.79 + 3,005.26. Rounded total from unrounded terms = 9,947.41. Net present value = −52.59 CHF. Keep the 400 hours in a separate capacity ledger. Validate overtime against payroll and measure the backlog effect separately.",
+              "change": "One more avoided overtime hour per year adds 60 × 2.48685 ≈ CHF 149.21. The result changes sign. Ask for payroll evidence before claiming the benefit. La rentabilité dépend ici d’une hypothèse très fragile.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D05",
@@ -1326,7 +1366,17 @@
               31
             ],
             "caption": "Net present benefit in common units. Double-counting reverses the ranking."
-          }
+          },
+          "drills": [
+            {
+              "title": "A portfolio that can actually run",
+              "prompt": "Budget CHF 100k. Mandatory renewal M costs 30k. Data platform P costs 25k and has NPV −10k. Analytics A costs 45k, NPV +55k and requires P. Stock optimisation S costs 50k, NPV +39k. Benefits are incremental and independent where feasible. Which package maximises NPV? Ignore the common value of M.",
+              "work": "After M, capacity is 70k. Feasible discretionary choices are nothing (0), P (−10), S (+39), P+A (+45). P+S costs 75 and A alone cannot operate. Approve M+P+A, conditional on platform acceptance before analytics. Do not subtract investment twice because NPV already includes it. Track actual adoption and forecast accuracy.",
+              "change": "If delay reduces the value of A by 8k, P+A falls to 37k. S now wins at 39k. An adverse shift over 6k reverses the ranking. Le coût d’opportunité est la valeur du meilleur ensemble abandonné.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D06",
@@ -1346,7 +1396,17 @@
             "fr": "Comprends le travail réel avant de former à nouveau.",
             "method": "Observe transactions across shifts"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "Offline work-order replay",
+              "prompt": "A fictional HxGN EAM pilot has 120 distinct signed completions. A disconnected device retries ten messages. The target shows 130 rows and 120 distinct source event IDs. How do you decide whether to release?",
+              "work": "Reconcile business events and consequences separately. Ten excess rows follow from 130 − 120, but distinct counts cannot prove that the correct 120 events arrived. Compare ID sets and payloads, then check status transitions, labour postings, parts issues and PM dates. Require a reproducible retry test with a stable event identifier, one intended effect and a controlled exception path. Retain the prior process until the owner witnesses recovery.",
+              "change": "Identical retries now update one row but stock is debited twice. Keep the gate closed. Trace downstream transactions and reconcile inventory before accepting. En français, une seule ligne visible ne garantit pas une seule opération métier.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D07",
@@ -1366,7 +1426,17 @@
             "fr": "Identifie le poids qui inverse la décision.",
             "method": "Sensitivity to value judgements"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "Value of making repairs possible",
+              "prompt": "Compare two equal-service options over four years with zero discount for this exercise. Sealed units cost CHF 50k now and 9k per year, disposal 6k. Repairable units cost 65k now and 6k per year, disposal 2k and a guaranteed 4k resale receipt. Which wins and what might reverse the result?",
+              "work": "Use a common boundary. Sealed = 50 + 4 × 9 + 6 = 92k. Repairable = 65 + 4 × 6 + 2 − 4 = 87k. Saving = 5k. Verify that disposal and resale relate to different components, and confirm the guarantee terms. Track waste and service continuity separately unless valued consistently. Avoid counting resale twice as a circularity credit.",
+              "change": "A training package costs 6k up front. The repairable option now costs 93k. Reassess non-financial value against the incremental 1k and check whether training serves more than one project. Un transfert de charges ne crée pas une économie.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D08",
@@ -1386,7 +1456,17 @@
             "fr": "Deux changements simultanés brouillent l’attribution.",
             "method": "Controlled comparison of changes"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "Fewer failures, worse performance",
+              "prompt": "After retraining, failures fell from 12 to 8. Operating hours fell from 6,000 to 2,000. Compare observed rates and design a check on effectiveness.",
+              "work": "Before = 12/6,000 × 1,000 = 2 failures per thousand hours. After = 8/2,000 × 1,000 = 4. The rate doubled despite fewer events. Check event definitions, changing duties, unit mix and uncertainty with small counts. Trace the failure mechanism and observe the revised task. Do not infer the training caused deterioration.",
+              "change": "If a new alarm now detects minor events previously missed, reconstruct comparable severity classes. Preserve raw events and register any change in definition. Une hausse de détection peut ressembler à une baisse de fiabilité.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D09",
@@ -1406,7 +1486,17 @@
             "fr": "Contrôle les liens entre objets, pas seulement les totaux.",
             "method": "Compare stable relationship keys"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "Migration exceptions without double counting",
+              "prompt": "Among 500 assets, 24 lack verified dates, 16 have unresolved parent links and 7 have both issues. How many assets require investigation? Design a release gate.",
+              "work": "Add each list then remove the overlap once. 24 + 16 − 7 = 33 unique assets, or 33/500 = 6.6%. Quarantine affected decisions, reconcile to signed records, check hierarchy and regenerate due lists in a test area. The other 467 clear these two flags only. Sample for silent errors and obtain owner approval before switching over.",
+              "change": "A clean-looking parent carries an incorrect inherited maintenance rule. Trace all descendants and reconsider which services can be released independently. En français, l’absence d’exception détectée ne prouve pas l’exactitude.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         },
         {
           "id": "M6-D10",
@@ -1426,7 +1516,17 @@
             "fr": "Teste la reprise avec un autre prestataire.",
             "method": "Witnessed data transfer to a successor"
           },
-          "pages": "13"
+          "pages": "13",
+          "drills": [
+            {
+              "title": "When to activate a fallback",
+              "prompt": "A store has 48 serviceable kits and consumes six per week at a fixed rate. Twelve must remain in reserve. The incumbent will deliver at week 8. A qualified alternative needs four weeks after activation. When must you act?",
+              "work": "Usable buffer = 48 − 12 = 36 kits. Coverage = 36/6 = 6 weeks. The incumbent is two weeks late relative to the reserve boundary. Latest activation = 6 − 4 = week 2 if replacement stock becomes usable immediately. Confirm quantity, transport, qualification and actual receipt. Monitor weekly and trigger earlier if demand is uncertain.",
+              "change": "Two weeks of incoming checks now follow delivery. Start at week zero. If any slippage occurs, escalate to the service owner for other qualified cover. Le délai pertinent se termine à la disponibilité réelle en magasin.",
+              "url": "https://theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf#page=13",
+              "label": "IAM syllabus v2.0 · M6 · p. 13"
+            }
+          ]
         }
       ],
       "certificate": false,
@@ -3469,13 +3569,19 @@
       "level": "Diploma",
       "question": "A supplier announces end-of-support in two years. Which response is strongest?",
       "options": [
-        "Replace all assets immediately without assessment",
-        "Ignore because today's availability is high",
-        "Assess lifecycle alternatives, spare risk, service continuity and transition timing",
-        "Use book value as the only criterion"
+        "Order parts for the remaining book life",
+        "Set retirement at the support expiry date",
+        "Compare support bridges and renewal lead times",
+        "Extend the current preventive maintenance plan"
       ],
       "answer": 2,
-      "explanation": "Assess lifecycle alternatives, spare risk, service continuity and transition timing. In practice, identify required service and mandatory constraints before comparing options. Define a baseline and common horizon; assess reliability, condition, obsolescence, downtime, spares, cost, risk, transition and residual value. Obtain evidence from operations, engineering, finance and suppliers. Make a recommendation conditional on key assumptions and specify when to revisit it."
+      "explanation": "Establish exposure, remaining capability and the last safe commitment date before a last-time buy closes.",
+      "reasons": [
+        "Book life is an accounting horizon. It gives neither future demand nor storage life.",
+        "Loss of support changes risk. It does not by itself establish the most valuable retirement date.",
+        "Establish exposure, remaining capability and the last safe commitment date before a last-time buy closes.",
+        "More work cannot restore withdrawn software support or unavailable repair capability."
+      ]
     },
     {
       "id": "M6-Q002",
@@ -3484,28 +3590,40 @@
       "level": "Diploma",
       "question": "A replacement project needs a service outage. What should the business case include?",
       "options": [
-        "A promise that outages never happen",
-        "Only the purchase price",
-        "The acquisition price and the annual depreciation profile",
-        "Continuity arrangements, outage cost, dependencies and transition risks"
+        "The reduction in annual repair expenditure",
+        "The contractor’s guarantee of completion",
+        "The accounting loss on the retired unit",
+        "Cover, disruption cost and recovery options"
       ],
       "answer": 3,
-      "explanation": "Continuity arrangements, outage cost, dependencies and transition risks. In practice, identify required service and mandatory constraints before comparing options. Define a baseline and common horizon; assess reliability, condition, obsolescence, downtime, spares, cost, risk, transition and residual value. Obtain evidence from operations, engineering, finance and suppliers. Make a recommendation conditional on key assumptions and specify when to revisit it."
+      "explanation": "Establish how service will continue if the changeover overruns and cost that exposure.",
+      "reasons": [
+        "Recurring savings do not price a temporary loss of service.",
+        "Damages may recover money but do not provide continuity.",
+        "Asset disposal has a different timing and impact from the outage.",
+        "Establish how service will continue if the changeover overruns and cost that exposure."
+      ]
     },
     {
       "id": "M6-Q003",
       "module": "M6",
       "lesson": "M6-L02",
       "level": "Diploma",
-      "question": "Two options reduce equal expected financial loss, but one addresses a mandatory safety obligation. Which is appropriate?",
+      "question": "Two options have equal expected financial benefit. Only one meets a binding safety deadline and the budget can fund only one. What should the board do?",
       "options": [
-        "Meet mandatory obligations first and optimize remaining feasible choices",
-        "Ignore the safety obligation if loss estimates are equal",
-        "Pick randomly",
-        "Choose the lowest upfront cost regardless of compliance"
+        "Fund compliance and reassess residual exposure",
+        "Select the faster discounted payback first",
+        "Choose the lower cost per expected loss avoided",
+        "Split the budget between both risk treatments"
       ],
       "answer": 0,
-      "explanation": "Meet mandatory obligations first and optimize remaining feasible choices. Prioritize interventions using agreed service requirements and risk criteria. Separate asset condition from consequences of failure. Examine uncertainty, common-cause failures and potential risk transfer. Consider temporary controls while the permanent intervention is delivered; document residual exposure and escalate unacceptable risk."
+      "explanation": "The duty constrains the feasible set. Compare the remaining feasible uses of funds after providing for compliance.",
+      "reasons": [
+        "The duty constrains the feasible set. Compare the remaining feasible uses of funds after providing for compliance.",
+        "Payback can delay an obligation past its deadline.",
+        "This ranks efficiency without checking admissibility.",
+        "Partial delivery may leave a mandatory control ineffective."
+      ]
     },
     {
       "id": "M6-Q004",
@@ -3514,13 +3632,19 @@
       "level": "Diploma",
       "question": "A temporary mitigation is proposed. What must it have?",
       "options": [
-        "No expiry date",
-        "Defined effectiveness, owner, duration, monitoring and escalation criteria",
-        "An undocumented acceptance",
-        "A lower risk score without evidence"
+        "A forecast cost and budget contingency",
+        "An owner, checks and expiry conditions",
+        "An assigned installer and purchase deadline",
+        "A revised likelihood in the risk register"
       ],
       "answer": 1,
-      "explanation": "Defined effectiveness, owner, duration, monitoring and escalation criteria. Prioritize interventions using agreed service requirements and risk criteria. Separate asset condition from consequences of failure. Examine uncertainty, common-cause failures and potential risk transfer. Consider temporary controls while the permanent intervention is delivered; document residual exposure and escalate unacceptable risk."
+      "explanation": "Name the accountable person, test the effect, specify escalation and prevent tacit indefinite extension.",
+      "reasons": [
+        "Funding does not establish that the measure actually controls exposure.",
+        "Name the accountable person, test the effect, specify escalation and prevent tacit indefinite extension.",
+        "Installation is a milestone. The control may fail while in use.",
+        "An estimate alone supplies no evidence of ongoing protection."
+      ]
     },
     {
       "id": "M6-Q005",
@@ -3529,13 +3653,19 @@
       "level": "Diploma",
       "question": "A director requests a new EAM system without defined objectives. What is the best first action?",
       "options": [
-        "Copy another organization's configuration",
-        "Buy licenses before analyzing needs",
-        "Measure only login counts",
-        "Clarify service outcomes, process gaps and decision requirements"
+        "Obtain comparable bids for the existing feature list",
+        "Select a pilot covering the largest operating site",
+        "Migrate the master data to a neutral staging area",
+        "Agree service gaps and measurable outcomes"
       ],
       "answer": 3,
-      "explanation": "Clarify service outcomes, process gaps and decision requirements. When asked to implement an EAM or reliability programme, start with the organizational outcomes and current capability gap. Define the scope, sponsor, baseline, objectives, benefits, decision rights, funding and acceptance criteria. Build a roadmap that integrates work processes, data, people and technology."
+      "explanation": "Translate the sponsor’s concern into observable results and compare process, data and technology options.",
+      "reasons": [
+        "This locks in requirements before diagnosing the gap.",
+        "Size is a weak proxy for the problem to be solved.",
+        "Useful after defining scope, data needs and ownership.",
+        "Translate the sponsor’s concern into observable results and compare process, data and technology options."
+      ]
     },
     {
       "id": "M6-Q006",
@@ -3544,13 +3674,19 @@
       "level": "Diploma",
       "question": "What shows strategic success after rollout?",
       "options": [
-        "More database tables alone",
-        "A larger IT budget",
-        "Improved target service outcomes with controlled risk and documented benefits",
-        "More mandatory fields alone"
+        "Higher adoption across all operating sites",
+        "Delivery within the approved investment envelope",
+        "Sustained improvement against service targets",
+        "Fewer work orders open at each month end"
       ],
       "answer": 2,
-      "explanation": "Improved target service outcomes with controlled risk and documented benefits. When asked to implement an EAM or reliability programme, start with the organizational outcomes and current capability gap. Define the scope, sponsor, baseline, objectives, benefits, decision rights, funding and acceptance criteria. Build a roadmap that integrates work processes, data, people and technology."
+      "explanation": "Compare with baseline and check risk and cost guardrails before attributing benefit.",
+      "reasons": [
+        "Usage measures uptake and can rise while delays persist.",
+        "Budget control measures delivery performance.",
+        "Compare with baseline and check risk and cost guardrails before attributing benefit.",
+        "A mass closure or lower intake can shrink a backlog without restoring readiness."
+      ]
     },
     {
       "id": "M6-Q007",
@@ -3559,13 +3695,19 @@
       "level": "Diploma",
       "question": "The same labour saving appears in two benefit categories. What should you do?",
       "options": [
-        "Hide one category from finance",
-        "Discard all financial analysis",
-        "Remove double counting and clarify the benefit baseline",
-        "Count both to strengthen NPV"
+        "Allocate both estimates to separate cost centres",
+        "Apply a conservative discount to each estimate",
+        "Reconcile the hours and count each benefit once",
+        "Recognise one estimate as avoided future overtime"
       ],
       "answer": 2,
-      "explanation": "Remove double counting and clarify the benefit baseline. Use a structured investment paper with baseline, feasible options, assumptions, discounted cash flows, risks, nonfinancial criteria, implementation and benefit owners. Escalate uncertainty; a positive NPV is not permission to breach constraints. Review outcomes after commissioning."
+      "explanation": "Trace the baseline resource to a single realized outcome. Separate released capacity from expenditure avoided.",
+      "reasons": [
+        "Changing the reporting boundary leaves the same hours claimed twice.",
+        "A haircut cannot establish whether the same hours overlap.",
+        "Trace the baseline resource to a single realized outcome. Separate released capacity from expenditure avoided.",
+        "Overtime avoidance needs independent evidence of a future cash outflow."
+      ]
     },
     {
       "id": "M6-Q008",
@@ -3574,13 +3716,19 @@
       "level": "Diploma",
       "question": "Which decision is defensible under uncertain demand?",
       "options": [
-        "Assume demand cannot change",
-        "Compare scenario results and choose a feasible option with documented assumptions",
-        "Ignore operational constraints",
-        "Choose the highest forecast without challenge"
+        "Fund the plan with the highest central forecast return",
+        "Test feasible plans across demand scenarios",
+        "Design immediately for the highest forecast demand",
+        "Adopt the smallest irreversible commitment available"
       ],
       "answer": 1,
-      "explanation": "Compare scenario results and choose a feasible option with documented assumptions. Use a structured investment paper with baseline, feasible options, assumptions, discounted cash flows, risks, nonfinancial criteria, implementation and benefit owners. Escalate uncertainty; a positive NPV is not permission to breach constraints. Review outcomes after commissioning."
+      "explanation": "Look for decisions that survive plausible futures and specify when to exercise options.",
+      "reasons": [
+        "The central scenario may hide an unaffordable downside.",
+        "Look for decisions that survive plausible futures and specify when to exercise options.",
+        "Unused capacity has a cost. Expansion can sometimes be staged.",
+        "A low initial commitment can miss the lead time needed to maintain service."
+      ]
     },
     {
       "id": "M6-Q009",
@@ -3589,13 +3737,19 @@
       "level": "Diploma",
       "question": "A high-NPV project cannot operate until another project is delivered. What should planners do?",
       "options": [
-        "Cancel every lower-NPV project",
-        "Evaluate dependencies and sequence both in the portfolio",
-        "Fund the first independently",
-        "Ignore the dependency because NPV is high"
+        "Rank both independently by their standalone returns",
+        "Appraise the package and sequence the dependency",
+        "Reserve the enabler for the following funding cycle",
+        "Charge the prerequisite to a separate programme budget"
       ],
       "answer": 1,
-      "explanation": "Evaluate dependencies and sequence both in the portfolio. Budget limits require comparison across competing proposals. Establish mandatory interventions first, rank discretionary options using value, risk and service contribution, then consider dependencies and delivery capacity. A project may be valuable but infeasible this year. Reassess the portfolio when assumptions or priorities change."
+      "explanation": "Include incremental enabling costs and shift benefits to when the service can operate.",
+      "reasons": [
+        "Separate rankings can reject a necessary enabler with no standalone benefit.",
+        "Include incremental enabling costs and shift benefits to when the service can operate.",
+        "This may be possible, but it changes the forecast benefits and feasibility.",
+        "Different funding does not remove resource needs or operational dependencies."
+      ]
     },
     {
       "id": "M6-Q010",
@@ -3604,43 +3758,61 @@
       "level": "Diploma",
       "question": "A budget is cut mid-year. What is appropriate?",
       "options": [
-        "Hide deferred critical tasks",
-        "Stop tracking benefits",
-        "Reduce all budgets equally without assessment",
-        "Reprioritize using approved criteria, mandatory work and risk escalation"
+        "Reduce each remaining allocation proportionally",
+        "Protect the projects with the largest spend to date",
+        "Defer projects with the most distant cash receipts",
+        "Reassess remaining value and constraints"
       ],
       "answer": 3,
-      "explanation": "Reprioritize using approved criteria, mandatory work and risk escalation. Budget limits require comparison across competing proposals. Establish mandatory interventions first, rank discretionary options using value, risk and service contribution, then consider dependencies and delivery capacity. A project may be valuable but infeasible this year. Reassess the portfolio when assumptions or priorities change."
+      "explanation": "Protect obligations, model termination costs, dependencies and risk, then obtain authority for changes.",
+      "reasons": [
+        "Equal reductions can leave several unusable partial projects.",
+        "Past spend is sunk. Check future exit costs separately.",
+        "A long lead time may make immediate action essential.",
+        "Protect obligations, model termination costs, dependencies and risk, then obtain authority for changes."
+      ]
     },
     {
       "id": "M6-Q011",
       "module": "M6",
       "lesson": "M6-L06",
       "level": "Diploma",
-      "question": "What is the best evidence before go-live?",
+      "question": "Evidence of readiness for a critical work-order system is strongest in which record?",
       "options": [
-        "Completion of a slide presentation",
-        "All users received the same password",
-        "A vendor's verbal assurance",
-        "Successful acceptance tests, data reconciliation, authorized readiness and recovery plan"
+        "A signed register of completed training attendance",
+        "A supplier report of passed component tests",
+        "A reconciled total for each imported entity type",
+        "A witnessed operational and recovery trial"
       ],
       "answer": 3,
-      "explanation": "Successful acceptance tests, data reconciliation, authorized readiness and recovery plan. Map as-is and to-be workflows; identify decisions, interfaces, controls and role impacts. Establish sponsor and product owner, phased implementation, user acceptance testing, training, data reconciliation and rollback. Measure adoption and actual outcomes. Distinguish configuration defects from process or training problems."
+      "explanation": "Exercise representative user roles with reconciled data, include exception paths and verify the fallback against acceptance criteria.",
+      "reasons": [
+        "Attendance does not demonstrate correct execution.",
+        "Interfaces and emergency recovery can still fail.",
+        "Totals miss incorrect links and workflow behaviour.",
+        "Exercise representative user roles with reconciled data, include exception paths and verify the fallback against acceptance criteria."
+      ]
     },
     {
       "id": "M6-Q012",
       "module": "M6",
       "lesson": "M6-L06",
       "level": "Diploma",
-      "question": "Users bypass the new workflow. What is the best first step?",
+      "question": "Users bypass a new workflow. Immediate exposure has been contained. What should the change lead do first to diagnose the problem?",
       "options": [
-        "Punish all users immediately",
-        "Add mandatory fields indiscriminately",
-        "Delete the workflow",
-        "Investigate barriers and process fit with users, then address root causes"
+        "Issue a refresher course on the approved sequence",
+        "Remove workarounds in the next permissions release",
+        "Add supervisor approval for every skipped activity",
+        "Observe actual work and identify barriers"
       ],
       "answer": 3,
-      "explanation": "Investigate barriers and process fit with users, then address root causes. Map as-is and to-be workflows; identify decisions, interfaces, controls and role impacts. Establish sponsor and product owner, phased implementation, user acceptance testing, training, data reconciliation and rollback. Measure adoption and actual outcomes. Distinguish configuration defects from process or training problems."
+      "explanation": "After containing any immediate exposure, compare an observed bypass with the intended workflow, permissions and constraints.",
+      "reasons": [
+        "Training helps a knowledge gap. It will not fix inaccessible screens.",
+        "Removing an alternative without understanding demand may halt service.",
+        "Extra approvals may shift the bottleneck without removing its cause.",
+        "After containing any immediate exposure, compare an observed bypass with the intended workflow, permissions and constraints."
+      ]
     },
     {
       "id": "M6-Q013",
@@ -3649,13 +3821,19 @@
       "level": "Diploma",
       "question": "A department saves money by shifting repair cost to another department. What is the correct measure?",
       "options": [
-        "Total organizational cost and service/risk impact",
-        "The number of transferred invoices",
-        "The first department's saving alone",
-        "The second department's headcount alone"
+        "Enterprise cost and service consequences",
+        "The maintenance department’s net cost variance",
+        "The internal invoicing rate per completed repair",
+        "The receiving unit’s incremental expenditure"
       ],
       "answer": 0,
-      "explanation": "Total organizational cost and service/risk impact. Translate nonfinancial service outcomes into explicit criteria and compare alternatives over a consistent horizon. Use cost models with sensitivity, then assess compliance and residual risk. Avoid transferring cost from maintenance to operations or risk to another department merely to improve local KPIs."
+      "explanation": "Consolidate internal transfers, then compare actual resources, outage exposure and service delivered.",
+      "reasons": [
+        "Consolidate internal transfers, then compare actual resources, outage exposure and service delivered.",
+        "A transfer can improve that figure while total cost rises.",
+        "Transfer prices can move without any change in resource consumption.",
+        "This ignores expenditure displaced elsewhere and service effects."
+      ]
     },
     {
       "id": "M6-Q014",
@@ -3664,13 +3842,19 @@
       "level": "Diploma",
       "question": "An option has higher cost but substantially better service. What is needed?",
       "options": [
-        "Automatic acceptance",
-        "A documented comparison of incremental benefits, risks and costs against objectives",
-        "Ignore service performance",
-        "Automatic rejection"
+        "A new baseline incorporating the improved service",
+        "An incremental value and affordability case",
+        "An allocation of extra costs to service users",
+        "A ranking based on absolute service performance"
       ],
       "answer": 1,
-      "explanation": "A documented comparison of incremental benefits, risks and costs against objectives. Translate nonfinancial service outcomes into explicit criteria and compare alternatives over a consistent horizon. Use cost models with sensitivity, then assess compliance and residual risk. Avoid transferring cost from maintenance to operations or risk to another department merely to improve local KPIs."
+      "explanation": "Compare added outcomes against extra life-cycle cost, risk, constraints and the next best use of funds.",
+      "reasons": [
+        "Resetting the baseline before appraisal hides the incremental value.",
+        "Compare added outcomes against extra life-cycle cost, risk, constraints and the next best use of funds.",
+        "Charging identifies who pays, without establishing whether the outcome is worth buying.",
+        "This omits the resources sacrificed to obtain the higher performance."
+      ]
     },
     {
       "id": "M6-Q015",
@@ -3679,43 +3863,61 @@
       "level": "Diploma",
       "question": "What is the best evidence of corrective action effectiveness?",
       "options": [
-        "An email announcing success",
-        "Reduced recurrence and verified control performance over an appropriate period",
-        "A new part number",
-        "A closed action record only"
+        "A signed corrective action closure record",
+        "Verified control and lower exposure-adjusted recurrence",
+        "A longer failure-free interval in calendar days",
+        "A higher completion rate for the amended task"
       ],
       "answer": 1,
-      "explanation": "Reduced recurrence and verified control performance over an appropriate period. Secure the situation and preserve evidence through authorized processes. Identify failure mode, direct causes, contributing factors and underlying organizational causes. Select corrective actions that address causal mechanisms; assign ownership and verify effectiveness. Share learning across relevant asset classes."
+      "explanation": "Use comparable exposure, check the intended mechanism and investigate competing explanations.",
+      "reasons": [
+        "It shows administrative completion. It does not test the mechanism.",
+        "Use comparable exposure, check the intended mechanism and investigate competing explanations.",
+        "Idle equipment can extend this interval without any reliability gain.",
+        "A completed task can still fail to address the relevant failure mode."
+      ]
     },
     {
       "id": "M6-Q016",
       "module": "M6",
       "lesson": "M6-L08",
       "level": "Diploma",
-      "question": "A failure repeats after operator retraining. What next?",
+      "question": "A failure repeats after operator retraining. The equipment has been secured. What should investigators do next?",
       "options": [
-        "Reassess root causes, design and process conditions",
-        "Delete the failure record",
-        "Repeat training forever without investigation",
-        "Assume negligence without evidence"
+        "Reopen the causal analysis using event evidence",
+        "Shorten the refresher cycle for affected operators",
+        "Replace the failed assembly with the latest revision",
+        "Extend the same training to the remaining sites"
       ],
       "answer": 0,
-      "explanation": "Reassess root causes, design and process conditions. Secure the situation and preserve evidence through authorized processes. Identify failure mode, direct causes, contributing factors and underlying organizational causes. Select corrective actions that address causal mechanisms; assign ownership and verify effectiveness. Share learning across relevant asset classes."
+      "explanation": "Once contained, test whether task design, equipment, work conditions or verification allow the same failure.",
+      "reasons": [
+        "Once contained, test whether task design, equipment, work conditions or verification allow the same failure.",
+        "This assumes skill decay without testing other mechanisms.",
+        "A design change needs evidence of the failure mode it controls.",
+        "Replicating an unproven action may propagate a weak control."
+      ]
     },
     {
       "id": "M6-Q017",
       "module": "M6",
       "lesson": "M6-L09",
       "level": "Diploma",
-      "question": "What is a strong migration acceptance criterion?",
+      "question": "Which acceptance criterion best addresses incorrect maintenance scheduling after a migration?",
       "options": [
-        "Reconciled counts, validated relationships and resolved critical exceptions",
-        "The shortest migration time",
-        "No error pop-up only",
-        "All columns copied regardless of validity"
+        "Verified links, due dates and resolved critical exceptions",
+        "Matching record counts for assets and inspections",
+        "Agreement between exported and imported file hashes",
+        "A low rejection rate across the complete inventory"
       ],
       "answer": 0,
-      "explanation": "Reconciled counts, validated relationships and resolved critical exceptions. Define required fields and authoritative sources before migrating. Profile data, map keys and units, deduplicate using verified rules, transform and validate, reconcile counts and exceptions, obtain sign-off and control cutover. Retain traceability and rollback. Monitor quality after migration."
+      "explanation": "Reconcile source to target, sample back to physical evidence and check that critical workflows trigger correctly.",
+      "reasons": [
+        "Reconcile source to target, sample back to physical evidence and check that critical workflows trigger correctly.",
+        "Equal counts can conceal a swap between assets.",
+        "Transport integrity cannot prove correct semantic mapping.",
+        "Rare errors can cluster in the highest consequence population."
+      ]
     },
     {
       "id": "M6-Q018",
@@ -3724,13 +3926,19 @@
       "level": "Diploma",
       "question": "A migration lacks critical inspection due dates. What is the best response?",
       "options": [
-        "Ignore the missing fields",
-        "Mark all assets serviceable",
-        "Prevent unsafe reliance, resolve exceptions and verify before operational acceptance",
-        "Set all dates to today without evidence"
+        "Assign the next standard interval from migration day",
+        "Use the latest work order date as the inspection date",
+        "Block reliance and reconstruct dates from evidence",
+        "Accept entries that pass the target date format check"
       ],
       "answer": 2,
-      "explanation": "Prevent unsafe reliance, resolve exceptions and verify before operational acceptance. Define required fields and authoritative sources before migrating. Profile data, map keys and units, deduplicate using verified rules, transform and validate, reconcile counts and exceptions, obtain sign-off and control cutover. Retain traceability and rollback. Monitor quality after migration."
+      "explanation": "Use an authorized interim process, trace signed records and obtain validation before release.",
+      "reasons": [
+        "This silently resets prior elapsed time and can defer overdue work.",
+        "An unrelated repair does not establish completion of a required inspection.",
+        "Use an authorized interim process, trace signed records and obtain validation before release.",
+        "A valid format cannot restore missing history or confirm when work took place."
+      ]
     },
     {
       "id": "M6-Q019",
@@ -3739,13 +3947,19 @@
       "level": "Diploma",
       "question": "A sole supplier has deteriorating delivery performance. What is most appropriate?",
       "options": [
-        "Stop measuring turnaround",
-        "Only increase penalties without continuity planning",
-        "Assess service risk, require improvement and prepare feasible contingency",
-        "Wait for total failure"
+        "Increase the penalty for each late delivery",
+        "Increase all stocks by the same number of weeks",
+        "Protect critical demand and agree recovery triggers",
+        "Wait for the next tender to introduce dual sourcing"
       ],
       "answer": 2,
-      "explanation": "Assess service risk, require improvement and prepare feasible contingency. Review contracted obligations, actual performance and business impact. Contain immediate risk, notify the supplier, investigate root causes and enforce corrective action. Evaluate continuity options, inventory, second sourcing, contract remedies and exit arrangements. Maintain evidence and verify future performance."
+      "explanation": "Estimate time to shortage, secure qualified cover, set a monitored recovery plan and trigger alternatives early.",
+      "reasons": [
+        "Compensation does not restore service during a shortage.",
+        "This ignores variation in criticality, shelf life and substitution.",
+        "Estimate time to shortage, secure qualified cover, set a monitored recovery plan and trigger alternatives early.",
+        "An eventual procurement change may arrive after service fails."
+      ]
     },
     {
       "id": "M6-Q020",
@@ -3754,13 +3968,19 @@
       "level": "Diploma",
       "question": "A supplier proposes a cheaper unqualified component. What is appropriate?",
       "options": [
-        "Accept because cost falls",
-        "Change the specification retroactively",
-        "Require technical conformity and authorized approval before use",
-        "Use it first and assess later"
+        "Accept a warranty covering consequential financial loss",
+        "Approve after confirming matching catalogue dimensions",
+        "Require conformity evidence and change approval",
+        "Release a small operational batch for trend monitoring"
       ],
       "answer": 2,
-      "explanation": "Require technical conformity and authorized approval before use. Review contracted obligations, actual performance and business impact. Contain immediate risk, notify the supplier, investigate root causes and enforce corrective action. Evaluate continuity options, inventory, second sourcing, contract remedies and exit arrangements. Maintain evidence and verify future performance."
+      "explanation": "Define functional and interface requirements, review applicable evidence and obtain authority before substitution.",
+      "reasons": [
+        "A financial remedy does not show fitness for the required function.",
+        "Fit does not establish performance through environmental and load cycles.",
+        "Define functional and interface requirements, review applicable evidence and obtain authority before substitution.",
+        "An uncontrolled field introduction can expose users before qualification."
+      ]
     },
     {
       "id": "M7-Q001",
@@ -10290,6 +10510,216 @@
       "explanation": "30+60w = 70−10w gives 70w = 40.",
       "module": "M12",
       "question": "Service scores are A = 90 and B = 60. Cost preference scores are A = 30 and B = 70. At what service weight do they tie if cost has the remaining weight?"
+    },
+    {
+      "id": "Transfer-M6-D01-1",
+      "lesson": "M6-D01",
+      "level": "Diploma",
+      "answer": 0,
+      "module": "M6",
+      "question": "A test bench loses support at month 30. Sequential procurement, delivery and qualification take 4, 14 and 5 months. A three-month reserve must remain after qualification. Latest start from today?",
+      "options": [
+        "4",
+        "7",
+        "9",
+        "10"
+      ],
+      "reasons": [
+        "30 − (4 + 14 + 5) − 3 = 4 months.",
+        "This exhausts the reserve.",
+        "Delivery is complete by month 27 but qualification is missing.",
+        "Adding the reserve to the unbuffered start postpones the decision."
+      ],
+      "explanation": "30 − (4 + 14 + 5) − 3 = 4 months."
+    },
+    {
+      "id": "Transfer-M6-D02-2",
+      "lesson": "M6-D02",
+      "level": "Diploma",
+      "answer": 1,
+      "module": "M6",
+      "question": "A site-wide event disables both stores with probability 5%. Otherwise each store is unavailable independently with probability 20%. Probability neither can deliver?",
+      "options": [
+        "4%",
+        "8.8%",
+        "9%",
+        "24%"
+      ],
+      "reasons": [
+        "This conditions on no common event.",
+        "0.05 + 0.95 × 0.20² = 0.088.",
+        "This adds the conditional probability without weighting it.",
+        "This is the unconditional probability of losing one specified store."
+      ],
+      "explanation": "0.05 + 0.95 × 0.20² = 0.088."
+    },
+    {
+      "id": "Transfer-M6-D03-3",
+      "lesson": "M6-D03",
+      "level": "Diploma",
+      "answer": 2,
+      "module": "M6",
+      "question": "A 99% service floor applies over 2,000 hours. A loses 32 hours. Cover supplies 18 hours of which 4 fall outside the outage. Effective lost hours?",
+      "options": [
+        "14",
+        "20",
+        "18",
+        "22"
+      ],
+      "reasons": [
+        "This assumes every hour of cover is effective.",
+        "This is the maximum permissible loss.",
+        "Cover restores 18 − 4 = 14 hours. Loss = 32 − 14 = 18.",
+        "Removing the four hours twice understates cover."
+      ],
+      "explanation": "Cover restores 18 − 4 = 14 hours. Loss = 32 − 14 = 18."
+    },
+    {
+      "id": "Transfer-M6-D04-4",
+      "lesson": "M6-D04",
+      "level": "Diploma",
+      "answer": 3,
+      "module": "M6",
+      "question": "A CHF 10,000 investment saves 300 hours annually. Only 100 remove overtime at CHF 80/h. Support costs CHF 2,000 annually. Two year-end flows, 10% discount, no residual. Nearest CHF of cash NPV?",
+      "options": [
+        "2,000",
+        "3,884",
+        "28,182",
+        "413"
+      ],
+      "reasons": [
+        "Undiscounted net gain over two years.",
+        "This omits annual support.",
+        "This monetises all 300 hours as cash.",
+        "6,000/1.1 + 6,000/1.21 − 10,000 ≈ 413."
+      ],
+      "explanation": "6,000/1.1 + 6,000/1.21 − 10,000 ≈ 413."
+    },
+    {
+      "id": "Transfer-M6-D05-5",
+      "lesson": "M6-D05",
+      "level": "Diploma",
+      "answer": 0,
+      "module": "M6",
+      "question": "After mandatory work CHF 80k remains. P costs 30k with NPV −12k. A costs 50k with NPV 58k conditional on P. Independent S costs 60k with NPV 42k. How much more NPV does the best feasible package earn over the runner-up?",
+      "options": [
+        "4k",
+        "16k",
+        "46k",
+        "20k"
+      ],
+      "reasons": [
+        "P+A earns 46k against 42k for S.",
+        "This ignores the enabling project’s loss.",
+        "This is total incremental NPV, not the advantage.",
+        "Unused budget under S is not NPV."
+      ],
+      "explanation": "P+A earns 46k against 42k for S."
+    },
+    {
+      "id": "Transfer-M6-D06-6",
+      "lesson": "M6-D06",
+      "level": "Diploma",
+      "answer": 1,
+      "module": "M6",
+      "question": "Each of 75 distinct work orders should issue two filters. Five orders are replayed twice in addition to the originals. Every replay posts stock again. How many excess filters are issued?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "170"
+      ],
+      "reasons": [
+        "This counts extra messages, not filters.",
+        "Five orders × two additional postings × two filters = 20.",
+        "This includes the intended issues for those five orders.",
+        "This includes the intended issues for all orders."
+      ],
+      "explanation": "Five orders × two additional postings × two filters = 20."
+    },
+    {
+      "id": "Transfer-M6-D07-7",
+      "lesson": "M6-D07",
+      "level": "Diploma",
+      "answer": 2,
+      "module": "M6",
+      "question": "Option A costs 100k over its life. B costs 62k initially, 8k annually for five years and 3k disposal, with a separate 9k resale receipt. At zero discount, how much does B save?",
+      "options": [
+        "−5k",
+        "7k",
+        "4k",
+        "−14k"
+      ],
+      "reasons": [
+        "Omits the resale credit.",
+        "Omits the disposal charge.",
+        "100 − (62 + 40 + 3 − 9) = 4k.",
+        "Treats the receipt as an outflow."
+      ],
+      "explanation": "100 − (62 + 40 + 3 − 9) = 4k."
+    },
+    {
+      "id": "Transfer-M6-D08-8",
+      "lesson": "M6-D08",
+      "level": "Diploma",
+      "answer": 3,
+      "module": "M6",
+      "question": "A depot records 15 failures in 5,000 operating hours before a repair and 9 in 2,000 afterwards. What is the after/before rate ratio?",
+      "options": [
+        "0.6",
+        "0.67",
+        "2.5",
+        "1.5"
+      ],
+      "reasons": [
+        "This compares counts.",
+        "This inverts the rate ratio.",
+        "This compares exposure alone.",
+        "9/2,000 divided by 15/5,000 = 4.5/3 = 1.5."
+      ],
+      "explanation": "9/2,000 divided by 15/5,000 = 4.5/3 = 1.5."
+    },
+    {
+      "id": "Transfer-M6-D09-9",
+      "lesson": "M6-D09",
+      "level": "Diploma",
+      "answer": 0,
+      "module": "M6",
+      "question": "In 240 assets, 18 lack inspection evidence, 15 lack location and 6 lack both. How many have neither flag?",
+      "options": [
+        "213",
+        "207",
+        "219",
+        "27"
+      ],
+      "reasons": [
+        "240 − (18 + 15 − 6) = 213.",
+        "Subtracting both lists double counts six assets.",
+        "Subtracting the overlap twice discards the dual exceptions.",
+        "This counts the affected assets."
+      ],
+      "explanation": "240 − (18 + 15 − 6) = 213."
+    },
+    {
+      "id": "Transfer-M6-D10-10",
+      "lesson": "M6-D10",
+      "level": "Diploma",
+      "answer": 1,
+      "module": "M6",
+      "question": "A store holds 90 kits including a protected reserve of 30. Demand is 10 per week. Supply takes three weeks and acceptance one further week. Latest order time to preserve reserve?",
+      "options": [
+        "6 weeks",
+        "2 weeks",
+        "3 weeks",
+        "5 weeks"
+      ],
+      "reasons": [
+        "Coverage to reserve is six weeks, before allowing for supply.",
+        "(90 − 30)/10 − 3 − 1 = 2 weeks.",
+        "This forgets acceptance.",
+        "This consumes the protected reserve."
+      ],
+      "explanation": "(90 − 30)/10 − 3 − 1 = 2 weeks."
     }
   ],
   "glossary": [
