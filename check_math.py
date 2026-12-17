@@ -1,0 +1,28 @@
+"""Independent calculations from the cost, reliability and capacity prompts."""
+from pathlib import Path
+import json,re,math
+qs=json.loads(Path(__file__).with_name('iam_study.json').read_text())['questions']
+def nums(s):return [float(x) for x in re.findall(r'[0-9]+(?:\.[0-9]+)?',s.replace(',',''))]
+def expected(q):
+ a,b,c,d=(nums(q['question'])+[0]*4)[:4]
+ k=q['id'];m=int(k.split('-')[0][1:]);n=int(k[-3:])
+ if m==3:return a+b*c-d
+ if m==4:return a*b/100
+ if m==5:return a/b if n<25 else round(a/(1+c/100)**b)
+ if m==8:return 100*a/(a+b if n<34 else b)
+ if m==11:return math.ceil(a/(b*c/100))
+ if m==12:return round(a/sum((1+c/100)**(-t) for t in range(1,int(b)+1)))
+for q in qs[223:273]:
+ v=expected(q)
+ hits=[i for i,x in enumerate(q['options']) if nums(x) and abs(nums(x)[0]-v)<.005001 and not x.startswith('-')]
+ assert hits==[q["answer"]], (q["id"],v,q["options"],q["answer"])
+print('50 calculations')
+cases={'M1-D03':40*30+200,'M1-D05':100*(1000-20-30)/1000,'M3-D03':math.floor((110-90)/((8-3)*2))+1,'M3-D04':2+2,'M3-D05':200000*.25,'M3-D06':30/40*100,'M3-D07':1.21/1.1**2,'M4-D01':10*.25,'M5-D02':55/1.1+55/1.1**2-100,'M5-D03':(110-100)*50,'M5-D04':100*80-3000,'M6-D01':90-40,'M6-D03':100-15-8,'M6-D07':8000*.1-500,'M7-D01':3*(12000-8000)-15000,'M7-D04':1000-980,'M8-D02':920/1000*100,'M8-D03':min(24,8,10),'M8-D04':12+4+3-18,'M8-D05':(12/6000)/(15/10000),'M8-D07':round(100*.9**10),'M8-D08':6*1600*.75-7000,'M10-D01':8*12-60,'M10-D02':100*(1-(6/600)/(4/200)),'M11-D01':round(math.sqrt(1400/3),1),'M11-D02':50-(100-60)/2,'M12-D01':60*.6+90*.4-80*.6-40*.4,'M12-D02':120/3-180/5}
+vals={'Case-'+k:v for k,v in cases.items()}
+for q,v in zip([q for q in qs if q['id'].startswith('Field-') and q['id'].endswith('-2')],[96+94-98,None,(26-6)/5,2*(6//3),40-38-36+35,None,8*.30,None,30+45-60,8*3+6-(19+14-5),30+max(70,90)+20,121/1.1**2,32+18-9-3,None,50/60*100,None,31-24,20/3,40/70*100],strict=True):
+ if v!=None:vals[q['id']]=v
+for k,z in vals.items():
+ q=next(q for q in qs if q['id']==k)
+ s=q['options'][q['answer']].replace('−','-').replace(',','')
+ assert abs(float(re.search(r'-?[0-9]+(?:\.[0-9]+)?',s)[0])-z)<.00501,(k,s,z)
+print(len(vals),'additional numeric answer checks')
