@@ -1,5 +1,124 @@
 # IAM · Audit Report · 17 December 2026
 
+## Guided learning · 4.0
+
+Choose Certificate or Diploma on Home. Resume the last lesson opened at that level. Use Syllabus to search, the side menu to change lessons, Aa for larger type and the star to save a lesson. Use Review for notes and the lesson quiz. Full dashboard opens topic review, prior tools and error review. Save an export via History before changing devices. Notes are stored locally and travel in the export. Use fictional information only.
+
+The 128 previous lessons and 477 original practice questions remain. Each of the 58 numbered topics has one additional explanation and worked self-check in its linked lesson. Five interactive models explore capacity, emissions, weighting, stock and common cause. The course guide links 40 subject areas to the [Anatomy v4 §7](https://theiam.org/media/5615/iam-anatomy-version-4-final.pdf) and [GFMAM Landscape v3 §§1–7](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf). Section identifiers reflect each publication’s structure. Lesson assignments are editorial choices.
+
+The previous matrices below are historical assessments. This release adds practice to the 26 previously partial topics. Topic links do not demonstrate exhaustive coverage of the books, SSGs, Pathway, Competences Framework or the licensed ISO text. ISO references use the TC 251 overview. Module 6 still needs independent calibration against unfamiliar cases. The question feedback limits from v3.2 remain.
+
+Run `node qa.cjs` and `python3 check_math.py`. The simulated browser checks both levels, rendering, backup, quizzes and timing. Physical device layout and every technical assertion remain outside these automated checks.
+
+
+Checks passed. The previous 128 lessons, 477 questions, 12 module cases and glossary entries were retained. Simulated tests exercised both levels, search, resume, notes, bookmarks, backup, sliders, both mock formats and expiry. Python includes additional checks of financial, capacity, reliability and risk examples. The earlier ratings below are a historical baseline.
+
+| ID | Lesson | Reading |
+|---|---|---|
+| M1-L01 | Start with a service that someone needs | IAM Syllabi v2.0 · 1.01 · p. 4–5 |
+| M2-L01 | From a changing context to a defensible governance model | IAM Syllabi v2.0 · 2.01 · p. 6 |
+| M2-L02 | Test a policy by making two decisions with it | IAM Syllabi v2.0 · 2.02 · p. 6 |
+| M2-L04 | Build a plan that fits the people as well as the budget | IAM Syllabi v2.0 · 2.04 · p. 7 |
+| M3-L03 | Decide what to buy, who designs it and who carries the interfaces | IAM Syllabi v2.0 · 3.03 · p. 8–9 |
+| M3-L05 | Remove redundancy only after measuring the service lost | IAM Syllabi v2.0 · 3.05 · p. 9 |
+| M4-L01 | Choose a risk method and test whether the barriers really work | IAM Syllabi v2.0 · 4.01 · p. 11 |
+| M5-L01 | Reconcile financial records with the engineering view | IAM Syllabi v2.0 · 5.01 · p. 12 |
+| M7-L01 | Design information around a decision deadline | IAM Syllabi v2.0 · 7.01 · p. 14 |
+| M7-L03 | Select an EAM architecture by following a transaction | IAM Syllabi v2.0 · 7.03 · p. 15 |
+| M8-L01 | Translate sustainability into comparable service options | IAM Syllabi v2.0 · 8.01 · p. 16 |
+| M8-L05 | Manage retirement as a service transition | IAM Syllabi v2.0 · 8.04 · p. 17 |
+| M8-L10 | From an obligation to an auditable control | IAM Syllabi v2.0 · 8.09 · p. 18 |
+| M9-L01 | Design authority for the transition as well as the destination | IAM Syllabi v2.0 · 9.01 · p. 19 |
+| M10-L03 | Build confidence in supplier output before and after acceptance | IAM Syllabi v2.0 · 10.02 · p. 20 |
+| M11-L03 | Separate the investment case from its financing envelope | IAM Syllabi v2.0 · 11.02 · p. 21 |
+| M12-L01 | Make a whole-life recommendation that survives challenge | IAM Syllabi v2.0 · 12.01 · p. 22 |
+| M6-L01 | Recognise the decision hiding behind asset age | IAM Syllabi v2.0 · 6.01 · p. 13 |
+| M6-L02 | Compare competing threats without trusting a single score | IAM Syllabi v2.0 · 6.02 · p. 13 |
+| M6-L03 | Resolve a conflict between policy and a local target | IAM Syllabi v2.0 · 6.03 · p. 13 |
+| M6-L04 | Decide which benefits belong in a financial model | IAM Syllabi v2.0 · 6.04 · p. 13 |
+| M6-L05 | Optimise a portfolio of indivisible choices | IAM Syllabi v2.0 · 6.05 · p. 13 |
+| M6-L06 | Measure capability through a complete work cycle | IAM Syllabi v2.0 · 6.06 · p. 13 |
+| M6-L07 | Choose a fair denominator for value | IAM Syllabi v2.0 · 6.07 · p. 13 |
+| M6-L08 | Build an investigation around rival explanations | IAM Syllabi v2.0 · 6.08 · p. 13 |
+| M6-L09 | Decide whether information is trustworthy enough to switch systems | IAM Syllabi v2.0 · 6.09 · p. 13 |
+| M6-L10 | Manage the service before pursuing the contract remedy | IAM Syllabi v2.0 · 6.10 · p. 13 |
+| M1-L02 | Distinguish a management system from its software and its maturity | IAM Syllabi v2.0 · 1.02 · p. 4–5 · Anatomy §§5–6 |
+| M1-L04 | Trace value across departments | IAM Syllabi v2.0 · 1.03 · p. 4–5 · Anatomy §§3.5, 4 |
+| M1-L05 | Convert a service promise into an operating plan | IAM Syllabi v2.0 · 1.04 · p. 4–5 · Anatomy §7.7.4 |
+| M1-L06 | Specify what the owner must retain | IAM Syllabi v2.0 · 1.05 · p. 4–5 · Anatomy §6.7 |
+| M1-L07 | Treat lifecycle transitions as changes in accountability | IAM Syllabi v2.0 · 1.06 · p. 4–5 · Anatomy §3.5.3 |
+| M1-L08 | Identify the owner of the residual decision | IAM Syllabi v2.0 · 1.07 · p. 4–5 · Anatomy §7.9 |
+| M1-L09 | Build the smallest reliable information requirement | IAM Syllabi v2.0 · 1.08 · p. 4–5 · Anatomy §7.8 |
+| M2-L03 | Translate policy through the SAMP into a portfolio choice | IAM Syllabi v2.0 · 2.03 · p. 6–7 · Anatomy §7.5.3 |
+| M2-L05 | Communicate a plan without losing its assumptions | IAM Syllabi v2.0 · 2.05 · p. 7 · Anatomy §7.5.4 |
+| M3-L01 | Separate feasibility from preference | IAM Syllabi v2.0 · 3.01 · p. 8 · Anatomy §7.6 |
+| M3-L02 | Write a functional requirement that can be tested | IAM Syllabi v2.0 · 3.02 · p. 8 · Anatomy §§7.7.1–2 |
+| M3-L04 | Choose a maintenance task from the failure behaviour | IAM Syllabi v2.0 · 3.04 · p. 8–9 · Anatomy §§7.7.3–5 |
+| M3-L06 | Plan the job, then protect the schedule | IAM Syllabi v2.0 · 3.06 · p. 9–10 · Anatomy §7.7.5 |
+| M3-L07 | Construct and challenge a lifecycle cost model | IAM Syllabi v2.0 · 3.07 · p. 10 · Anatomy §7.5.10 |
+| M4-L04 | Design an exercise that can disprove a recovery plan | IAM Syllabi v2.0 · 4.02 · p. 11 · Anatomy §§7.5.5–6 |
+| M4-L05 | Design independent assurance | IAM Syllabi v2.0 · 4.03 · p. 11 · Anatomy §7.3.4 |
+| M5-L02 | Compare investment metrics when they disagree | IAM Syllabi v2.0 · 5.02 · p. 12 · Anatomy §7.6 |
+| M5-L04 | Explain a budget variance without blaming the wrong person | IAM Syllabi v2.0 · 5.03 · p. 12 |
+| M5-L05 | Write a business case that can later be audited | IAM Syllabi v2.0 · 5.04 · p. 12 · Anatomy §4.2 |
+| M7-L02 | Control the physical and recorded configuration together | IAM Syllabi v2.0 · 7.02 · p. 14 · Anatomy §§7.8.3, 7.8.6 |
+| M7-L04 | Protect operational knowledge when experienced staff leave | IAM Syllabi v2.0 · 7.04 · p. 15 · Anatomy §§7.8.2, 7.8.4 |
+| M8-L02 | Connect reliability, maintainability and availability | IAM Syllabi v2.0 · 8.02 · p. 16 · Anatomy §7.7.3 |
+| M8-L04 | Understand the difference between average load and peak capability | IAM Syllabi v2.0 · 8.03 · p. 16–17 · Anatomy §7.5.1 |
+| M8-L06 | Build a performance review around decisions | IAM Syllabi v2.0 · 8.05 · p. 17 · Anatomy §7.10.1 |
+| M8-L07 | Choose the depth of a failure review | IAM Syllabi v2.0 · 8.06 · p. 17 · Anatomy §7.7.6 |
+| M8-L08 | Make improvement visible after the audit closes | IAM Syllabi v2.0 · 8.07 · p. 17 · Anatomy §7.10.2 |
+| M8-L09 | Build a competence and resource forecast | IAM Syllabi v2.0 · 8.08 · p. 18 · Anatomy §§7.4.3, 7.5.7 |
+| M9-L03 | Read culture through everyday choices | IAM Syllabi v2.0 · 9.02 · p. 19 · Anatomy §§6.1–4, 7.4.2 |
+| M10-L01 | Design a sourcing strategy for a critical dependency | IAM Syllabi v2.0 · 10.01 · p. 20 · Anatomy §7.5.8 |
+| M11-L01 | Translate demand into a capacity decision | IAM Syllabi v2.0 · 11.01 · p. 21 · Anatomy §7.5.1 |
+| M12-L02 | Compare options with unequal economic lives | IAM Syllabi v2.0 · 12.02 · p. 22 · Anatomy §§7.5.9–10 |
+
+
+## Anatomy and GFMAM reading guide
+
+- Anatomy §7.2.1 · GFMAM §1.1 · Purpose and context → M2-L01
+- Anatomy §7.2.2 · GFMAM §1.2 · Stakeholder needs → M2-L01, M2-L05
+- Anatomy §7.5.10 · GFMAM §1.3 · Cost and valuation → M5-L01, M3-L07, M12-L02
+- Anatomy §7.3.2 · GFMAM §2.1 · Policy → M2-L02
+- Anatomy §7.3.3 · GFMAM §2.2 · Management system → M1-L02, M2-L03
+- Anatomy §7.3.4 · GFMAM §2.3 · Audit and assurance → M4-L05
+- Anatomy §7.3.5 · GFMAM §2.4 · Standards and obligations → M8-L10, M4-L05
+- Anatomy §7.10.3 · GFMAM §2.5 · Control of changes → M6-L06, M7-L02, M9-L01
+- Anatomy §7.9.1 · GFMAM §2.6 · Risk → M4-L01, M6-L02
+- Anatomy §7.5.3 · GFMAM §3.1 · Strategy and objectives → M2-L03
+- Anatomy §7.5.1 · GFMAM §3.2 · Demand → M11-L01, M8-L04
+- Anatomy §7.5.2 · GFMAM §3.3 · Sustainability → M8-L01, M6-L07
+- Anatomy §7.5.4 · GFMAM §3.4 · Planning → M2-L04, M2-L05
+- Anatomy §7.6.1 · GFMAM §3.5 · Decisions → M3-L01, M12-L01
+- Anatomy §7.5.9 · GFMAM §3.6 · Life cycle value → M12-L01, M6-L07, M3-L07
+- Anatomy §7.5.7 · GFMAM §3.7 · Resources → M8-L09, M1-L05
+- Anatomy §7.5.5 · GFMAM §3.8 · Outages and shutdowns → M3-L06, M4-L04
+- Anatomy §7.5.6 · GFMAM §3.9 · Continuity and resilience → M4-L04, M6-L02
+- Anatomy §7.3.1 · GFMAM §4.1 · Leadership → M9-L03, M2-L02
+- Anatomy §7.4.1 · GFMAM §4.2 · Organisation → M9-L01
+- Anatomy §7.4.2 · GFMAM §4.3 · Culture → M9-L03
+- Anatomy §7.4.3 · GFMAM §4.4 · Competence → M8-L09
+- Anatomy §7.4.4 · GFMAM §4.5 · Organisational change → M9-L01, M6-L06
+- Anatomy §7.8.2 · GFMAM §4.6 · Knowledge → M7-L04
+- Anatomy §7.8.1 · GFMAM §5.1 · Information strategy → M7-L01, M1-L09
+- Anatomy §7.8.3 · GFMAM §5.2 · Data standards → M7-L02
+- Anatomy §7.8.4 · GFMAM §5.3 · Information lifecycle → M7-L04, M6-L09
+- Anatomy §7.8.5 · GFMAM §5.4 · Information systems → M7-L03
+- Anatomy §7.8.6 · GFMAM §5.5 · Configuration → M7-L02, M6-L09
+- Anatomy §7.7.2 · GFMAM §6.1 · Systems engineering → M3-L02
+- Anatomy §7.7.1 · GFMAM §6.2 · Acquisition → M3-L03, M3-L02
+- Anatomy §7.7.3 · GFMAM §6.3 · Reliability → M8-L02, M3-L04
+- Anatomy §7.7.4 · GFMAM §6.4 · Operations → M1-L05, M8-L04
+- Anatomy §7.7.5 · GFMAM §6.5 · Maintenance → M3-L06, M3-L04
+- Anatomy §7.7.6 · GFMAM §6.6 · Incident response → M8-L07, M4-L04
+- Anatomy §7.7.7 · GFMAM §6.7 · Repurposing and disposal → M8-L05, M3-L05
+- Anatomy §7.5.8 · GFMAM §6.8 · Supply chain → M10-L01, M6-L10
+- Anatomy §7.11.1 · GFMAM §7.1 · Impacts and outcomes → M1-L04, M5-L05
+- Anatomy §7.10.1 · GFMAM §7.2 · Monitoring → M8-L06, M4-L05
+- Anatomy §7.10.2 · GFMAM §7.3 · Continual improvement → M8-L08
+
+
 **Partial assurance.** The 58 numbered topics have mapped study material. The mapping establishes where to study. It does not certify performance on unseen IAM questions. Starting revision 1773b544c4526eeffff4fb37bcbb16a68cbcdf49.
 
 ## Second review · v3.2

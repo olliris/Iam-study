@@ -31,6 +31,67 @@ main .panel{min-width:0}
  main .option,main .qopt{text-align:left;white-space:normal}
  .practice-map button,.results-list button{white-space:normal}
 }
+:root{--ink:#172944;--accent:#116657;--bg:#f4f6f9;--line:#dce4ec}
+body>header{padding-block:14px;background:#102840}
+body>header p,body>header .eyebrow{display:none}
+body>header h1,body>header .brand{font-size:19px;line-height:1.55;margin:0;color:white}
+body>header h1:before,body>header .brand:before{content:"";display:inline-block;width:7px;height:17px;border-radius:2px;background:#7ce6bf;box-shadow:10px -4px 0 #fcca7b;margin:0 23px -2px 0;transform:skewY(-18deg)}
+body>nav{z-index:12}#nav button{white-space:nowrap;min-height:42px}
+main{max-width:1130px}
+.academy{color:var(--ink);overflow-wrap:anywhere;line-height:1.58}
+.academy button{font:600 14px/1.35 system-ui;min-height:44px;padding:10px 13px;border-radius:11px;white-space:normal;cursor:pointer}
+.academy button:focus-visible,.academy summary:focus-visible{outline:3px solid #ca8019;outline-offset:2px}
+.academy button.solid{background:#116657;color:white;border:1px solid #116657}
+.academy h2,.academy h3,.academy h1{line-height:1.22;margin:0;color:inherit;letter-spacing:-.03em}
+.academy h2{font-size:clamp(22px,3vw,28px)}
+.topline,.metricline,.unitmeta,.launch,.stages,.unit>div:last-child{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.topline{margin:12px 0 18px}.academy small{font-size:13px;font-weight:550;letter-spacing:.01em;color:#52637a}
+.launch{background:radial-gradient(ellipse at 87% 130%,#2b8a7a,transparent 58%),#12334c;color:white;border-radius:22px;padding:clamp(20px,4vw,40px);gap:24px}
+.launch>div:first-child{flex:1;min-width:0}.launch h2{font-size:clamp(25px,3.8vw,40px);max-width:26ch;margin:12px 0 23px;text-wrap:balance}
+.launch small{color:#adebdc}.launch .go{color:#093d3b;background:#adf2d5;border:none;padding:14px 21px;font-size:16px}
+.dial{width:148px;height:148px;border-radius:50%;padding:9px;background:conic-gradient(#93f0cc var(--pct),#ffffff36 0)}
+.dial div{border-radius:50%;background:#13394d;color:#ddfffa;display:flex;align-items:center;justify-content:center;flex-direction:column;height:100%;font-size:12px}
+.dial strong{font-size:32px}
+.metricline{background:white;border:1px solid var(--line);border-radius:14px;padding:10px 18px;font-size:14px;margin:12px 0 28px}
+.metricline b{display:block;color:#126557;font-size:17px}
+.studygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(302px,100%),1fr));gap:16px}
+.unit,.academy aside,#paper,.saved,#study-results>details{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 4px 15px #112c4205}
+.unit{display:flex;flex-direction:column;gap:12px;min-width:0}
+.unitmeta span{font:700 15px system-ui;color:#126257;background:#dcf4ea;padding:9px;border-radius:10px}
+.unit:nth-child(3n+2) .unitmeta span{background:#fff0d3;color:#7a5411}.unit:nth-child(3n) .unitmeta span{background:#eceaff;color:#464498}
+.unitmeta small:last-child{margin-left:auto}.unit h3{font-size:21px;flex:1}.unit .bar{margin:0;height:6px}
+.unit>div:last-child{justify-content:flex-start;gap:5px}.unit button{padding-inline:10px}
+.frame{display:grid;grid-template-columns:278px minmax(0,1fr);align-items:start;gap:22px}
+.academy aside{position:sticky;top:82px;max-height:calc(100dvh - 106px);overflow:auto;padding:12px}
+.side,.academy details{border:none;margin:8px 0;padding:0;scroll-margin-top:88px}
+.academy summary{font:650 15px/1.45 system-ui;padding:12px 6px;color:#116657;cursor:pointer}
+.outline button{display:flex;width:100%;text-align:left;align-items:baseline;gap:10px;font-weight:450;background:transparent;color:var(--ink);border:0}
+.outline span{color:#126657;min-width:30px;font-size:12px;font-weight:650}
+.outline button.here,.outline button:hover{background:#e5f6ef;color:#114d45;font-weight:650}
+#paper{min-width:0;padding:clamp(18px,4vw,48px);font-size:18px;line-height:1.78}
+#paper.large{font-size:21px}#paper h1{font-size:clamp(27px,4vw,39px);text-wrap:balance}
+#paper p{font-size:1em;line-height:inherit;margin:.8em 0;max-width:68ch}
+#paper h3{font-size:1.18em;margin:1.5em 0 .6em}
+#paper .topic{scroll-margin-top:82px;border-top:1px solid var(--line);padding:26px 0}
+#paper .topic h2{font-size:1.36em;margin-bottom:16px}
+.stages{justify-content:flex-start;margin:22px 0 10px;gap:5px}
+.stages button{background:#edf3f9;border:none;color:#284661;padding:9px}
+.challenge,#paper .worked{background:#fff6e6;color:#423720;padding:12px 20px;border-radius:14px;margin:20px 0}
+#paper .challenge details[open]{border-top:1px solid #e8d9bf}#paper .worked{background:#eef4fd;color:#1b3653}
+.academy textarea,.academy input{display:block;width:100%;background:white;color:var(--ink);padding:14px;border:1px solid #aebfcb;font:16px/1.6 system-ui;border-radius:12px;margin:8px 0;resize:vertical}
+.academy .saved{padding:10px 16px}.academy .guide{font-size:1em}
+@media(max-width:859px){.frame{display:block}.academy aside{position:static;max-height:none;margin-bottom:12px;padding:9px 14px}.side .outline{max-height:46dvh;overflow:auto}.academy .side{margin:2px 0}main{padding:12px}#paper{font-size:17px}.academy .topline{margin:4px 0 14px}}
+@media(max-width:560px){.dial{width:88px;height:88px;padding:5px}.dial strong{font-size:20px}.dial div{font-size:10px}.launch{gap:12px;align-items:flex-start}.launch .go{font-size:14px;padding:12px}.launch h2{font-size:23px}.metricline{padding:12px}.metricline button{width:100%}.stages button{flex:1 1 43%}.unit{padding:16px}#paper .challenge{padding:9px 13px}.academy .guide{padding:14px}.academy button{max-width:100%}}
+@media(max-width:380px){.launch>div:first-child{flex-basis:100%}.dial{width:100%;height:auto;border-radius:8px;padding:0;background:none}.dial div{background:none;flex-direction:row;gap:10px;justify-content:flex-start;font-size:13px}}
+.try{margin:18px 0;background:#f0f3ff;border-radius:16px;padding:18px;font-size:.94em}
+.try label,.try output{display:block}.try input[type=range]{accent-color:#165e55;padding:0;min-height:36px}
+.strip{display:grid;grid-template-columns: minmax(75px,32%) 1fr 54px;gap:6px;align-items:center;font-size:.84em;margin:10px 0}
+.strip i{height:13px;border-radius:4px;background:#316cba}.strip:nth-of-type(even) i{background:#167360}
+.strip b{text-align:right;font-variant-numeric:tabular-nums}
+#paper .topic>p,#paper .topic>section>p{text-wrap:pretty}
+#paper .topic .guide p{line-height:1.55}
+.academy aside:has(.side[open]) .outline button.here{box-shadow:inset 3px 0 var(--accent)}
+@media print{body>nav,.academy aside,.topline button,.stages,.academy button,.academy textarea{display:none}.frame{display:block}#paper{border:none;box-shadow:none;padding:0}}
 </style></head><body><header><div class="eyebrow" style="color:#a7d8c8">Independent preparation</div><h1>Asset Management Study Lab</h1><p>IAM Certificate &amp; Diploma · Theory, EAM applications and exam practice</p></header><nav><div class="nav-inner" id="nav"></div></nav><main id="main"></main><script id="dataset" type="application/json">__DATA__</script><script>
 'use strict';
 const D=JSON.parse(document.getElementById('dataset').textContent), $=id=>document.getElementById(id), root=$('main'), storeKey='iam-study-lab-v1';
@@ -43,14 +104,14 @@ function stats(qs){let seen=qs.filter(q=>S.answers[q.id]), attempts=seen.reduce(
 function stat(title,val,sub=''){return `<div class="stat"><small>${E(title)}</small><b>${E(val)}</b><small>${E(sub)}</small></div>`}
 function levelButtons(){return `<div class="actions"><button class="${S.level==='certificate'?'active':''}" onclick="setLevel('certificate')">Certificate · 5 modules</button><button class="${S.level==='diploma'?'active':''}" onclick="setLevel('diploma')">Diploma · 12 modules</button></div>`}
 function setLevel(l){if(S.session&&S.session.exam&&!S.session.finished){alert('Finish or abandon the active mock exam before changing level.');return}S.level=l;S.session=null;save();show('Home')}
-function show(p){if(S.session?.exam&&!S.session.finished&&p!=='Mock exam'&&p!=='Home'){page='Mock exam';return renderQuestion()}page=p;clearInterval(timer);timer=null;const nav=['Home','Syllabus','Practice','Mock exam','Flashcards','History','Sources'];$('nav').innerHTML=nav.map(x=>`<button class="${x===p?'active':''}" onclick="show('${x}')">${x}</button>`).join('');({Home:home,Syllabus:syllabus,Practice:practice, 'Mock exam':examPage,Flashcards:flashcards,History:history,Sources:sources}[p])();window.scrollTo(0,0)}
-function home(){if(S.session?.exam&&!S.session.finished){page='Mock exam';return renderQuestion()}let q=stats(pool()),ms=modules(),l=ms.flatMap(x=>x.lessons),read=l.filter(x=>S.read[x.id]).length, ex=currentExam();root.innerHTML=`<div class="row"><div><div class="eyebrow">Study dashboard</div><h2>${E(ex.title)}</h2></div>${levelButtons()}</div>${finder()}${reviewed(modules().flatMap(m=>m.lessons),pool(),false)}${roadmap()}<div class="stats">${stat('Lessons completed',`${read}/${l.length}`)}${stat('Questions attempted',`${q.seen}/${q.total}`)}${stat('Bank coverage',fmt(q.coverage))}${stat('All-attempt accuracy',fmt(q.accuracy),`${q.attempts} answers`)}</div><div class="panel"><div class="row"><h3>Study path</h3><span class="tag">${ex.hours} recommended hours · IAM</span></div>${bar(pct(read,l.length))}<p class="muted">Study the theory, solve the case, practise recall, and attempt timed mocks. Passing this independent question bank does not guarantee success on the official exam.</p><div class="actions"><button class="primary" onclick="show('Syllabus')">Study modules</button><button onclick="show('Practice')">Practise questions</button><button onclick="show('Mock exam')">Mock exam</button></div></div><div class="grid">${ms.map(m=>moduleCard(m)).join('')}</div><div class="footer">${E(D.notice)}</div>`}
+function show(p){if(S.session?.exam&&!S.session.finished&&p!=='Mock exam'&&p!=='Home'){page='Mock exam';return renderQuestion()}page=p;clearInterval(timer);timer=null;const nav=['Home','Syllabus','Practice','Mock exam','Flashcards','History','Sources'];$('nav').innerHTML=nav.map(x=>`<button class="${x===p?'active':''}" onclick="show('${x}')">${x}</button>`).join('');({Home:home,Syllabus:catalog,Practice:practice, 'Mock exam':examPage,Flashcards:flashcards,History:history,Sources:sources}[p])();window.scrollTo(0,0)}
+function dashboard(){if(S.session?.exam&&!S.session.finished){page='Mock exam';return renderQuestion()}let q=stats(pool()),ms=modules(),l=ms.flatMap(x=>x.lessons),read=l.filter(x=>S.read[x.id]).length, ex=currentExam();root.innerHTML=`<div class="row"><div><div class="eyebrow">Study dashboard</div><h2>${E(ex.title)}</h2></div>${levelButtons()}</div>${finder()}${reviewed(modules().flatMap(m=>m.lessons),pool(),false)}${roadmap()}<div class="stats">${stat('Lessons completed',`${read}/${l.length}`)}${stat('Questions attempted',`${q.seen}/${q.total}`)}${stat('Bank coverage',fmt(q.coverage))}${stat('All-attempt accuracy',fmt(q.accuracy),`${q.attempts} answers`)}</div><div class="panel"><div class="row"><h3>Study path</h3><span class="tag">${ex.hours} recommended hours · IAM</span></div>${bar(pct(read,l.length))}<p class="muted">Study the theory, solve the case, practise recall, and attempt timed mocks. Passing this independent question bank does not guarantee success on the official exam.</p><div class="actions"><button class="primary" onclick="show('Syllabus')">Study modules</button><button onclick="show('Practice')">Practise questions</button><button onclick="show('Mock exam')">Mock exam</button></div></div><div class="grid">${ms.map(m=>moduleCard(m)).join('')}</div><div class="footer">${E(D.notice)}</div>`}
 function moduleCard(m){let q=stats(pool(m.id)),r=m.lessons.filter(l=>S.read[l.id]).length;return `<div class="panel"><div class="eyebrow">${m.id} · ${m.certificate?'Core':'Advanced'}</div><div class="module-title">${E(m.title)}</div><p><small>Lessons ${r}/${m.lessons.length} · Questions ${q.seen}/${q.total}</small></p>${bar(q.coverage)}<small>Coverage ${q.coverage}% · Accuracy ${q.accuracy}%</small><div class="actions"><button onclick="openModule('${m.id}')">Study</button><button onclick="startPractice('${m.id}','all')">Quiz</button></div></div>`}
 function roadmap(){
  const rows=modules().flatMap(m=>m.lessons.filter(l=>l.id.includes('-D')).map(l=>{
  const ids=m.lessons.filter(v=>v.topic===l.topic).map(v=>v.id),qs=pool(m.id).filter(q=>ids.includes(q.lesson)),ok=qs.filter(q=>S.answers[q.id]?.last).length;
  return {l,m,ok,n:qs.length,read:ids.every(id=>S.read[id])}}))
- return `<details class="panel"><summary>Topic review · ${rows.filter(r=>r.read&&r.ok===r.n).length}/${rows.length} complete</summary><p>Read each linked lesson and answer each question correctly on its latest attempt. This tracks practice, not exam readiness. Open a topic for its decision exercise.</p>${rows.map(({l,m,ok,n,read})=>`<p><button onclick="openModule('${m.id}');document.getElementById('${l.id}').open=true;document.getElementById('${l.id}').scrollIntoView({block:'center'})">${E(l.topic)} · ${E(l.title)}</button> ${read?'✓ Read':'Reading pending'} · ${ok}/${n} correct</p>`).join('')}</details>`}
+ return `<details class="panel"><summary>Topic review · ${rows.filter(r=>r.read&&r.ok===r.n).length}/${rows.length} complete</summary><p>Read each linked lesson and answer each question correctly on its latest attempt. This tracks practice, not exam readiness. Open a topic for its decision exercise.</p>${rows.map(({l,m,ok,n,read})=>`<p><button onclick="reader('${l.id}')">${E(l.topic)} · ${E(l.title)}</button> ${read?'✓ Read':'Reading pending'} · ${ok}/${n} correct</p>`).join('')}</details>`}
 function syllabus(){root.innerHTML=`<div class="row"><div><div class="eyebrow">Course material</div><h2>Modules</h2></div>${levelButtons()}</div><p class="muted">The first five modules are shared. Diploma preparation also requires advanced application of the core content and modules 6–12.</p>${finder()}${roadmap()}<div class="grid">${modules().map(moduleCard).join('')}</div>`}
 function openModule(id){selectedModule=id;let m=D.modules.find(x=>x.id===id);page='Syllabus';clearInterval(timer);root.innerHTML=`<div class="actions"><button onclick="show('Syllabus')">← All modules</button><button onclick="startPractice('${id}','all')">Module quiz</button></div><div class="panel"><div class="eyebrow">${id} · ${m.certificate?'Certificate + Diploma':'Diploma'}</div><h2>${E(m.title)}</h2><p class="muted">${m.lessons.length} lessons · syllabus topic references · ${pool(id).length} available practice questions</p>${m.lessons.map(l=>`<details class="lesson" id="${l.id}"><summary>${E(l.topic)} · ${E(l.title)} <small id="status-${l.id}">${S.read[l.id]?'✓ Studied':''}</small></summary>${path(l)}<h4>Theory</h4><p>${E(l.theory)}</p><div class="note"><b>Applied example</b><br>${E(l.example)}</div><div class="note trap"><b>Exam trap</b><br>${E(l.trap)}</div>${seminar(l)}${l.workshop?`<h4>Decision exercise · ${E(l.topic)}</h4><p>${E(l.workshop.prompt)}</p><details><summary>Check your reasoning</summary><p>${E(l.workshop.solution)}</p></details>`:''}${(l.drills||[]).map(c=>`<section class="seminar"><h3>${safe(c.title)}</h3><p>${safe(c.prompt)}</p><details><summary>Review the decision</summary><p>${safe(c.work)}</p><h4>Change the assumption</h4><p>${safe(c.change)}</p><a href="${safe(c.url)}" target="_blank" rel="noopener">${safe(c.label)}</a></details></section>`).join("")}<div class="actions"><button id="mark-${l.id}" onclick="markRead('${l.id}')">${S.read[l.id]?'Undo studied':'Mark as studied'}</button><button onclick="lessonQuiz('${l.id}')">Test this lesson</button></div></details>`).join('')}<div class="panel" style="background:var(--bg)"><div class="eyebrow">Worked case study</div><h3>${E(m.case.title)}</h3><p>${E(m.case.scenario)}</p><details><summary>Reveal model answer</summary><p>${E(m.case.solution)}</p></details></div><h4>Further reading</h4><p><a href="${D.sources[3].url}" target="_blank" rel="noopener">Official syllabus (module ${id.slice(1)})</a> · <a href="${D.sources[4].url}" target="_blank" rel="noopener">IAM Anatomy v4</a> · <a href="${D.sources[5].url}" target="_blank" rel="noopener">GFMAM Landscape v3</a></p></div>`;window.scrollTo(0,0)}
 function markRead(id){S.read[id]=!S.read[id];save();$('status-'+id).textContent=S.read[id]?'✓ Studied':'';$('mark-'+id).textContent=S.read[id]?'Undo studied':'Mark as studied'}
@@ -103,7 +164,7 @@ function finder(){
 function locate(v){
  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const keys=norm(v.trim()).split(/\s+/);
- const matches=modules().flatMap(m=>m.lessons.filter(l=>keys.every(k=>norm(JSON.stringify(l)).includes(k))).map(l=>`<button onclick="openModule('${m.id}');let el=document.getElementById('${l.id}');el.open=true;el.scrollIntoView({block:'start'})">${E(l.topic)} · ${E(l.title)}</button>`));
+ const matches=modules().flatMap(m=>m.lessons.filter(l=>keys.every(k=>norm(JSON.stringify(l)).includes(k))).map(l=>`<button onclick="reader('${l.id}')">${E(l.topic)} · ${E(l.title)}</button>`));
  $('found').innerHTML=v.trim()?matches.join('')||'No matching lesson at this level.':''
 }
 function path(l){
@@ -133,5 +194,128 @@ function exportProgress(){let url=URL.createObjectURL(new Blob([JSON.stringify({
 async function importProgress(file){if(!file)return;try{let x=JSON.parse(await file.text()),v=x.state;if(x.schema!==storeKey||!v||!D.exams[v.level]||typeof v.read!=='object'||!v.read||typeof v.answers!=='object'||!v.answers||!Array.isArray(v.history)||!v.marks)throw Error('Invalid progress backup');for(let [k,a] of Object.entries(v.answers)){if(!qm[k]||!Number.isInteger(a.n)||!Number.isInteger(a.c)||a.n<0||a.c<0||a.c>a.n||typeof a.last!=='boolean')throw Error('Invalid answer record')}for(const r of v.history)if(!Array.isArray(r.ids)||r.ids.some(id=>!Object.hasOwn(qm,id))||!r.counts||!r.answers||Object.keys(r.counts).some(k=>!D.modules.some(m=>m.id===k)))throw Error('Invalid exam history');if(!confirm('Replace current progress with this backup?'))return;S=v;S.session=null;save();show('Home')}catch(e){alert('Could not import: '+e.message)}}
 function resetProgress(){if(confirm('Permanently reset all study progress and exam history on this device?')){S=fresh();save();show('Home')}}
 function sources(){root.innerHTML=`<div class="eyebrow">Reference library</div><h2>Sources & study guidance</h2><p><a href="AUDIT_REPORT.md">Audit and syllabus matrix</a></p><div class="panel"><p>${E(D.notice)}</p><p>Based on the published IAM examination structure and the detailed syllabus v2.0; modern references use the 2024 ISO 55000/55001 series and IAM Anatomy v4. The course includes a dedicated lesson and applied question for every numbered syllabus topic. The course is a revision framework and application workbook, not a substitute for reading the full syllabus and recommended references. ISO standards are not reproduced here.</p>${D.sources.map(x=>`<p><a href="${E(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a></p>`).join('')}</div><div class="panel"><h3>Suggested study routine</h3><p>Read the official syllabus topic, study its lesson, explain it without notes, solve the case or a worked example, and practise questions. Revisit weak modules. For Diploma, emphasize professional judgement, cross-module trade-offs and financial calculations. The IAM suggests about 150 hours for Certificate and 200 hours for Diploma depending on experience.</p><h3>Parallel technical study (not IAM exam requirements)</h3><p><a href="https://cs50.harvard.edu/sql/" target="_blank" rel="noopener">Harvard CS50 SQL</a> — database design, queries and joins. Apply to a synthetic asset/work-order dataset.</p><p><a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener">Harvard CS50x</a> — broader computer science; prioritize SQL first if study time is limited.</p></div>`}
+const french=false, tr=(en,fr)=>french?fr:en, bookPage=tr('Syllabus','Courses');
+const shelf=()=>french?phases.map(id=>({id,title:D.phases[id],lessons:lessons().filter(l=>l.phase===id)})).filter(m=>m.lessons.length):modules();
+const act=(type,label,value='',cls='')=>`<button class="${cls}" data-learn="${type}" data-value="${safe(value)}">${label}</button>`;
+const countRead=ls=>ls.filter(l=>S.read[l.id]).length;
+const currentList=()=>shelf().flatMap(m=>m.lessons);
+const resumeId=ls=>ls.find(l=>l.id===S.reader?.[S.level])?.id||ls.find(l=>!S.read[l.id])?.id||ls[0].id;
+const statusOf=l=>S.read[l.id]?'✓':S.bookmarks?.[l.id]?'★':'';
+function home(){
+ if(S.session?.exam&&!S.session.finished&&!french){page='Mock exam';return renderQuestion()}
+ const ms=shelf(),ls=currentList(),id=resumeId(ls),l=ls.find(x=>x.id===id),m=ms.find(x=>x.lessons.includes(l)),n=countRead(ls),q=stats(pool());
+ root.innerHTML=`<section class="academy">
+ <div class="topline"><h2>${tr('My learning','Ma formation')}</h2>${levelButtons()}</div>
+ ${french?activeBanner():S.session&&!S.session.finished?act('practice','Resume your practice →'):''}
+ <section class="launch">
+ <div><small>${safe(m.id)} &nbsp; / &nbsp; ${safe(m.title)}</small><h2>${safe(l.title)}</h2>
+ ${act('lesson',(S.reader?.[S.level]?tr('Resume lesson','Reprendre le cours'):tr('Start learning','Commencer le cours'))+' &nbsp; →',id,'go')}
+ </div><div class="dial" style="--pct:${pct(n,ls.length)}%"><div><strong>${pct(n,ls.length)}%</strong>${n} / ${ls.length} ${tr('lessons','leçons')}</div></div></section>
+ <div class="metricline"><span>${tr('Questions attempted','Questions traitées')} <b>${q.seen}/${q.total} · ${q.coverage}%</b></span><span>${tr('Accuracy','Réussite')} <b>${q.attempts?q.accuracy+'%':'—'}</b></span>${act('stats',tr('Full dashboard','Bilan détaillé')+' →')}</div>
+ <div class="topline"><h2>${tr('Learning path','Parcours')}</h2>${act('catalog',tr('Search all lessons','Rechercher un cours'))}</div>
+ ${ls.some(l=>S.bookmarks?.[l.id]||S.notes?.[l.id])?`<details class="saved"><summary>★ ${tr('Saved lessons & notes','Favoris et notes')}</summary>${ls.filter(l=>S.bookmarks?.[l.id]||S.notes?.[l.id]).map(l=>act('lesson',safe(l.title),l.id)).join('')}</details>`:''}
+ ${referenceGuide()}<div class="studygrid">${ms.map((m,i)=>{
+ const r=countRead(m.lessons),a=m.lessons.find(l=>!S.read[l.id])||m.lessons[0],items=pool(m.id),b=stats(items);
+ return `<section class="unit"><div class="unitmeta"><span>${String(i+1).padStart(2,'0')}</span><small>${french?safe(m.id):m.certificate?'Certificate · Diploma':'Diploma'}</small><small>${r}/${m.lessons.length}</small></div>
+ <h3>${safe(m.title)}</h3>${bar(pct(r,m.lessons.length))}<small>${tr('Questions','QCM')} · ${b.seen}/${b.total} &nbsp; ${tr('Accuracy','Réussite')} · ${b.attempts?b.accuracy+'%':'—'}</small>
+ <div>${act('lesson',tr('Study','Étudier')+' →',a.id,'solid')}${act('module',tr('Outline','Sommaire'),m.id)}${act('quiz','Quiz',m.id)}</div></section>`
+ }).join('')}</div><p class="muted">${safe(D.notice)}</p></section>`;
+}
+function outline(ls,id){return ls.map(l=>act('lesson',`<span>${statusOf(l)||safe(l.id.split('-').pop())}</span> ${safe(l.title)}`,l.id,id===l.id?'here':'')).join('')}
+function findStudy(term){
+ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+ const terms=norm(term.trim()).split(/\s+/);
+ $('study-results').innerHTML=shelf().map(m=>{
+ const hits=m.lessons.filter(l=>terms.every(t=>norm(m.title+' '+JSON.stringify(l)+' '+(S.notes?.[l.id]||'')).includes(t)));
+ return hits.length?`<details ${term.trim()?'open':''}><summary>${safe(m.title)} · ${hits.length}</summary>${outline(hits)}</details>`:''
+ }).join('')||tr('No result at this level.','Aucun résultat à ce niveau.');
+}
+function catalog(){
+ page=bookPage;if(french)nav();else if($('nav').querySelectorAll)for(const button of $('nav').querySelectorAll('button'))button.classList.toggle('active',button.textContent===page);
+ root.innerHTML=`<div class="academy"><div class="topline"><h2>${tr('Course directory','Sommaire des cours')}</h2>${levelButtons()}</div><label>${tr('Search by concept, reference or note','Chercher une notion, une référence ou une note')}<input type="search" id="study-search" placeholder="${tr('e.g. 6.01, downtime','Ex. ANOVA, D03')}"></label>${referenceGuide()}<div class="outline" id="study-results"></div></div>`;
+ findStudy('');window.scrollTo(0,0)
+}
+function reader(id){
+ const ms=shelf(),ls=currentList(),l=ls.find(x=>x.id===id)||ls.find(x=>x.id===resumeId(ls)),m=ms.find(x=>x.lessons.includes(l)),i=ls.indexOf(l),j=m.lessons.indexOf(l),g=french?l:m.lessons.find(x=>x.topic===l.topic&&x.guide);
+ const next=ls[i+1],prev=ls[i-1],items=pool().filter(q=>q.lesson===l.id),score=stats(items);
+ page=bookPage;if(french)nav();else if($('nav').querySelectorAll)for(const button of $('nav').querySelectorAll('button'))button.classList.toggle('active',button.textContent===page);
+ S.reader={...S.reader,[S.level]:l.id};save();
+ const para=s=>`<p>${safe(s)}</p>`;
+ const goal=french?`<section class="guide"><small>Objectif · ${safe(l.guide.method)}</small><b>${safe(l.guide.title)}</b>${para(l.guide.why)}</section>`:g?path(g):'';
+ const check=(q,a)=>`<div class="challenge">${para(q)}<details><summary>${tr('Check your reasoning','Comparer mon raisonnement')}</summary>${para(a)}</details></div>`;
+ const deep=(l.master||[]).map(t=>`<section><h3>${safe(t.title)}</h3>${t.body.map(para).join('')}<small>${safe(t.ref)}</small>${check(t.ask,t.answer)}</section>`).join('');
+ const drills=(l.drills||[]).map(c=>`<h3>${safe(c.title)}</h3>${check(c.prompt,c.work)}<details><summary>${tr('Change the assumption','Modifier une hypothèse')}</summary>${para(c.change)}<a href="${safe(c.url)}" target="_blank" rel="noopener">${safe(c.label)}</a></details>`).join('');
+ const paired=french?[]:m.lessons.filter(t=>t.topic===l.topic&&t.id!==l.id);
+ const related=paired.length?'<h3>Same topic</h3>'+outline(paired):'';
+ const sections=[
+ [tr('Understand','Comprendre'),goal+(french?l.theory:[l.theory]).map(para).join('')+deep+interactive(l)],
+ [tr('Worked example','Exemple commenté'),`<div class="worked">${para(l.example)}</div>`+(french?'':`<h3>Exam trap</h3>${para(l.trap)}`+seminar(l))],
+ [tr('Practise','À toi de jouer'),(french?check(l.exercise,l.solution)+'<h3>Cas de synthèse</h3>':'')+(l.workshop?'<h4>'+tr('Decision exercise','Mise en situation')+'</h4>'+check(l.workshop.prompt,l.workshop.solution):'')+(french?diagram(l):'')+drills+related+(french?'':`<details><summary>Module case · ${safe(m.case.title)}</summary>${check(m.case.scenario,m.case.solution)}</details>`)],
+ [tr('Review','Réviser'),`<label>${tr('Explain the decision in your own words','Explique la méthode avec tes mots')}<textarea id="study-note" rows="4" placeholder="${tr('My notes…','Mes notes…')}">${safe(S.notes?.[l.id]||'')}</textarea></label><small>${tr('Notes are local and included in progress exports.','Notes locales incluses dans l’export de progression.')}</small><p>${score.seen}/${items.length} ${tr('questions attempted','QCM traités')} · ${score.attempts?score.accuracy+'%': '—'} ${tr('accuracy','de réussite')}</p>${act('test',tr('Test this lesson','QCM du chapitre'),l.id,'solid')}${act('done',S.read[l.id]?tr('✓ Studied · undo','✓ Étudié · annuler'):tr('Mark as studied','Marquer comme étudié'),l.id)}<p class="muted">${french?safe(l.refs):'IAM Syllabi v2.0 · '+safe(l.topic)+' · pp. '+safe(g?.pages||'see syllabus')} · ${act('refs',tr('Further reading','Sources'))}</p>`]
+ ];
+ root.innerHTML=`<div class="academy frame"><aside>
+ ${act('catalog','☰ &nbsp; '+tr('All modules','Toutes les phases'))}
+ <details class="side" ${typeof window.matchMedia==='function'&&window.matchMedia('(min-width: 860px)').matches?'open':''}><summary>${safe(m.title)} · ${countRead(m.lessons)}/${m.lessons.length}</summary>
+ <div class="outline">${outline(m.lessons,l.id)}</div></details>
+ </aside><article id="paper" class="${S.large?'large':''}">
+ <div class="topline"><small>${safe(l.id)} · ${tr('Lesson','Leçon')} ${j+1}/${m.lessons.length} · ${french?(l.level==='Y'?'Yellow + Green':'Green'):safe(l.level)}</small>
+ <div>${act('size','Aa',l.id)}${act('star',S.bookmarks?.[l.id]?'★ '+tr('Saved','Favori'):'☆ '+tr('Save','Favori'),l.id)}</div></div>
+ <h1>${safe(l.title)}</h1><div class="stages">${sections.map(([title],n)=>act('jump',(n+1)+' · '+title,n)).join('')}</div>
+ ${sections.map(([title,s],n)=>`<section class="topic" id="step-${n}"><h2>${title}</h2>${s}</section>`).join('')}
+ <div class="topline">${prev?act('lesson','← '+tr('Previous','Précédent'),prev.id):''}${next?act('lesson',tr('Next lesson','Leçon suivante')+' →',next.id,'solid'):act('stats',tr('Review progress','Voir le bilan'))}</div></article></div>`;
+ window.scrollTo(0,0)
+}
+root.addEventListener('input',e=>{
+ if(e.target.id==='whatif')$('projection').innerHTML=readModel(e.target.dataset.model,Number(e.target.value));
+ if(e.target.id==='study-search')findStudy(e.target.value);
+ if(e.target.id==='study-note'){S.notes={...S.notes,[resumeId(currentList())]:e.target.value};save()}
+});
+root.addEventListener('click',e=>{
+ const b=e.target.closest('[data-learn]');if(!b)return;
+ const v=b.dataset.value;
+ switch(b.dataset.learn){
+ case 'lesson':reader(v);break;
+ case 'catalog':catalog();break;
+ case 'module':catalog();for(const box of $('study-results').querySelectorAll('details'))if(shelf().find(m=>m.id===v)?.title&&box.querySelector('summary').textContent.startsWith(shelf().find(m=>m.id===v).title)){box.open=true;box.scrollIntoView({block:'start'})}break;
+ case 'quiz':french?startPractice(v):startPractice(v,'all');break;
+ case 'test':french?startPractice('','all','','all',v):lessonQuiz(v);break;
+ case 'practice':show('Practice');break;
+ case 'stats':dashboard();window.scrollTo(0,0);break;
+ case 'refs':show('Sources');break;
+ case 'jump':$('step-'+v).scrollIntoView({block:'start'});break;
+ case 'size':S.large=!S.large;$('paper').classList.toggle('large',S.large);save();break;
+ case 'star':S.bookmarks={...S.bookmarks,[v]:!S.bookmarks?.[v]};save();b.textContent=S.bookmarks[v]?'★ '+tr('Saved','Favori'):'☆ '+tr('Save','Favori');break;
+ case 'done':S.read[v]=!S.read[v];save();reader(v);$('step-3').scrollIntoView({block:'start'});break;
+ }
+});
+function referenceGuide(){
+ const ls=currentList();
+ return `<details class="saved"><summary>${tr('Read by book · Anatomy v4 / GFMAM v3','Étudier par chapitre du manuel CSSC')}</summary><p>${tr('Suggested links to the course. Select Diploma for all topics.','Correspondances pédagogiques. Choisis Green Belt pour afficher tous les cours.')}</p>${D.reading.map(r=>{
+ const matches=r.ids.map(id=>ls.find(l=>l.id===id)).filter(Boolean);
+ return `<details><summary>${safe(r.label)} · ${safe(r.title)}</summary><div class="outline">${matches.length?outline(matches):tr('Available in Diploma','Disponible en Green Belt')}</div></details>`
+ }).join('')}</details>`
+}
+const models={
+ D04:['Attente avant restitution','minutes',0,300,250,5,x=>[[15,'Diagnostic'],[25,'Réparation'],[10,'Contrôle'],[x,'Attente']],x=>'Efficacité du cycle = 25 / ('+(50+x)+') = '+(2500/(50+x)).toFixed(2)+' %'],
+ M10:['Déplacer la moyenne μ','',10,22,19,0.5,x=>[[x-10,'Distance basse'],[22-x,'Distance haute']],x=>'Cp = 1,33 · Cpk = min('+ (x-10)+', '+(22-x)+') / 4,5 = '+(Math.min(x-10,22-x)/4.5).toFixed(2)],
+ M05:['Marge souhaitée','points de %',1,10,5,1,x=>[[Math.ceil(.9604/(x/100)**2),'Réponses'],[Math.ceil(Math.ceil(.9604/(x/100)**2)/.8),'Invitations']],x=>'À 95 %, p = 0,5 et 80 % de réponses. Échantillon aléatoire simple, grande population.'],
+ I01:['Poids de la rapidité','%',0,100,60,1,x=>[[4+5*x/100,'Option A'],[8-2*x/100,'Option B']],x=>x>400/7?'A obtient le meilleur score.':'B obtient le meilleur score.'],
+ C05:['Nombre d’ordres','',10,100,20,5,x=>[[.2,'Taux moyen'],[.2+3*Math.sqrt(.2/x),'Limite haute']],x=>'Limite haute = 0,20 + 3√(0,20 / '+x+')'],
+ 'M2-L04':['Protected reserve','hours',0,32,16,1,x=>[[72-x,'Available'],[64,'Required']],x=>x>8?'Shortfall · '+(x-8)+' hours':'Spare capacity · '+(8-x)+' hours'],
+ 'M8-L01':['Service horizon','years',1,12,4,1,x=>[[6*x,'Keep'],[15+3*x,'Replace']],x=>x===5?'Equal emissions at five years.':Math.abs(3*x-15)+' tonnes CO₂e saved by '+(x<5?'retention.':'replacement.')],
+ 'M12-L01':['Readiness weight','%',0,100,60,1,x=>[[40+.5*x,'Option A'],[80-.1*x,'Option B']],x=>x>200/3?'A leads on weighted score.':'B leads on weighted score.'],
+ 'M6-D10':['Reserve','kits',0,36,12,6,x=>[[8-x/6,'Usable weeks'],[4,'Supply time']],x=>'Last activation · '+(x<=24?'week '+(4-x/6):'already late by '+(x/6-4)+' week(s)')],
+ 'M6-D02':['Common event probability','%',0,20,5,1,x=>[[4,'Conditional %'],[x+(100-x)*.04,'Total %']],x=>'Two stores, each with a 20% conditional outage probability. Total = '+x+'% + '+(100-x)+'% × 0.04.']
+};
+function readModel(id,x){
+ const a=models[id],series=a[6](x),max=Math.max(...series.map(v=>v[0]),0.001);
+ const num=y=>Number(y.toFixed(3)).toLocaleString(french?'fr-FR':'en-GB');
+ return '<b>'+num(x)+' '+a[1]+'</b>'+series.map(([v,label])=>`<div class="strip"><span>${safe(label)}</span><i style="width:${100*v/max}%"></i><b>${num(v)}</b></div>`).join('')+'<p>'+safe(a[7](x))+'</p>'
+}
+function interactive(l){
+ const a=models[l.id];if(!a)return '';
+ return `<div class="try"><small>${tr('Explore the assumptions','Faire varier les hypothèses')}</small><label>${a[0]}<input id="whatif" data-model="${l.id}" type="range" min="${a[2]}" max="${a[3]}" step="${a[5]}" value="${a[4]}"></label><output id="projection" aria-live="polite">${readModel(l.id,a[4])}</output></div>`
+}
+
 show('Home');
 </script></body></html>

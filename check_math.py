@@ -36,3 +36,18 @@ for q,val in zip([q for q in qs if q['id'].startswith('Transfer-')],transfer,str
  hits=[j for j,o in enumerate(q['options']) if abs(val-nums(o)[0]*(-1 if o.startswith('−') else 1))<.00001]
  assert hits==[q['answer']],(q['id'],val,hits)
 print('10 transfer questions + case checkpoints OK')
+
+# Additional guided lessons, illustrative assumptions only
+assert (10-2,3*24-16,36+28-56,12-8-2-1)==(8,56,8,1)
+assert math.isclose(.02*.10*.20,.0004)
+assert 110000-4*(110000-10000)/10==70000
+assert (6*4,15+3*4,6*8,15+3*8)==(24,27,48,39)
+assert math.isclose((121-24.2)/1.1**2,80)
+assert round(133.10/1.1**2-100)==10
+assert 120*55-100*50==20*50+120*5==1600
+assert (980/4,20/4,980/1000,(20-12)/4)==(245,5,.98,2)
+assert (12-8)*2/(8-6)==4 and 80+25-15+5==95
+assert round(210/(1/1.1+1/1.21),2)==121
+assert round(115/1.1+140/1.21,2)==220.25
+assert [(round(40+50*w),round(80-10*w)) for w in [.6,.8]]==[(70,74),(80,72)]
+print('Guided IAM examples OK')

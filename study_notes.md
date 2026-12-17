@@ -8,6 +8,24 @@ Independent study aid, not IAM-endorsed training or official exam questions. Exa
 
 ### 1.01 · Line of sight (M1-L01)
 
+#### Start with a service that someone needs
+
+Imagine an emergency service buying ten pumps. The pumps are assets because they can contribute value. Water delivery when requested is a service. Asset management connects decisions about those pumps to that service over time. An asset management system is the organisation’s arrangements for directing and controlling those decisions. HxGN EAM could support records and workflows within that system.
+
+Work backwards. If a commitment needs eight pumps simultaneously and two are undergoing planned work, the remaining eight must all work. A ninth failure-free unit cannot be assumed. Before approving the schedule, establish a fallback, its mobilisation time and who may accept residual exposure. Measure the number actually deployable with trained staff at the required place. A target based only on mechanical availability misses this dependency.
+
+En français, distingue la possession du matériel, le service rendu et les règles qui permettent de décider. Relie chaque indicateur à une décision concrète.
+
+*IAM Syllabi v2.0 · 1.01 · p. 4–5*
+
+**All ten pumps pass inspection but only six crews are available. Can you report readiness for eight simultaneous deployments?**
+
+<details><summary>Check your reasoning</summary>
+
+Assuming one crew per pump, six deployments are feasible. Report technical availability separately, escalate the capability gap and test cover before promising eight.
+
+</details>
+
 Asset management starts with organizational purpose, not with a maintenance schedule. Translate strategic outcomes into an asset management policy, strategic asset management plan (SAMP), measurable objectives, asset management plans (AMPs) and funded work. Trace each task back to an outcome and feed operational evidence back up to management. Alignment is vertical and horizontal: finance, engineering, operations and safety use consistent priorities.
 
 **Example** · A rescue service translates its readiness objective into a minimum available fleet, a replacement plan, inspection work orders and a monthly availability report.
@@ -15,6 +33,22 @@ Asset management starts with organizational purpose, not with a maintenance sche
 **Exam trap** · A list of PM jobs is not a strategy; it does not explain why those jobs create value.
 
 ### 1.02 · Value, assets and asset management (M1-L02)
+
+#### Distinguish a management system from its software and its maturity
+
+An asset is something with actual or potential value. A system of assets delivers a function through their interaction. The management system for asset management connects policy, objectives, responsibilities, information, delivery, assurance and learning. A digital register supports this work. It cannot settle an unresolved conflict between finance and service commitments.
+
+Use the Anatomy capability model to find weak interfaces. Use a maturity assessment to judge how consistently the organisation can deliver in its context. Use an audit to examine evidence against declared criteria. A small organisation can manage a simple fleet well with modest technology. A sophisticated platform can coexist with unclear accountability.
+
+*IAM Syllabi v2.0 · 1.02 · p. 4–5 · Anatomy §§5–6*
+
+**A board asks for the highest maturity score everywhere. What should the assessor challenge?**
+
+<details><summary>Check your reasoning</summary>
+
+Identify the service need, consequence of failure, present capability and marginal value of improvement. Prioritise gaps whose closure changes outcomes and agree evidence for reassessment. A maturity scale is not a universal investment target.
+
+</details>
 
 An asset is something with actual or potential value to an organization. Asset management coordinates activities to realize value over time. Value depends on stakeholders and may include safety, service continuity, financial return, environmental outcomes and reputation. An asset management system is a management framework of policies, responsibilities, processes and evidence, not merely an EAM software package. Maintenance is one lifecycle activity, not the whole discipline.
 
@@ -40,6 +74,22 @@ Separate the arrangements for making decisions, the ability to apply them and th
 
 ### 1.03 · Business impact and lifecycle economics (M1-L04)
 
+#### Trace value across departments
+
+An output is something delivered, an outcome is what changes for the user and an impact can extend to other people or future periods. Completing a hundred work orders is an output. Restoring reliable coverage is an outcome. Reduced disruption to neighbouring services is a wider impact.
+
+Compare the proposed decision with what would otherwise happen. Include work displaced elsewhere and test for unintended incentives. For a service contract, a shorter response guarantee may create little value if the supplier counts only acknowledgement and the user still waits for restoration.
+
+*IAM Syllabi v2.0 · 1.03 · p. 4–5 · Anatomy §§3.5, 4*
+
+**Which metric would you pair with the acknowledgement time?**
+
+<details><summary>Check your reasoning</summary>
+
+Time to verified recovery of the agreed function. Report unresolved cases and repeat failures so that quick administrative closure cannot hide poor outcomes.
+
+</details>
+
 Evaluate alternatives using whole-life costs, benefits and risk over an equivalent service horizon. Include purchase, installation, operation, maintenance, downtime, renewals and disposal less residual value. Discount future cash flows when timing matters. Consider service quality and non-monetary constraints separately rather than pretending all consequences can be priced.
 
 **Example** · A cheap compressor needing frequent repairs may cost more over ten years than a higher-priced, maintainable unit.
@@ -47,6 +97,22 @@ Evaluate alternatives using whole-life costs, benefits and risk over an equivale
 **Exam trap** · Purchase price, depreciation and whole-life cash cost are different quantities.
 
 ### 1.04 · Operations and asset care (M1-L05)
+
+#### Convert a service promise into an operating plan
+
+Operating plans specify demand, available assets, people, permitted operating conditions and actions when conditions change. A maintenance plan makes interventions possible. Coordination is needed because an asset reserved for work is unavailable to operations during that window.
+
+For each shift establish required capability by location, identify restricted units and match competent personnel. Check the effect of taking each asset out of service. Record handover evidence and designate who can revise priorities if two demands coincide.
+
+*IAM Syllabi v2.0 · 1.04 · p. 4–5 · Anatomy §7.7.4*
+
+**The plan shows spare equipment but its qualified operator is assigned elsewhere. Does the reserve count?**
+
+<details><summary>Check your reasoning</summary>
+
+Only once an authorised arrangement can supply the operator within the response requirement. Equipment counts alone overstate capability.
+
+</details>
 
 Operations plans translate demand into service and staffing needs. Maintenance plans protect required function through appropriate preventive, condition-based and corrective tasks. Repair restores function, refurbishment renews capability, and decommissioning removes an asset safely. Review plans using actual failure history, legal obligations, capacity and risk. Control changes through approval and competent release to service.
 
@@ -56,6 +122,22 @@ Operations plans translate demand into service and staffing needs. Maintenance p
 
 ### 1.05 · External supply and accountability (M1-L06)
 
+#### Specify what the owner must retain
+
+Ownership, use and responsibility for decisions may sit in different organisations. Buying a service can transfer delivery tasks and some financial exposure. The buyer still needs enough capability to specify the outcome, understand duties, assess performance and protect continuity.
+
+For a contracted test facility, define access to results, equipment identity, rejected items, response windows, changes to methods and exit records. Decide who may accept an exception. Verify those decisions on actual transactions rather than relying only on a monthly total.
+
+*IAM Syllabi v2.0 · 1.05 · p. 4–5 · Anatomy §6.7*
+
+**Why ask for data export before contract renewal?**
+
+<details><summary>Check your reasoning</summary>
+
+To prove that records and decisions can be reconstructed after transfer. Test the export against a sample of assets with non-standard histories while the incumbent can still resolve gaps.
+
+</details>
+
 Supplier selection should consider capability, quality, lifecycle support, delivery, risk and cost. Contracts define deliverables, standards, responsibilities, evidence, escalation and exit arrangements. Outsourcing execution does not remove the organization's accountability for managing its asset-related risks. Monitor performance and retain knowledge and records.
 
 **Example** · An external test provider supplies traceable calibration and inspection evidence for equipment accepted by the service owner.
@@ -63,6 +145,22 @@ Supplier selection should consider capability, quality, lifecycle support, deliv
 **Exam trap** · A low-cost bid can be poor value if lead times or missing records threaten readiness.
 
 ### 1.06 · Lifecycle stages and decision gates (M1-L07)
+
+#### Treat lifecycle transitions as changes in accountability
+
+An asset passes through need definition, development or purchase, commissioning, operation, interventions and final transition. Renewal can start another cycle while the old service still runs. Whole-life planning recognises that early design choices constrain later maintenance access and disposal.
+
+At each transition specify what evidence demonstrates readiness, which risks remain, who accepts them and what happens if acceptance fails. For commissioning, include people, current instructions, initial maintenance tasks and baseline condition alongside performance tests.
+
+*IAM Syllabi v2.0 · 1.06 · p. 4–5 · Anatomy §3.5.3*
+
+**A new bench is installed and invoiced. What remains before operational handover?**
+
+<details><summary>Check your reasoning</summary>
+
+Demonstrate the required function under representative conditions and confirm records, resources, competence, support and accepted exceptions. Physical installation answers only part of the readiness question.
+
+</details>
 
 The lifecycle spans need definition, concept, design, acquisition, installation, commissioning, operation, maintenance, renewal and retirement. Decisions early in design influence future costs, safety, maintainability and obsolescence. Stage gates verify evidence before committing resources. Compare new purchases with alternatives such as life extension, sharing capacity or demand management.
 
@@ -72,6 +170,22 @@ The lifecycle spans need definition, concept, design, acquisition, installation,
 
 ### 1.07 · Risk and constraints (M1-L08)
 
+#### Identify the owner of the residual decision
+
+Risk describes uncertainty affecting objectives. An issue has already occurred, while uncertainty about its consequences can still create risk. Inherent exposure describes the defined baseline before credited controls. Residual exposure reflects controls actually in effect. A planned intervention belongs to a forecast until verified.
+
+Assign ownership of the risk, the control and the action separately. A maintenance planner might deliver the change, a supervisor might check availability and the service manager might accept residual exposure within delegated limits. State when acceptance expires.
+
+*IAM Syllabi v2.0 · 1.07 · p. 4–5 · Anatomy §7.9*
+
+**A control is funded and a purchase order issued. Can the register show the lower residual exposure today?**
+
+<details><summary>Check your reasoning</summary>
+
+Record the expected future reduction separately. Keep the current exposure and temporary controls visible until commissioning and verification provide evidence.
+
+</details>
+
 Risk concerns uncertainty affecting objectives; assess causes, events, consequences, likelihood and uncertainty. Consider safety, environment, service, finance, legal and ethical constraints. Controls may prevent failure, reduce consequences or improve recovery. Evaluate residual risk and assign ownership; escalate risks beyond approved tolerance.
 
 **Example** · Loss of a single test bench can delay certification of a fleet. A verified backup arrangement reduces the consequence of failure.
@@ -79,6 +193,22 @@ Risk concerns uncertainty affecting objectives; assess causes, events, consequen
 **Exam trap** · A low monetary value does not imply low risk; legal limits cannot simply be traded against savings.
 
 ### 1.08 · Information requirements and EAM (M1-L09)
+
+#### Build the smallest reliable information requirement
+
+Information has value when it can change a decision in time. Specify the user and action before adding a field. For each item define the meaning, unit, source, permissible age and response to missing or disputed data.
+
+A dispatch view needs current release status and restrictions. A renewal planner needs historical cost, condition and usage. Reusing the same refresh interval for both can leave one decision exposed while wasting resources on the other.
+
+*IAM Syllabi v2.0 · 1.08 · p. 4–5 · Anatomy §7.8*
+
+**Which would you correct first, missing paint colour on 200 assets or uncertain release status on one essential unit?**
+
+<details><summary>Check your reasoning</summary>
+
+Protect the release decision first if colour is irrelevant to service. Prioritise the consequence of a wrong decision rather than raw defect counts.
+
+</details>
 
 Asset information must support decisions. Define identifiers, ownership, hierarchy, location, condition, criticality, failure history, costs and maintenance requirements as appropriate. Data must be complete, accurate, current, consistent and accessible to authorized users. Select tools from business needs and integrate systems through controlled interfaces. Validate records at acquisition and maintain them through changes.
 
@@ -326,6 +456,24 @@ Readiness is 92%, below target by three assets. First establish why eight are un
 
 ### 2.01 · Context and policy alignment (M2-L01)
 
+#### From a changing context to a defensible governance model
+
+Context matters when it changes the service, a constraint or the authority to decide. List owners, customers, workers, neighbours and oversight bodies. Ask each for the service they depend on, the harm caused by failure, evidence of their requirement and how quickly it can change. Mark whether the source is binding, negotiated or aspirational. A stakeholder’s influence and the validity of a claim are separate questions.
+
+Use PESTLE to scan political, economic, social, technological, legal and environmental changes. Translate each relevant change into demand, a dependency or a constraint. Add an internal assessment of competence, culture, funding and information. In SWOT, a shortage of trained staff is internal, while withdrawal of an external qualification route is a threat. Assign a decision owner, an escalation threshold and a monitoring date.
+
+A rescue workshop takes on a second district. The district wants identical turnaround. Operations forecasts more evening arrivals while payroll permits no new shift. Compare pooled stock, service scheduling and external cover against the evening requirement. Have the service owner approve the trade-off and the workshop report queue age by shift. ISO/TC 251’s 2024 overview §4.5 helps frame decision criteria. The tools above are examples.
+
+*IAM Syllabi v2.0 · 2.01 · p. 6*
+
+**Which new evidence would make an annual capacity review inadequate?**
+
+<details><summary>Check your reasoning</summary>
+
+A confirmed closure of the shared test facility before the next review. It changes available capacity sooner than the planning cycle. Trigger an interim decision, identify affected users and test the temporary arrangement.
+
+</details>
+
 Determine the organizational context, service objectives, stakeholders, applicable obligations, asset scope and constraints. A policy sets principles and commitments; it should be aligned with corporate direction, authorized by leadership and communicated. Consider environmental, social, technological, economic and legal changes. Define which decisions need executive oversight and how they are escalated.
 
 **Example** · A public transport operator links fleet investment to reliable service, affordability, emissions and safety.
@@ -333,6 +481,24 @@ Determine the organizational context, service objectives, stakeholders, applicab
 **Exam trap** · Copying a generic policy from another organization without adapting it to context weakens alignment.
 
 ### 2.02 · Developing and evaluating policy (M2-L02)
+
+#### Test a policy by making two decisions with it
+
+A policy sets direction and commitments. It guides recurring trade-offs across departments. An objective describes a result, a strategy explains the approach and a procedure gives instructions. Mixing these levels can force senior approval for minor changes or leave frontline staff without an escalation route.
+
+Draft from purpose, scope, stakeholder obligations and other policies. Consult operations, finance, procurement and users. Ask two sites to apply the draft independently to a cheap offer that restricts support and a renewal that interrupts essential service. If interpretations conflict, clarify principles and delegated authority. Obtain approval, communicate in job-specific terms and check actual decisions after rollout.
+
+Consider the principle “Preserve essential response capability throughout changes and evaluate alternatives over their useful lives.” The AMP can specify reserve capacity, the tender can request support evidence and a change board can check continuity. An annual savings target belongs in the objectives with explicit constraints. Review the policy after a major change in service or recurring exceptions.
+
+*IAM Syllabi v2.0 · 2.02 · p. 6*
+
+**Two sites signed the policy. One still buys solely on first cost. What evidence should the reviewer request?**
+
+<details><summary>Check your reasoning</summary>
+
+Trace a recent tender from the policy to evaluation criteria, scoring, delegated approval and exceptions. Determine whether translation, training, incentives or enforcement failed before revising the policy.
+
+</details>
 
 Define policy commitments, scope, decision principles, responsibilities and expectations for improvement. Gather evidence, consult relevant internal and external expertise, compare options and secure approval. Communicate how the policy changes daily decisions. Review effectiveness and suitability, particularly after changes in organizational purpose, obligations or risk.
 
@@ -342,6 +508,22 @@ Define policy commitments, scope, decision principles, responsibilities and expe
 
 ### 2.03 · SAMP and strategic objectives (M2-L03)
 
+#### Translate policy through the SAMP into a portfolio choice
+
+The strategic asset management plan explains how organisational objectives become asset management objectives and how the organisation will develop the arrangements to deliver them. The 2024 ISO/TC 251 overview discusses the SAMP under §6.2.1. A tactical plan makes the selected actions, timing, resources and owners explicit.
+
+For a commitment to maintain emergency coverage through growth, establish a demand range, required simultaneous capacity and current gap. Compare acquisition, shared resources and improved turnaround. Include the capability to manage the new fleet, such as competence and information stewardship. Translate the selected approach into budgets and asset-group plans.
+
+*IAM Syllabi v2.0 · 2.03 · p. 6–7 · Anatomy §7.5.3*
+
+**A strategy lists only replacement dates. What is missing?**
+
+<details><summary>Check your reasoning</summary>
+
+Explain what service the dates protect, why the option was chosen, what dependencies must be funded and what evidence triggers review.
+
+</details>
+
 The SAMP explains how organizational objectives are translated into asset management objectives and the approach for achieving them. Assess current and forecast asset condition, demand, capability, resources, risks and constraints. Define service targets, priorities, decision criteria, capabilities and long-term investment needs. Ensure traceability to corporate strategy and align across asset portfolios.
 
 **Example** · A five-year strategy specifies fleet readiness targets, data capability, renewal priorities, budget and accountable owners.
@@ -350,6 +532,24 @@ The SAMP explains how organizational objectives are translated into asset manage
 
 ### 2.04 · Portfolio planning and funding (M2-L04)
 
+#### Build a plan that fits the people as well as the budget
+
+An asset management plan translates objectives into work, money, people and evidence of results. Start with the asset population and service forecast. Establish the baseline condition, performance, risks and expected trend under existing arrangements. Compare intervention options, including the consequences of deferral. Record uncertainty, funding sources, deliverables and who owns the benefit.
+
+Test feasibility period by period. Two overhauls need 36 and 28 specialist hours this week. Three specialists offer 24 hours each, of which 16 hours in total are protected for breakdowns. Available work time is 3 × 24 − 16 = 56 hours. Demand is 64 hours. A fully funded programme still lacks eight specialist hours. Check work dependencies, outage windows and credentials before levelling the schedule.
+
+Run the revised plan back through service and risk constraints. A move to next week may exceed an allowed inspection date or occupy the only standby unit. Obtain approval for a feasible option and define a trigger for replanning. Send the authorised work package to delivery and return actual hours, findings and residual exposure to the next forecast.
+
+*IAM Syllabi v2.0 · 2.04 · p. 7*
+
+**A manager proposes eight hours of unqualified labour. Does the revised schedule balance?**
+
+<details><summary>Check your reasoning</summary>
+
+Only if eight hours of tasks can legitimately be separated, delegated and supervised within capacity. Otherwise secure qualified cover or revise the scope and timing under the correct authority.
+
+</details>
+
 Translate strategic outcomes into asset group strategies and prioritized interventions. Forecast demand, work volumes, CAPEX, OPEX, skills, spare parts and outage windows. Use criticality, whole-life value and risk to allocate limited resources. Test feasibility against budget and dependencies. Establish baselines, owners, milestones and a review process; adjust when assumptions change.
 
 **Example** · Schedule replacement of obsolete breathing equipment while reserving enough serviceable units and funding for the transition.
@@ -357,6 +557,22 @@ Translate strategic outcomes into asset group strategies and prioritized interve
 **Exam trap** · A technically optimal plan may be undeliverable if resources or outage windows are ignored.
 
 ### 2.05 · Asset management plans and communication (M2-L05)
+
+#### Communicate a plan without losing its assumptions
+
+A plan must connect targets to packages of work, responsible people, resources, timing, constraints and measures. Identify approved commitments, provisional options and unfunded exposure separately. Keep a version, owner, review date and change authority.
+
+The board needs decisions and residual risk. The planner needs outage dates, labour and materials. The operating team needs restrictions and a recovery route. Publish consistent views from the same controlled plan. Ask each group to explain the next action under an exception.
+
+*IAM Syllabi v2.0 · 2.05 · p. 7 · Anatomy §7.5.4*
+
+**An outage moves by one week. Who needs more than a calendar notification?**
+
+<details><summary>Check your reasoning</summary>
+
+Anyone whose service cover, inspection deadline, supplier booking, staffing or linked work changes. Recheck feasibility and propagate the authorised revision to operational records.
+
+</details>
 
 An AMP defines what interventions are required, when, by whom, using which resources, and how performance will be evaluated. It may cover individual assets, systems or portfolios. Specify scope, service objectives, current condition, alternatives, costs, risks, responsibilities, schedules and review triggers. Communicate approved changes to all affected parties, including suppliers.
 
@@ -516,6 +732,22 @@ Policy: manage lifecycle decisions to achieve safe, reliable service within appr
 
 ### 3.01 · Lifecycle decision framework (M3-L01)
 
+#### Separate feasibility from preference
+
+Start with the problem, decision authority and baseline. Define hard constraints first. Then agree criteria and how gains on one dimension can offset losses on another. Screening avoids recommending an unacceptable option purely because it is cheap.
+
+For a second depot, consider demand management and sharing before construction. Compare only options meeting required response and access conditions. Record the reason each excluded option failed so new evidence can reopen it. Test uncertainty in the preferred option against the strongest feasible alternative.
+
+*IAM Syllabi v2.0 · 3.01 · p. 8 · Anatomy §7.6*
+
+**Should an option with an unverified mandatory feature be assigned a neutral score?**
+
+<details><summary>Check your reasoning</summary>
+
+Flag it as unresolved. Specify the evidence and deadline for qualification before treating it as feasible.
+
+</details>
+
 Start with the service need. Compare do-nothing, repair, upgrade, replacement, alternative technology and changes in service delivery. Apply mandatory constraints, risk assessment, financial appraisal and stakeholder criteria consistently. Record decision rationale, uncertainty, approvals and review dates. Decisions at different stages influence one another; a cheaper design may cause costly operational access problems.
 
 **Example** · Choose between adding a new compressor, refurbishing existing equipment or sharing capacity with another facility.
@@ -523,6 +755,22 @@ Start with the service need. Compare do-nothing, repair, upgrade, replacement, a
 **Exam trap** · Sunk costs should not justify an otherwise poor future decision.
 
 ### 3.02 · Needs, specifications and business case (M3-L02)
+
+#### Write a functional requirement that can be tested
+
+Systems engineering connects a stakeholder need to system functions, subsystem requirements and verification. Verification asks whether the delivered item meets the specification. Validation asks whether it serves the intended use in its actual environment.
+
+A kiosk must record equipment return during shift change. Define the transaction, user role, peak arrival pattern, acceptable delays and offline exception path. Trace each requirement to an acceptance test and operational owner. Include interfaces and failure modes, not just normal operation.
+
+*IAM Syllabi v2.0 · 3.02 · p. 8 · Anatomy §§7.7.1–2*
+
+**A scanner reads every tag in the laboratory but the queue grows at handover. Which evidence is missing?**
+
+<details><summary>Check your reasoning</summary>
+
+Validate end-to-end performance with representative users, authentication delays and peak traffic. The component test does not establish operational throughput.
+
+</details>
 
 Gather service needs, forecast demand and define functional requirements and performance measures before selecting technology. Specify capacity, availability, safety, maintainability, compatibility, environmental performance and handover data. Build a business case comparing options, benefits, costs and risks, including commissioning disruption. Define acceptance tests and an operational readiness checklist.
 
@@ -532,6 +780,24 @@ Gather service needs, forecast demand and define functional requirements and per
 
 ### 3.03 · Procurement and design requirements (M3-L03)
 
+#### Decide what to buy, who designs it and who carries the interfaces
+
+An output specification states what the service must achieve and how it will be accepted. A prescriptive specification fixes aspects of the solution. Use output requirements where suppliers can innovate and the buyer can measure performance. Retain justified interface constraints where interchangeability, competence or compatibility matters. Distinguish the procurement route from the pricing mechanism.
+
+Compare separate design and build contracts, a single design-build responsibility and a longer service arrangement. Separate contracts give the owner more design control and interface work. Integration can concentrate responsibility while increasing dependency. A fixed price suits a well-defined scope. Reimbursable work needs transparent cost control when conditions are uncertain. Allocate a risk to a party able to influence it and monitor the residual exposure.
+
+For a test bench, require demonstration of throughput, calibration records, fault recovery, safe access, spare availability and data export. Screen mandatory requirements before value scoring. Compare installation, training, support, energy, end-of-life and transition assumptions on one horizon. Verify at factory and again on site with actual interfaces. Specify defects resolution and access to records after contract exit.
+
+*IAM Syllabi v2.0 · 3.03 · p. 8–9*
+
+**The cheapest compliant bid excludes data export. Export is needed at contract end but was omitted from the tender. How should the team proceed?**
+
+<details><summary>Check your reasoning</summary>
+
+Escalate the omitted requirement through the authorised procurement process. Seek a fair, documented clarification or revise the competition as appropriate. Do not silently change the scoring after opening bids. Include the exit cost in the revised comparison.
+
+</details>
+
 Select an appropriate sourcing route considering value, competition, law, risk and complexity. Translate lifecycle requirements into tender criteria, evaluate suppliers consistently and document decisions. Contract for documentation, training, warranty, support and spares. Verify design feasibility and installation resources; monitor supplier performance.
 
 **Example** · A tender evaluates price, service lead time, technical conformity, energy use and availability of approved spare parts.
@@ -539,6 +805,22 @@ Select an appropriate sourcing route considering value, competition, law, risk a
 **Exam trap** · Lowest compliant purchase price is not necessarily the best whole-life offer.
 
 ### 3.04 · Maintenance strategies and spares (M3-L04)
+
+#### Choose a maintenance task from the failure behaviour
+
+Begin with required function, functional failure and consequence. Time-based replacement needs an age-related mechanism for which renewal improves exposure. Condition monitoring needs a detectable warning and sufficient lead time for action. A hidden protective failure can justify a suitable functional check. Corrective maintenance may be acceptable when consequences and restoration are controlled.
+
+For a detectable deterioration, compare the shortest credible warning interval with inspection spacing, decision delay, parts supply and repair. If the combined delay exceeds the warning available, improve detection, pre-position parts or redesign. Verify any binding requirements and obtain the appropriate technical authority before changing a plan.
+
+*IAM Syllabi v2.0 · 3.04 · p. 8–9 · Anatomy §§7.7.3–5*
+
+**A spare is cheap but replenishment takes six months. What determines whether to stock it?**
+
+<details><summary>Check your reasoning</summary>
+
+The service consequence, demand uncertainty, alternatives, storage life and recovery time. Price alone cannot capture exposure to a prolonged shortage.
+
+</details>
 
 Choose corrective, time-based preventive, condition-based or predictive maintenance based on failure consequences, failure characteristics, detectability and cost. Reliability-centred maintenance (RCM) starts from functions, functional failures and consequences. Stock critical parts according to demand, lead time and service risk; consider repairable rotables. Review actual failure and work data. Never override mandatory intervals without authorized justification.
 
@@ -548,6 +830,24 @@ Choose corrective, time-based preventive, condition-based or predictive maintena
 
 ### 3.05 · Renewal, rationalization and disposal (M3-L05)
 
+#### Remove redundancy only after measuring the service lost
+
+Rationalisation reduces excess capacity, duplication or complexity. Standardisation can reduce training and spares while increasing common-mode exposure. A low utilisation percentage can describe an essential reserve. Separate redundant service capability from an asset that appears idle in the work-order history.
+
+Map demand peaks, geography, mobilisation time and dependencies. Establish what each unit contributes in normal work, planned outages and credible disruptions. Compare redeployment, shared pools, refurbishment, renewal and retirement. Include removal, restoration and transition costs. Test the proposal during a controlled period before selling irreversible capacity.
+
+A fleet of twelve needs eight units on peak days. Two may be unavailable for overhaul and one is required for contingency. Twelve − eight − two − one leaves one potential release. If one of the remaining units cannot serve a remote site in time, that apparent surplus may disappear. After implementation compare actual response, emergency hire and savings with the original case.
+
+*IAM Syllabi v2.0 · 3.05 · p. 9*
+
+**When can a fall in average utilisation justify retention?**
+
+<details><summary>Check your reasoning</summary>
+
+When additional capacity protects a service requirement under peak or disrupted conditions. Show the marginal impact of removal and compare equivalent alternatives such as qualified mutual aid.
+
+</details>
+
 Review service capacity, condition, compliance, obsolescence, future demand and alternatives. Rationalization may consolidate or remove redundant assets; verify system-level dependencies and contingency capacity. Plan decommissioning, safe isolation, environmental handling, records and financial derecognition. Review realized benefits after the project.
 
 **Example** · Retiring obsolete equipment may require compatible replacements, operator retraining and certified waste processing.
@@ -556,6 +856,22 @@ Review service capacity, condition, compliance, obsolescence, future demand and 
 
 ### 3.06 · Operations and work management (M3-L06)
 
+#### Plan the job, then protect the schedule
+
+Planning defines the work, method, people, materials, access and acceptance evidence. Scheduling assigns executable work to time and resources. A backlog includes requests in different states. Separate work awaiting scope, materials, approval or access from work ready to schedule.
+
+For a fictional work order, confirm the equipment ID and task revision, reserve materials, verify authority and agree the outage. After execution record findings, actual effort, parts, completion evidence and follow-up. Review repeat work and update planning assumptions. Never infer service release solely from administrative closure.
+
+*IAM Syllabi v2.0 · 3.06 · p. 9–10 · Anatomy §7.7.5*
+
+**A planned task is repeatedly carried forward because the part is missing. What measure would expose this?**
+
+<details><summary>Check your reasoning</summary>
+
+Track time waiting for materials and readiness before schedule commitment. Report overdue critical work independently, so removing jobs from the schedule cannot improve the perceived risk position.
+
+</details>
+
 Translate plans into executable jobs with scope, skills, tools, parts, permits, safety controls and expected duration. Prioritize backlog by risk and service effect; schedule around available resources and operational constraints. Manage emergent work through controlled reprioritization. Capture actual labour, parts, failure codes and test results; review work quality and effectiveness.
 
 **Example** · A preventive maintenance work order includes a job plan, approved parts, acceptance evidence and a return-to-service decision.
@@ -563,6 +879,22 @@ Translate plans into executable jobs with scope, skills, tools, parts, permits, 
 **Exam trap** · Planning decides what and how; scheduling decides when and with whom. Closing incomplete jobs distorts KPIs.
 
 ### 3.07 · Whole-life cost model (M3-L07)
+
+#### Construct and challenge a lifecycle cost model
+
+Define service, horizon, price basis and stakeholder boundary. Include design, purchase, transition, routine operation, failures, renewals, final recovery and residual value. Represent payments at their expected dates. State whether downtime is valued through lost margin, replacement service or a separate criterion.
+
+A CHF 121 payment at the end of year two at 10% has present cost 121/(1.1 × 1.1) = 100. A simultaneous resale receipt of 24.20 reduces present cost by 20. The net present cost of these two flows is 80. Check signs and do not subtract a residual already credited in the quoted price.
+
+*IAM Syllabi v2.0 · 3.07 · p. 10 · Anatomy §7.5.10*
+
+**A model adds both lost sales and replacement hire while hire maintains all sales. What is wrong?**
+
+<details><summary>Check your reasoning</summary>
+
+The same interruption is being counted twice. Include hire plus only remaining incremental impacts relative to the reference case.
+
+</details>
 
 Build a cost model by lifecycle stage, including acquisition, installation, operation, labour, spares, downtime, renewals, disposal and residual value. Use consistent cost units and boundaries. Discount future cash flows; distinguish real rates with real cash flows from nominal rates with nominal cash flows. Test assumptions using sensitivity and scenarios; reconcile estimated and actual costs.
 
@@ -770,6 +1102,24 @@ A = 40,000 + 5 × 9,000 + 2,000 − 5,000 = 82,000. B = 55,000 + 5 × 5,000 + 1,
 
 ### 4.01 · Risk process and assessment (M4-L01)
 
+#### Choose a risk method and test whether the barriers really work
+
+Start with an objective at risk. State the initiating event, loss of control and consequences separately. A risk matrix supports screening when data are limited. Its categories are ordinal. A score of eight need not represent twice the expected harm of four. Reconsider rare severe outcomes and binding requirements outside a simple ranking.
+
+FMEA works forward from failure modes to local and service effects. Fault tree analysis works backwards from an unwanted top event through AND and OR gates. Event trees follow alternative outcomes after an initiating event. A bow-tie joins threats and consequences around loss of control, showing preventive barriers on the left and mitigating barriers on the right. Name the performance standard, failure mechanism, owner and test for each barrier.
+
+Suppose the initiating probability is 0.02 per period. A preventive barrier fails on 10% of demands. Given both events, a recovery barrier fails with probability 0.20. The specified severe path has probability 0.02 × 0.10 × 0.20 = 0.0004. Conditional probabilities matter. Two controls using the same unreliable sensor cannot simply be credited as independent. Test alternative paths, consequence ranges, assumptions and whether the residual exposure lies within authority.
+
+*IAM Syllabi v2.0 · 4.01 · p. 11*
+
+**Both a warning and an automatic interlock read the same transmitter. Where should the audit start?**
+
+<details><summary>Check your reasoning</summary>
+
+Trace failure of the transmitter through both barriers, verify proof-test scope and look for a genuinely independent means of detection. Amend the scenario before crediting redundancy. An inspection record alone cannot prove current effectiveness.
+
+</details>
+
 Establish scope, context, risk criteria and communication arrangements. Identify causes, events and consequences; analyze likelihood, impact and uncertainty; evaluate against criteria; choose treatment; monitor and report. Record owners, deadlines and residual risk. Integrate with enterprise risk management rather than operating an isolated register. ISO 31000 provides risk management guidance, not a certifiable management system.
 
 **Example** · A fleet manager identifies supplier delays, technical failures and missing inspection evidence, evaluates impacts and assigns control owners.
@@ -794,6 +1144,22 @@ Treatment may avoid, reduce, share or retain risk with authorized acceptance. Pr
 
 ### 4.02 · Continuity and contingency planning (M4-L04)
 
+#### Design an exercise that can disprove a recovery plan
+
+Business impact analysis starts from disruption to services and how its effects grow over time. Identify the minimum acceptable service and tolerable interruption. A recovery time objective concerns how quickly a function must return. A recovery point objective concerns how far data may roll back.
+
+For an EAM outage, test access to current restrictions, manual issue logs, authority to approve work and reconciliation after restoration. Include a realistic complication such as loss of the usual supervisor. Measure from disruption to usable service and record unprocessed transactions separately.
+
+*IAM Syllabi v2.0 · 4.02 · p. 11 · Anatomy §§7.5.5–6*
+
+**The database is online in one hour but staff need four more hours to reconcile releases. What time matters?**
+
+<details><summary>Check your reasoning</summary>
+
+Report technical restoration at one hour and operational recovery at five hours if release cannot resume until reconciliation. Compare the latter with the service objective.
+
+</details>
+
 Business impact analysis identifies critical services, dependencies, disruption impacts and tolerable outage. Set recovery objectives and develop response, alternate capacity, communications, escalation, resources and recovery procedures. Test and revise plans through exercises and incidents. RTO targets restoration time; RPO concerns acceptable data loss measured in time.
 
 **Example** · If an EAM system is unavailable, use controlled offline records, critical service checks and a reconciliation process when restored.
@@ -801,6 +1167,22 @@ Business impact analysis identifies critical services, dependencies, disruption 
 **Exam trap** · A backup that has never been tested is an assumption, not proven recovery capability.
 
 ### 4.03 · Audit, review and improvement (M4-L05)
+
+#### Design independent assurance
+
+Monitoring shows what happened. Assurance asks how much confidence decision makers can place in processes, controls and evidence. A management review evaluates suitability and effectiveness and can authorise changes. An audit needs defined criteria, a scope, competent reviewers and sufficient independence for its purpose.
+
+Trace one requirement through planning, work records and actual condition. Reverse the direction on a physically selected asset to detect omissions. Triangulate records, observation and interviews. Report the requirement, evidence, gap and consequence separately. Assign a corrective action and verify the outcome after implementation.
+
+*IAM Syllabi v2.0 · 4.03 · p. 11 · Anatomy §7.3.4*
+
+**The team that designed the migration signs off its own test. What additional assurance would help?**
+
+<details><summary>Check your reasoning</summary>
+
+Have a competent independent reviewer select critical records, repeat reconciliation and challenge exceptions. Match independence and effort to decision consequence.
+
+</details>
 
 Internal audit obtains and evaluates evidence against defined criteria with appropriate impartiality. Management review evaluates suitability, adequacy and effectiveness, resources, changing context, risk and improvement opportunities. Track findings, root causes, corrective actions, ownership and effectiveness. Distinguish leading indicators of control from lagging indicators of outcomes.
 
@@ -912,6 +1294,24 @@ Before: 0.10 × 80,000 = 8,000/year. After: 0.10 × 20,000 = 2,000/year. Expecte
 
 ### 5.01 · Service needs and strategic financial requirements (M5-L01)
 
+#### Reconcile financial records with the engineering view
+
+Finance asks when cash is needed, how expenditure affects reported results and whether future commitments are sustainable. Engineering asks what function remains, how the asset degrades and when intervention is needed. A financial register can group a system into one item while the technical register tracks its replaceable units. Keep a controlled cross-reference, effective dates and responsibility for reconciliation.
+
+Separate acquisition cash, operating cash and accounting allocation. For a teaching example, assume straight-line depreciation on CHF 110,000 with a CHF 10,000 residual over ten years. Annual expense = (110,000 − 10,000)/10 = 10,000. After four full years the carrying amount is 70,000 if nothing else changed. It tells you neither the resale price nor how long the system can safely operate.
+
+Build a multi-year renewal profile from cohorts, condition, obsolescence, demand and lead times. Compare committed funds and borrowing constraints against the time profile. A postponed renewal can reduce this year’s outflow while increasing later outage costs and simultaneous replacements. Show the funding gap and consequences to decision makers. Actual accounting treatment depends on the applicable rules and finance policy.
+
+*IAM Syllabi v2.0 · 5.01 · p. 12*
+
+**What should be done when a fully depreciated asset remains in use?**
+
+<details><summary>Check your reasoning</summary>
+
+Keep its operational identity and maintenance obligations current, confirm the financial treatment with finance, assess service risk and update the renewal forecast. Zero book value alone gives no retirement date.
+
+</details>
+
 Understand current and future demand, asset condition, criticality, service obligations, social and environmental constraints. Financial plans must reflect the service and risk implications of investment and underinvestment. Align engineering and finance definitions; a physical asset register and financial fixed-asset register serve different but reconcilable purposes.
 
 **Example** · A fully depreciated fleet may remain operationally essential and still require maintenance and replacement funding.
@@ -919,6 +1319,22 @@ Understand current and future demand, asset condition, criticality, service obli
 **Exam trap** · Book value is not the same as replacement cost, condition or criticality.
 
 ### 5.02 · Capital, operating cost and financial appraisal (M5-L02)
+
+#### Compare investment metrics when they disagree
+
+Discounted cash flow recognises that timing affects value. Payback measures how long cumulative flows take to recover the initial investment. Simple payback ignores subsequent cash and discounting. NPV includes incremental flows over the chosen horizon at the required rate.
+
+At 10%, A costs 100 and returns 110 in year one only. B costs 100 and returns 133.10 in year two only. A has NPV 110/1.1 − 100 = 0. B has NPV 133.10/1.21 − 100 = 10. A recovers cash earlier. B adds more discounted value if finance and service permit the wait.
+
+*IAM Syllabi v2.0 · 5.02 · p. 12 · Anatomy §7.6*
+
+**Should a positive NPV alone authorise B?**
+
+<details><summary>Check your reasoning</summary>
+
+No. Verify affordability, uncertainty, service, alternatives and authority. If cash is required before year two, investigate a feasible financing arrangement or revisit the choice.
+
+</details>
 
 CAPEX generally concerns acquisition or improvement of assets that meet accounting capitalization criteria; OPEX generally concerns operating expenses. Classification depends on accounting policy and applicable standards, not just invoice size. Compare incremental future cash flows. NPV discounts net cash flows; IRR is the rate making NPV zero; payback measures time to recover initial investment but ignores later returns and, if simple, time value.
 
@@ -936,6 +1352,22 @@ Use incremental costs and benefits relative to a baseline. Exclude sunk costs fr
 
 ### 5.03 · Budgeting, resources and variance (M5-L04)
 
+#### Explain a budget variance without blaming the wrong person
+
+Choose and state the sign convention. For costs, actual minus budget is positive when spending exceeds plan. Separate variation in activity volume from variation in unit rate. A flexible budget asks what actual volume would have cost at the planned rate.
+
+Budget 100 jobs at CHF 50 gives 5,000. Actual 120 at CHF 55 gives 6,600. Flexible budget = 120 × 50 = 6,000. Volume effect = 6,000 − 5,000 = 1,000. Rate effect = 6,600 − 6,000 = 600. Total = 1,600. Investigate job mix, scope and urgency before attributing inefficiency.
+
+*IAM Syllabi v2.0 · 5.03 · p. 12*
+
+**What if the extra jobs were necessary preventive interventions?**
+
+<details><summary>Check your reasoning</summary>
+
+Compare the work with risk and service outcomes, update the forecast and investigate why volume differed. A cost overrun alone does not establish poor value.
+
+</details>
+
 Convert asset plans into annual and multi-year budgets for labour, materials, contracted services, CAPEX and contingency. Ensure resources are realistic and align funding with priorities. Compare actual and planned spending, investigate price, quantity and timing variances, then forecast completion and benefits. Distinguish underspend from genuine efficiency; postponed essential work may create a liability.
 
 **Example** · A 20% maintenance underspend coincides with increasing overdue critical tasks, so it may be deferral rather than savings.
@@ -943,6 +1375,22 @@ Convert asset plans into annual and multi-year budgets for labour, materials, co
 **Exam trap** · A positive budget variance alone is not evidence of improved value.
 
 ### 5.04 · Business case and benefits realization (M5-L05)
+
+#### Write a business case that can later be audited
+
+State the need and the consequence of continuing current arrangements. Describe credible alternatives, selection criteria, funding, delivery dependencies, timing, sensitivities and risks. Make the decision requested explicit and distinguish a request to investigate from authority to invest.
+
+For a new equipment register, trace each expected benefit to a baseline, measure, target date, benefit owner and independent source. A project may finish when software is accepted, but benefits can depend on several operating cycles. Schedule a post-investment review with authority to correct the operating process.
+
+*IAM Syllabi v2.0 · 5.04 · p. 12 · Anatomy §4.2*
+
+**Why retain the initial assumptions after the business case changes?**
+
+<details><summary>Check your reasoning</summary>
+
+They allow a later review to distinguish a changed context from estimation error or failed delivery. Retain the approved baseline and the reasons for each revision.
+
+</details>
 
 A business case defines the problem, objectives, options including baseline, constraints, costs, benefits, risk, assumptions, delivery plan and accountability. Quantify where credible; explain non-monetary benefits and dependencies. Establish benefit owners, baselines, measurement dates and post-implementation review. Seek approval at appropriate decision gates.
 
@@ -1078,6 +1526,22 @@ Payback = 30,000/9,000 = 3.33 years assuming even accrual. Discounted annuity fa
 
 ### 6.01 · Case: repair versus replacement (M6-L01)
 
+#### Recognise the decision hiding behind asset age
+
+Age is elapsed time. Condition describes observed state. Remaining useful life estimates how long a function can continue under stated use. Economic life ends when another feasible course of action creates more value. Support life can end while the equipment is technically sound. Treat each estimate as uncertain.
+
+Build a defendable reference case including unavoidable work and the cost of failure. Compare retention, refurbishment, substitution and replacement over a common horizon. Model residual service at the boundary, temporary cover, commissioning and training. Ask which commitment is irreversible and when the next observation could genuinely change it. Then work backwards from the last feasible transition date.
+
+*IAM Syllabi v2.0 · 6.01 · p. 13*
+
+**A late inspection will improve the life estimate but arrives after the last order date. Should the team wait?**
+
+<details><summary>Check your reasoning</summary>
+
+Only with credible bridging capacity or another way to preserve the option. Compare the cost of reserving a production slot with the loss of service if the team waits. Give a named owner the decision deadline.
+
+</details>
+
 In practice, identify required service and mandatory constraints before comparing options. Define a baseline and common horizon; assess reliability, condition, obsolescence, downtime, spares, cost, risk, transition and residual value. Obtain evidence from operations, engineering, finance and suppliers. Make a recommendation conditional on key assumptions and specify when to revisit it.
 
 **Example** · A compressor can be repaired cheaply but its proprietary spares will disappear in two years. Compare repair plus contingency with replacement and shared capacity.
@@ -1085,6 +1549,22 @@ In practice, identify required service and mandatory constraints before comparin
 **Exam trap** · A technically feasible repair is not necessarily the best long-term solution.
 
 ### 6.02 · Case: competing risks (M6-L02)
+
+#### Compare competing threats without trusting a single score
+
+Expected monetary loss multiplies probability by consequence for a defined period. It is useful for comparable repeatable exposures but hides the severity of the worst outcome and who bears it. Equal expected losses can have very different implications for continuity or survival.
+
+Map the affected services and shared dependencies. Identify mandatory treatment, conditions outside delegated authority and opportunities to reduce several risks together. Compare marginal risk reduction, time to protection, evidence of barrier performance and exposure during implementation. Model combinations explicitly when one intervention changes the benefit of another.
+
+*IAM Syllabi v2.0 · 6.02 · p. 13*
+
+**A shared spare is credited in two simultaneous recovery plans. What assumption would you challenge?**
+
+<details><summary>Check your reasoning</summary>
+
+Each plan assumes exclusive availability. Test concurrent demand, mobilisation time and priority rules, then provide independent cover or explicitly escalate the unserved scenario.
+
+</details>
 
 Prioritize interventions using agreed service requirements and risk criteria. Separate asset condition from consequences of failure. Examine uncertainty, common-cause failures and potential risk transfer. Consider temporary controls while the permanent intervention is delivered; document residual exposure and escalate unacceptable risk.
 
@@ -1094,6 +1574,22 @@ Prioritize interventions using agreed service requirements and risk criteria. Se
 
 ### 6.03 · Case: strategic alignment (M6-L03)
 
+#### Resolve a conflict between policy and a local target
+
+A cost target creates pressure to economise. It does not define the limits of acceptable service or who can modify a commitment. Trace the target to the approved plan, identify conflicting duties and establish which decision maker can resolve the conflict.
+
+Develop a feasible alternative that preserves the service requirement. Document the cost of compliance, consequences of delay, stakeholder effects and any exception with expiry and review. Feed recurring conflicts back into the planning assumptions. An exception to an internal rule cannot waive an external duty.
+
+*IAM Syllabi v2.0 · 6.03 · p. 13*
+
+**A manager proposes deferring all low-use units to meet budget. Which units need separate attention?**
+
+<details><summary>Check your reasoning</summary>
+
+Identify emergency reserves and assets supporting obligatory functions. Examine consequence and applicable requirements before applying utilisation as a screening variable.
+
+</details>
+
 When asked to implement an EAM or reliability programme, start with the organizational outcomes and current capability gap. Define the scope, sponsor, baseline, objectives, benefits, decision rights, funding and acceptance criteria. Build a roadmap that integrates work processes, data, people and technology.
 
 **Example** · A service wants digitized inspections; the benefit target should be faster verified readiness and improved evidence, not just more records.
@@ -1101,6 +1597,22 @@ When asked to implement an EAM or reliability programme, start with the organiza
 **Exam trap** · Software adoption metrics alone do not measure asset management success.
 
 ### 6.04 · Case: financial business decision (M6-L04)
+
+#### Decide which benefits belong in a financial model
+
+A cash benefit changes a payment or receipt relative to the reference case. Capacity released is time available for other work. Avoided cost depends on a credible future need. A sunk cost is already incurred. Opportunity cost is the value of the best alternative displaced. These distinctions keep the same resource from appearing twice.
+
+Build a bridge from an operational change to quantity, rate, timing and evidence. Ask finance to identify the budget line that will move. For redeployment, specify the additional service and measure it separately. Test adoption, ramp-up, tax assumptions where relevant and support cost. Assign an owner to verify each benefit after deployment.
+
+*IAM Syllabi v2.0 · 6.04 · p. 13*
+
+**Can reduced overtime and additional planned work both count?**
+
+<details><summary>Check your reasoning</summary>
+
+They can if documented hours are allocated once to distinct uses. Track actual payroll reduction and extra completed work, with a check that deferred defects and workload have not risen.
+
+</details>
 
 Use a structured investment paper with baseline, feasible options, assumptions, discounted cash flows, risks, nonfinancial criteria, implementation and benefit owners. Escalate uncertainty; a positive NPV is not permission to breach constraints. Review outcomes after commissioning.
 
@@ -1110,6 +1622,22 @@ Use a structured investment paper with baseline, feasible options, assumptions, 
 
 ### 6.05 · Case: investment portfolio (M6-L05)
 
+#### Optimise a portfolio of indivisible choices
+
+A project ranking treats choices as independent. A portfolio must respect funding periods, mutually exclusive alternatives, shared specialists, prerequisites and benefit overlaps. With indivisible choices an attractive ratio can leave unusable capacity. A feasible combination can beat the highest ranked individual investment.
+
+For a small case enumerate combinations. Remove those breaking a mandatory rule, resource ceiling or timing dependency. Compute incremental value against the same baseline for survivors. Add shared enablers once and subtract overlapping benefits. Test whether changes in cost, timing or demand reverse the choice. Record the displaced alternative.
+
+*IAM Syllabi v2.0 · 6.05 · p. 13*
+
+**A prerequisite has a negative standalone NPV. Is it irrational to fund it?**
+
+<details><summary>Check your reasoning</summary>
+
+It may unlock a superior combined outcome. Include its complete incremental cost and compare the feasible package against the best alternative, with explicit acceptance and cancellation points.
+
+</details>
+
 Budget limits require comparison across competing proposals. Establish mandatory interventions first, rank discretionary options using value, risk and service contribution, then consider dependencies and delivery capacity. A project may be valuable but infeasible this year. Reassess the portfolio when assumptions or priorities change.
 
 **Example** · Bundle inspection system improvements with a data migration rather than funding an incompatible replacement in isolation.
@@ -1117,6 +1645,22 @@ Budget limits require comparison across competing proposals. Establish mandatory
 **Exam trap** · A high individual project score does not guarantee portfolio optimality.
 
 ### 6.06 · Case: EAM implementation and change (M6-L06)
+
+#### Measure capability through a complete work cycle
+
+Change delivers value through changed behaviour. Software installation, data loading and attendance are outputs. Demonstrated capability means that the intended roles can deliver and recover the service under realistic conditions. Adoption can be high while the workflow still creates hidden rework.
+
+Select an ordinary and an exceptional transaction. Follow initiation, authorisation, execution, evidence, reconciliation and handover. Record where staff need extra help, how they recover after interruption and whether a second shift can repeat the result. Set acceptance criteria before observing the pilot. Provide a reversible decision point and a route to report problems.
+
+*IAM Syllabi v2.0 · 6.06 · p. 13*
+
+**Every order is closed in the new tool but crews keep a separate spreadsheet. What do you investigate?**
+
+<details><summary>Check your reasoning</summary>
+
+Observe which decision still depends on the spreadsheet. Test access, field meaning, timing and trust. Reconcile conflicting records before discontinuing either route, then measure whether the workaround actually disappears.
+
+</details>
 
 Map as-is and to-be workflows; identify decisions, interfaces, controls and role impacts. Establish sponsor and product owner, phased implementation, user acceptance testing, training, data reconciliation and rollback. Measure adoption and actual outcomes. Distinguish configuration defects from process or training problems.
 
@@ -1126,6 +1670,22 @@ Map as-is and to-be workflows; identify decisions, interfaces, controls and role
 
 ### 6.07 · Case: whole-life value (M6-L07)
 
+#### Choose a fair denominator for value
+
+Value depends on the service, time and people affected. A low purchase price can imply short replacement cycles. A low cost per job can conceal omitted work. Define a functional unit such as a year of specified coverage, including response time and quality. State whose costs and benefits enter the analysis.
+
+Model changes in operating effort, resource use, disposal and downtime alongside investment. For unequal lives, use a common service horizon with defensible renewals and residual values. Annual equivalents are most informative where repetition and comparable service are credible. Show impacts that cannot be traded against cost as explicit constraints.
+
+*IAM Syllabi v2.0 · 6.07 · p. 13*
+
+**A repairable unit has a ten-year design life but consumables are guaranteed for five years. Which horizon should be used?**
+
+<details><summary>Check your reasoning</summary>
+
+Keep a common planning horizon, model five-year loss of support as a scenario, and seek enforceable supply or an approved alternative. Design life alone does not establish ten years of service.
+
+</details>
+
 Translate nonfinancial service outcomes into explicit criteria and compare alternatives over a consistent horizon. Use cost models with sensitivity, then assess compliance and residual risk. Avoid transferring cost from maintenance to operations or risk to another department merely to improve local KPIs.
 
 **Example** · A shared inventory reduces stock value but may increase delivery delay; evaluate total service effect.
@@ -1133,6 +1693,22 @@ Translate nonfinancial service outcomes into explicit criteria and compare alter
 **Exam trap** · Local savings are not automatically organization-wide value.
 
 ### 6.08 · Case: failure investigation (M6-L08)
+
+#### Build an investigation around rival explanations
+
+Distinguish a symptom, a physical failure mechanism and the organisational conditions that permitted it. Preserve evidence and build a chronology before causal interpretation. A cluster after maintenance can reflect a genuine intervention effect, changed utilisation, altered detection or a reporting campaign.
+
+State what observation each explanation predicts. Compare affected and unaffected equipment with similar exposure, check timestamps, parts batches and changed definitions. Identify evidence that would contradict the leading hypothesis. Choose a control acting on the mechanism and define a follow-up window in operating cycles, with a second indicator for unintended effects.
+
+*IAM Syllabi v2.0 · 6.08 · p. 13*
+
+**Training was repeated and failures stopped during a seasonal shutdown. What can be concluded?**
+
+<details><summary>Check your reasoning</summary>
+
+Completion is documented. Effectiveness under exposure remains unknown. Review behaviour and comparable operating cycles when service resumes before closing the effectiveness check.
+
+</details>
 
 Secure the situation and preserve evidence through authorized processes. Identify failure mode, direct causes, contributing factors and underlying organizational causes. Select corrective actions that address causal mechanisms; assign ownership and verify effectiveness. Share learning across relevant asset classes.
 
@@ -1142,6 +1718,22 @@ Secure the situation and preserve evidence through authorized processes. Identif
 
 ### 6.09 · Case: migration and data quality (M6-L09)
 
+#### Decide whether information is trustworthy enough to switch systems
+
+Migration has three distinct questions. Did the intended records arrive, did their meaning survive, and can the organisation make the same valid decisions? Record totals answer only a small part of the first question. A date may arrive unchanged and acquire a different meaning through time zones or field mapping.
+
+Define acceptance by decision criticality. Reconcile identifiers in both directions. Check parent-child relationships, units, effective dates, attached evidence, user rights and transaction history. Recreate an operational report and inspect unexpected differences. Track changes after extraction and prove that recovery does not lose them. Assign a decision owner for each unresolved exception.
+
+*IAM Syllabi v2.0 · 6.09 · p. 13*
+
+**A source and target both list 100 items and disagree on the identities of two. Is 100% completeness established?**
+
+<details><summary>Check your reasoning</summary>
+
+No. Compare the actual sets and decision effects. Investigate missing and unexpected identities, especially their linked work, before accepting a scope or proposing a controlled partial cutover.
+
+</details>
+
 Define required fields and authoritative sources before migrating. Profile data, map keys and units, deduplicate using verified rules, transform and validate, reconcile counts and exceptions, obtain sign-off and control cutover. Retain traceability and rollback. Monitor quality after migration.
 
 **Example** · A register has duplicate serial numbers and conflicting parent-child relationships. Resolve identity with physical verification and approved mappings.
@@ -1149,6 +1741,22 @@ Define required fields and authoritative sources before migrating. Profile data,
 **Exam trap** · A successful file import does not demonstrate correct relationships or maintenance schedules.
 
 ### 6.10 · Case: supplier failure (M6-L10)
+
+#### Manage the service before pursuing the contract remedy
+
+The consequence of supplier failure depends on usable reserves, consumption, alternatives and restoration time. A contractual penalty can compensate some cost without protecting capability. Distinguish immediate continuity, recovery of the existing supplier and longer-term sourcing strategy.
+
+Verify accessible stock and protected demand. Calculate when alternatives must be activated, including approval and acceptance. Compare temporary redistribution, qualified substitutes, repair capacity and new supply. Agree early evidence such as inspected output and transport confirmation, not only a promised date. Maintain decision records and review concentration risk after recovery.
+
+*IAM Syllabi v2.0 · 6.10 · p. 13*
+
+**Two distributors cite different lead times but use one manufacturer. Is this independent sourcing?**
+
+<details><summary>Check your reasoning</summary>
+
+Map upstream facilities, tooling and logistics. It may diversify transport or local stock while retaining a common production failure. Test the specific disruption the arrangement is intended to withstand.
+
+</details>
 
 Review contracted obligations, actual performance and business impact. Contain immediate risk, notify the supplier, investigate root causes and enforce corrective action. Evaluate continuity options, inventory, second sourcing, contract remedies and exit arrangements. Maintain evidence and verify future performance.
 
@@ -1576,6 +2184,24 @@ Contain risk first: identify affected critical assets, verify status, restrict u
 
 ### 7.01 · Information strategy and data governance (M7-L01)
 
+#### Design information around a decision deadline
+
+Data are recorded observations. Information is data placed in context for a decision. Knowledge includes the ability to interpret the evidence and act under uncertainty. An information strategy starts with decisions and the consequences of being wrong, then defines priorities for systems, standards, competence and investment.
+
+For each decision specify the user, required fields, unit, meaning, time tolerance, validation rule and authoritative source. Assign an accountable owner, a steward handling quality and a custodian operating storage and access. Control the lifecycle from capture through verification, use, update, retention and authorised disposal. Reconcile system records to physical assets in both directions.
+
+For a fleet release, a status must identify the exact unit, effective time, responsible authority and any restrictions. Measure unknown status among units proposed for release separately from overall completeness. Compare the cost of improving records with the decisions improved, while protecting mandatory evidence. ISO/TC 251’s 2024 overview §§7.6–7.7 distinguishes data and information from knowledge.
+
+*IAM Syllabi v2.0 · 7.01 · p. 14*
+
+**The database is 99% complete but the missing 1% contains all reserve units. Is release supported?**
+
+<details><summary>Check your reasoning</summary>
+
+Report critical completeness by decision population. Reconstruct reserve evidence before relying on the register and use an authorised fallback. A portfolio average hides concentrated exposure.
+
+</details>
+
 Identify which business decisions require information, at what granularity, quality, frequency and cost. Define data owners accountable for decisions, stewards maintaining standards, custodians operating systems and authorized users. Establish governance for access, classification, quality, retention, change, integration and improvement. Assess gaps and prioritize according to risk and value.
 
 **Example** · Critical equipment records need traceable unique identity, condition, service status and verified inspection history more urgently than decorative metadata.
@@ -1583,6 +2209,22 @@ Identify which business decisions require information, at what granularity, qual
 **Exam trap** · Collecting every possible field creates cost and may reduce quality. Start from decisions.
 
 ### 7.02 · Asset information standards and hierarchy (M7-L02)
+
+#### Control the physical and recorded configuration together
+
+An identifier tells you which item. A class groups items with similar characteristics. A functional location describes where a function is required. A parent-child relationship describes assembly at a point in time. Serialised components may change parent without changing identity.
+
+When a component moves, close the previous relationship with an effective time, establish the new one and preserve history. Check configuration compatibility, transferred work, measurement units and due dates. Compare the approved baseline, actual installation and recorded state. Record deviations and who accepted them.
+
+*IAM Syllabi v2.0 · 7.02 · p. 14 · Anatomy §§7.8.3, 7.8.6*
+
+**Why not overwrite the old parent ID only?**
+
+<details><summary>Check your reasoning</summary>
+
+Historical events would be attributed to the wrong assembly. A time-bounded relationship supports recall, failure investigation and maintenance planning.
+
+</details>
 
 Define controlled terminology, asset classes, attributes, units, unique identifiers, parent-child relationships, functional locations, status values, condition grades, failure codes and service-life assumptions. Distinguish physical asset identity from its installed location and from a stock item. A hierarchy supports roll-up and relationships; prevent circular or duplicate identities. Use validation rules appropriate to each class.
 
@@ -1592,6 +2234,24 @@ Define controlled terminology, asset classes, attributes, units, unique identifi
 
 ### 7.03 · EAM, CMMS, ERP and integration (M7-L03)
 
+#### Select an EAM architecture by following a transaction
+
+A single suite can simplify identity and reporting while constraining specialist workflows. Integrated specialist systems preserve local capability while adding interfaces. Compare lifecycle support, data portability, roles, training, recovery, upgrade effort and supplier dependence. Demonstrate realistic tasks with exceptions before selecting a product.
+
+In a fictional HxGN EAM deployment, the EAM record owns equipment configuration, the warehouse owns stock movements and finance owns payment. Agree shared identifiers, units, event time, permitted transitions and reconciliation rules. A nightly batch may suit monthly cost reports. A withdrawal affecting current dispatch requires a route that meets the shorter decision deadline.
+
+Trace an order from request to reservation, issue, completion, financial posting and next maintenance date. Test delayed, duplicated and reversed events and changes made while offline. Compare ID sets and financial totals, then inspect meaning and linked records. Define what stops the cutover, who decides and how to reconcile transactions entered during rollback.
+
+*IAM Syllabi v2.0 · 7.03 · p. 15*
+
+**A successful interface message arrives after a work order was cancelled. What does technical success prove?**
+
+<details><summary>Check your reasoning</summary>
+
+It confirms transport under the test conditions. Validate the business state and sequence, route the late message for reconciliation and check for stock or payment effects before accepting the outcome.
+
+</details>
+
 CMMS emphasizes maintenance execution; EAM commonly covers broader lifecycle processes; ERP supports enterprise resources, finance and purchasing. Actual product scope varies. Define functional and nonfunctional requirements, process boundaries and authoritative sources. Interfaces use controlled keys, mappings, validation, error queues, reconciliation and security. Evaluate usability, availability, interoperability, support, migration and total cost.
 
 **Example** · Purchase orders may originate in ERP, while work orders originate in EAM; approved interfaces reconcile parts usage and costs.
@@ -1599,6 +2259,22 @@ CMMS emphasizes maintenance execution; EAM commonly covers broader lifecycle pro
 **Exam trap** · An integration does not make inconsistent master data correct. Do not query or change production without authorization.
 
 ### 7.04 · Data quality, acquisition and reporting (M7-L04)
+
+#### Protect operational knowledge when experienced staff leave
+
+A file contains explicit knowledge. Judgement often includes tacit cues such as recognising an unusual pattern in an inspection history. Identify decisions that depend on one person and estimate the consequence and time needed to replace that capability.
+
+Observe the decision, capture normal and exceptional cases, compare interpretations and record the evidence and limits of each rule. Have a successor explain and apply the rule on an unfamiliar case under supervision. Maintain document ownership, validity and access after transfer.
+
+*IAM Syllabi v2.0 · 7.04 · p. 15 · Anatomy §§7.8.2, 7.8.4*
+
+**A team copied every manual to a shared drive. Has knowledge transfer succeeded?**
+
+<details><summary>Check your reasoning</summary>
+
+Test retrieval of the applicable revision and correct application to a new case. Access is necessary but does not demonstrate interpretation or competence.
+
+</details>
 
 Quality dimensions include accuracy, completeness, validity, consistency, uniqueness and timeliness. Define metrics with denominators and acceptance thresholds. Collect information at source, validate against rules and evidence, reconcile conflicts and correct root causes. Report anomalies and uncertainty; retain audit trail, data lineage and appropriate access. Handover data includes specifications, maintenance requirements, test evidence and acceptance.
 
@@ -1742,6 +2418,24 @@ Use assets(asset_id PK, parent_id FK, location_id FK, class, status), locations(
 
 ### 8.01 · Sustainability and circularity (M8-L01)
 
+#### Translate sustainability into comparable service options
+
+A sustainable service must remain viable over the decision horizon. Consider environmental burdens, workforce and community effects, affordability, resilience and future obligations. Start with a functional unit such as one year of specified fleet coverage. Equal numbers of purchased units may deliver different amounts of service.
+
+Set boundaries for extraction, manufacture, logistics, operation, repair, replacement and recovery. Separate measured quantities from estimated factors and specify where costs or burdens occur. Apply binding limits first, compare remaining trade-offs and disclose impacts that cannot credibly be monetised. Avoid adding the same consequence to a score and to costs without accounting for the overlap.
+
+Keeping a repairable machine emits an assumed 6 tonnes CO₂e per year. Replacement adds 15 tonnes initially and emits 3 per year with equivalent service. Annual saving = 3. Cumulative equality occurs after 15/3 = 5 years. At four years keeping emits 24 versus 27. At eight years it emits 48 versus 39. This comparison excludes other lifecycle changes and uses constant factors.
+
+*IAM Syllabi v2.0 · 8.01 · p. 16*
+
+**Why might an eight-year replacement recommendation reverse?**
+
+<details><summary>Check your reasoning</summary>
+
+A cleaner electricity supply could reduce the annual difference below 15/8 tonnes, or support might end earlier. Recalculate both paths under the same scenarios and check materials, workforce and service risks separately.
+
+</details>
+
 Asset decisions have economic, environmental and social effects across their lifecycle. Consider material use, energy, emissions, waste, repairability, worker safety, service accessibility and resilience. Avoid shifting impacts between lifecycle stages or organizations. Assess options using appropriate system boundaries and evidence; comply with legal requirements and integrate sustainability objectives with the asset strategy.
 
 **Example** · A longer-lived repairable asset may reduce material demand, but high energy consumption can offset benefits; compare both over a consistent service horizon.
@@ -1749,6 +2443,22 @@ Asset decisions have economic, environmental and social effects across their lif
 **Exam trap** · Circularity is not always achieved by keeping an asset forever.
 
 ### 8.02 · Maintenance effectiveness and inventory (M8-L02)
+
+#### Connect reliability, maintainability and availability
+
+Reliability asks whether a required function continues throughout an interval under defined conditions. Maintainability concerns restoring it within a specified time under stated conditions. Availability concerns whether the function is ready when needed. A system can fail frequently yet show high availability when restoration is very fast.
+
+A repairable asset operates 980 hours and spends 20 hours down across four failures. Mean operating time between failures is 980/4 = 245 hours. Mean downtime is 20/4 = 5 hours. Observed availability for that boundary is 980/(980+20) = 98%. If twelve downtime hours are spent waiting, hands-on repair averages only (20−12)/4 = 2 hours. Specify whether logistics are included.
+
+*IAM Syllabi v2.0 · 8.02 · p. 16 · Anatomy §7.7.3*
+
+**Which intervention changes availability without changing the failure rate?**
+
+<details><summary>Check your reasoning</summary>
+
+Reduce waiting for parts or authorisation while preserving the required controls. Measure downtime per failure separately from the number of failures per operating hour.
+
+</details>
 
 Maintenance effectiveness is whether work prevents or manages functional failure and supports required performance. Choose tasks from failure behaviour, criticality and evidence, review frequency and use competent personnel. Condition monitoring may use vibration, thermal, oil or other indicators appropriate to the mechanism. Spare policy balances holding cost, lead time, demand, obsolescence and downtime risk.
 
@@ -1766,6 +2476,22 @@ Reliability is ability to perform a required function under stated conditions fo
 
 ### 8.03 · Capacity, utilization and rationalization (M8-L04)
 
+#### Understand the difference between average load and peak capability
+
+Capacity is the service achievable in a defined period under stated constraints. Utilisation relates actual output or usage to an explicitly chosen capacity. Demand may include requests never fulfilled. Recorded throughput can therefore underestimate the service required.
+
+A test station can process eight routine orders per hour, but arrivals peak at twelve for two hours. Starting empty, the backlog grows by four per hour to eight. If arrivals then fall to six per hour, spare capacity is two per hour and clearance takes four hours. Daily average utilisation alone hides the wait.
+
+*IAM Syllabi v2.0 · 8.03 · p. 16–17 · Anatomy §7.5.1*
+
+**Could an additional booking system solve this without new equipment?**
+
+<details><summary>Check your reasoning</summary>
+
+Only if enough demand can move across time while meeting service requirements. Check urgent arrivals, staffing, variability and the queue after rescheduling.
+
+</details>
+
 Evaluate service demand, effective capacity, utilization, reliability and redundancy. Low utilization can reflect excess capacity or intentional reserve. Assess system dependencies and failure scenarios before consolidation. Compare alternatives including sharing, reconfiguration, demand management and retirement; plan and verify benefits.
 
 **Example** · One backup test facility appears underused but prevents prolonged service interruption during primary facility failure.
@@ -1773,6 +2499,24 @@ Evaluate service demand, effective capacity, utilization, reliability and redund
 **Exam trap** · Utilization is not the same as availability or value.
 
 ### 8.04 · Life extension, renewal and retirement (M8-L05)
+
+#### Manage retirement as a service transition
+
+Retirement ends an asset’s assigned function. Decommissioning makes withdrawal controlled, and disposal determines its next destination. These milestones can occur on different dates. A sale agreement does not necessarily extinguish record, environmental or restoration obligations.
+
+Check demand and alternatives, approve the new service arrangement and assign owners for each residual duty. Inventory dependencies, software licences, stored records, rented parts, materials and shared services. Require appropriate specialist controls for hazards. Decide which items may be reused, returned, recovered or disposed of and what evidence closes each route.
+
+A retired pump still supplies a monitoring signal to the building system. Before withdrawal, test the replacement path and emergency arrangements. Capture final readings and configuration. Change the status in EAM, stop future work only when obligations allow, reconcile accounts and retain handover evidence. Verify site restoration and any continuing monitoring after transfer.
+
+*IAM Syllabi v2.0 · 8.04 · p. 17*
+
+**A contractor provides a collection receipt. Is the retirement complete?**
+
+<details><summary>Check your reasoning</summary>
+
+Collection proves custody changed. Check the agreed final treatment evidence, service continuity, linked records, residual liabilities and authorised closeout before declaring completion.
+
+</details>
 
 Review condition, remaining useful service, failure risk, obsolescence, maintainability, compliance and future demand. Compare refurbishment, renewal, replacement and retirement. Plan safe withdrawal, hazardous material management, records, recycling and disposal; confirm actual outcomes. Extend life only within approved technical and regulatory limits.
 
@@ -1782,6 +2526,22 @@ Review condition, remaining useful service, failure risk, obsolescence, maintain
 
 ### 8.05 · Performance measurement and control (M8-L06)
 
+#### Build a performance review around decisions
+
+Choose measures at three levels. Asset condition describes the physical resource. Process measures show how interventions are delivered. Service indicators describe the outcome. Define owner, denominator, timing, data quality and the decision triggered by a deviation.
+
+Preventive completion increases while emergency availability falls. Compare critical and noncritical work, the duration of planned outages, failures shortly after intervention and spare stock. Benchmark against a similar duty cycle and operating environment. Pair a leading indicator with an outcome and a guardrail against gaming.
+
+*IAM Syllabi v2.0 · 8.05 · p. 17 · Anatomy §7.10.1*
+
+**Why could 100% scheduled completion hide deterioration?**
+
+<details><summary>Check your reasoning</summary>
+
+The schedule may exclude overdue work awaiting parts. Reconcile all obligations to the scheduled population and examine critical exceptions outside it.
+
+</details>
+
 Choose KPIs linked to objectives, define numerator, denominator, population, time window, target, owner and data source. Leading indicators track controls (e.g. critical PM compliance); lagging indicators track outcomes (e.g. service failures). Balance cost, quality, risk, availability and service. Analyze trends and investigate unusual changes before action.
 
 **Example** · 95 of 100 due PM tasks completed on time gives 95% compliance, assuming those 100 form the defined denominator.
@@ -1789,6 +2549,22 @@ Choose KPIs linked to objectives, define numerator, denominator, population, tim
 **Exam trap** · Changing the denominator to exclude overdue work can create false improvement.
 
 ### 8.06 · Failure analysis and learning (M8-L07)
+
+#### Choose the depth of a failure review
+
+An immediate repair restores function. A causal investigation explains the sequence and conditions. An improvement changes the future likelihood or consequence. Set investigation depth according to potential consequence, recurrence and learning value. A near miss can merit deeper analysis than a costly isolated repair.
+
+Build an event timeline from independent records and preserve uncertainty about times. Distinguish the failed component from the reason it failed and the barriers that allowed service loss. Compare similar assets that did not fail. Record which evidence would change the conclusion and measure recurrence per comparable exposure.
+
+*IAM Syllabi v2.0 · 8.06 · p. 17 · Anatomy §7.7.6*
+
+**A damaged part is replaced and the order closed. What remains?**
+
+<details><summary>Check your reasoning</summary>
+
+Check the enabling conditions, effect on related assets and whether the corrective action addresses the mechanism. Schedule an effectiveness review after enough relevant use.
+
+</details>
 
 Use structured investigation such as 5 Whys, fishbone, fault tree or evidence-based root-cause analysis as appropriate. Separate symptoms, failure modes, direct causes, contributing factors and systemic causes. Analyze evidence and test competing explanations rather than jumping to blame. Implement actions at the appropriate level and verify recurrence and control effectiveness.
 
@@ -1798,6 +2574,22 @@ Use structured investigation such as 5 Whys, fishbone, fault tree or evidence-ba
 
 ### 8.07 · Quality assurance and improvement (M8-L08)
 
+#### Make improvement visible after the audit closes
+
+Quality assurance builds confidence in the process. Quality control examines outputs. Improvement changes the system that generates those outputs. The same defect can require immediate containment, a corrected item and a separate action to prevent recurrence.
+
+For missing traceability, sample records back to physical equipment. Confirm whether the defect entered at registration or through a later interface. Test a revised control on normal and exception routes, document its owner and compare residual errors using the same definitions over time.
+
+*IAM Syllabi v2.0 · 8.07 · p. 17 · Anatomy §7.10.2*
+
+**A mandatory entry field eliminates blanks. Why can quality still fall?**
+
+<details><summary>Check your reasoning</summary>
+
+People may enter placeholders to continue work. Check validity against independent evidence and give users a controlled route for genuinely unknown data.
+
+</details>
+
 Quality assurance builds confidence that processes meet requirements; quality control checks outputs against acceptance criteria. Use process mapping, PDCA and DMAIC, measure baseline, analyze causes, improve and control. Pareto analysis can identify major categories; control charts distinguish common and special cause variation when properly designed. Establish standard work and evidence of effectiveness.
 
 **Example** · A team measures inspection turnaround, identifies rework from incomplete data, pilots validation and monitors results.
@@ -1806,6 +2598,22 @@ Quality assurance builds confidence that processes meet requirements; quality co
 
 ### 8.08 · People, competency and workload (M8-L09)
 
+#### Build a competence and resource forecast
+
+Headcount, available hours and authorised competence are different constraints. Translate forecast activities into skill-specific effort and map credentials, expiry, supervision, absence and training. Identify shifts where only one person can authorise a critical task.
+
+A plan needs 24 specialist hours per week. Two qualified people offer 16 hours each, with eight total hours reserved for other duties. Net capacity is 32−8 = 24. There is no buffer for absence. A trainee may reduce short-term capacity if supervision is needed. Compare cross-training, contracted support and rescheduling.
+
+*IAM Syllabi v2.0 · 8.08 · p. 18 · Anatomy §§7.4.3, 7.5.7*
+
+**Why is a training certificate insufficient as the only evidence?**
+
+<details><summary>Check your reasoning</summary>
+
+Check relevant knowledge, observed performance under the intended conditions, experience with exceptions and any required authorisation. Reassess after significant changes.
+
+</details>
+
 Estimate workload by task volume, duration, competence, shift capacity, travel and overhead; include emergency demand and absence. Build a competence matrix with required levels, verified assessment, authorization and renewal. Assign work to competent people, plan succession and monitor outcomes. Challenge unrealistic workload and justify resource changes with evidence.
 
 **Example** · A preventive maintenance programme requires 600 skilled hours per year but only 480 are available; identify outsourcing, training, redesign or funding options.
@@ -1813,6 +2621,24 @@ Estimate workload by task volume, duration, competence, shift capacity, travel a
 **Exam trap** · Training attendance alone does not demonstrate competence to perform critical work.
 
 ### 8.09 · Compliance, ethics and assurance (M8-L10)
+
+#### From an obligation to an auditable control
+
+Distinguish binding duties, contract terms, adopted standards, internal rules and voluntary guidance. Determine jurisdiction, scope, applicability date and competent interpretation. A register is useful only if changes reach the equipment, people and suppliers they affect.
+
+Build a trace from source to applicable population, control, owner, due date, evidence, escalation and review. For a revised inspection requirement, compare affected equipment classes to purchase records and physical locations. Test one path from requirement to result and another from an asset back to its authority. Include exceptions and expired evidence in the sample.
+
+If a supervisor requests backdating, preserve the original event, document any correction with its actual date and use the appropriate escalation channel. Protect the service while the exposure is assessed. Separate immediate correction from causal investigation, action and subsequent effectiveness testing. Escalate uncertainty for qualified advice.
+
+*IAM Syllabi v2.0 · 8.09 · p. 18*
+
+**An audit sampled only completed orders and found no overdue work. What defect in scope remains?**
+
+<details><summary>Check your reasoning</summary>
+
+Assets without generated orders could never enter that sample. Independently establish the population and reconcile obligations to generated, completed and outstanding work.
+
+</details>
 
 Maintain a register of applicable obligations and translate them into controls, responsibilities and evidence. Monitor changes and verify compliance through inspections, audits and review. Address nonconformities and report according to applicable rules. Ethical decisions consider stakeholders, transparency and conflicts of interest. Specific legal obligations depend on jurisdiction, asset and use.
 
@@ -2068,6 +2894,24 @@ MTBF = 1,000/5 = 200 operating hours. MTTR = 50/5 = 10 hours. Inherent availabil
 
 ### 9.01 · Organizational design and roles (M9-L01)
 
+#### Design authority for the transition as well as the destination
+
+A central function can pool expertise and set common standards. Local teams can respond to operating conditions. A matrix shares resources across both lines and needs explicit conflict resolution. Choose by risk, geography, speed, scarce skills and the cost of inconsistent decisions.
+
+Map decisions and handoffs before drawing reporting lines. For each critical activity specify who performs the work, who accepts the result, who must be consulted and who needs notification. Compare current and required capability across people, processes, technology and incentives. Plan interim authority, coaching, cover and verification as well as the final structure.
+
+A central team now defines preventive task standards while sites schedule work. A missed window exposes a gap between planning and execution. Define who escalates a conflict, the evidence required for authorised change and a response time. Pilot one site and test absence of the usual supervisor. Track overdue critical tasks, overrides, user feedback and service outcomes after transition.
+
+*IAM Syllabi v2.0 · 9.01 · p. 19*
+
+**A pilot works only when the project manager manually fixes every exception. What is missing?**
+
+<details><summary>Check your reasoning</summary>
+
+A sustainable operating capability. Identify exception types, train and authorise permanent owners, provide escalation and repeat the trial without extraordinary project support.
+
+</details>
+
 Review current structure, decision rights, process interfaces and competency gaps. Define future roles and responsibilities using a tool such as RACI; assign a clear accountable owner for each decision. Align governance, resources, incentives and escalation. Implement changes in controlled phases with stakeholder consultation, training and monitoring.
 
 **Example** · A maintenance planner, asset owner and local EAM administrator have different duties; define who approves changes and who configures them.
@@ -2083,6 +2927,22 @@ Define why change is needed, affected processes, people, systems, data and risks
 **Exam trap** · Go-live is a milestone, not proof of sustained benefits.
 
 ### 9.02 · Culture, engagement and leadership (M9-L03)
+
+#### Read culture through everyday choices
+
+Culture is visible in what people do when priorities collide. Formal procedures, leadership behaviour, incentives, time pressure and responses to bad news all shape behaviour. A low reported incident count can reflect a genuine improvement or reluctance to report.
+
+Interview several shifts, observe exception handling and examine whether reported problems receive a response. Protect reporting channels, address conflicting targets and show what changed after feedback. Assess capability against the organisation’s needs and repeat observations over time. The IAM Pathway v3 supports a contextual assessment of maturity.
+
+*IAM Syllabi v2.0 · 9.02 · p. 19 · Anatomy §§6.1–4, 7.4.2*
+
+**Reports increase immediately after introducing a trusted reporting route. Is performance worse?**
+
+<details><summary>Check your reasoning</summary>
+
+Separate changes in detection and reporting from changes in exposure and severity. Review comparable outcomes and evidence of action before interpreting the count.
+
+</details>
 
 Culture shapes how people actually make decisions. Leaders demonstrate priorities through consistent behaviour, resources, recognition and response to bad news. Engage stakeholders early, explain why changes matter, address workload and trust, and encourage reporting and learning. Measure behaviour and outcomes rather than attendance alone. Reinforce changes through standard work and coaching.
 
@@ -2170,6 +3030,22 @@ Sponsor owns business outcome; process owner is accountable for workflow design;
 
 ### 10.01 · Sourcing strategy and supplier criticality (M10-L01)
 
+#### Design a sourcing strategy for a critical dependency
+
+A make-or-buy choice compares internal capability and external supply over the service horizon. Consider market depth, demand volatility, asset knowledge, switching effort and the cost of rebuilding internal competence. Buying a service can lower fixed commitments while increasing dependence on one provider.
+
+Define measurable service levels, acceptance, access to information, subcontractor control, escalation, improvement and exit assistance. Pair rewards for speed with verified quality to avoid premature closure. Test stock and recovery arrangements periodically. Plan expiry far enough ahead for a successor to qualify.
+
+*IAM Syllabi v2.0 · 10.01 · p. 20 · Anatomy §7.5.8*
+
+**A supplier achieves every response target but repeated failures increase. Which definition needs review?**
+
+<details><summary>Check your reasoning</summary>
+
+Check whether the contract rewards acknowledgement or first attendance instead of lasting restoration. Measure repeat faults over a stated exposure window and examine root cause with the supplier.
+
+</details>
+
 Segment suppliers by criticality, spend, substitutability and risk. Define service and technical requirements, evaluate competence, capacity, financial resilience, quality, safety, sustainability and lifecycle support. Choose sourcing model and contingency appropriate to risk; verify alternatives rather than assuming interchangeability.
 
 **Example** · A single-source proprietary component needs an obsolescence and continuity plan even if annual spend is small.
@@ -2185,6 +3061,24 @@ Specify scope, deliverables, acceptance tests, service levels, evidence, pricing
 **Exam trap** · A penalty clause does not ensure service recovery; verify contingency and performance.
 
 ### 10.02 · Quality assurance and supplier development (M10-L03)
+
+#### Build confidence in supplier output before and after acceptance
+
+Quality planning defines what conformity means. Assurance examines whether the processes can deliver it consistently. Control tests outputs. A supplier certificate can support selection, but its scope and date matter. It cannot replace acceptance evidence for a specific item.
+
+Translate service risk into specifications, competence requirements, traceability, inspection plans and change notification. Decide which stages merit witness or hold points and who may release them. Sample according to consequence and process performance. A sampled pass leaves residual uncertainty. Include subcontractors, substitutions, tooling changes and records in oversight.
+
+A calibration report uses the right asset ID but the wrong measurement range. Contain affected results and determine which decisions relied on them. Assess scope back to the last reliable evidence. Ask the supplier to correct the report, explain the process failure and demonstrate controls on subsequent batches. Track repeat nonconformity and time to effective resolution.
+
+*IAM Syllabi v2.0 · 10.02 · p. 20*
+
+**What distinguishes supplier development from repeated rejection?**
+
+<details><summary>Check your reasoning</summary>
+
+Agree a measurable capability gap, support a process change, set milestones and verify sustained results on independent output. Maintain an alternative supply plan while performance remains uncertain.
+
+</details>
 
 Set acceptance criteria, inspection or sampling plans, competence requirements and evidence. Evaluate defects, delivery failures and process deviations. Use supplier corrective action, root-cause analysis, joint improvement and verified follow-up. Apply risk-based oversight; independent verification may be required for critical outcomes. Review contracts and alternatives if performance remains unacceptable.
 
@@ -2272,6 +3166,22 @@ On-time rate = 18/25=72%, below target by 23 percentage points. Treat missing tr
 
 ### 11.01 · Demand forecasting and uncertainty (M11-L01)
 
+#### Translate demand into a capacity decision
+
+A forecast describes plausible demand. A target states what the organisation wants. Installed capacity limits what historical throughput could reveal. Start with fulfilled work, refused requests, backlog change and service changes. Separate trend, seasonal peaks and one-off events.
+
+A workshop completes 80 jobs. Its backlog grows from 15 to 25 and five additional requests are refused before entry. Assuming no cancellations or reclassification, accepted demand is 80 + 25 − 15 = 90 and total expressed demand is 95. Forecast work hours by job type and test high-demand cases against lead times.
+
+*IAM Syllabi v2.0 · 11.01 · p. 21 · Anatomy §7.5.1*
+
+**When would the backlog equation overstate new requests?**
+
+<details><summary>Check your reasoning</summary>
+
+If older work was transferred in from another site or reclassified into scope. Reconcile movements and avoid counting the same request as both refused and accepted.
+
+</details>
+
 Define the service demand to forecast and time horizon. Use historical data, seasonality, trends, utilization, external drivers, technology and stakeholder plans. Compare simple moving averages, trend models and scenarios as appropriate. Validate forecast error and revise as new evidence appears. Distinguish demand from observed usage constrained by capacity.
 
 **Example** · Monthly service requests of 80, 100 and 120 produce a simple three-month moving average of 100; rising trend may require a different model.
@@ -2287,6 +3197,24 @@ Translate demand into required effective capacity, accounting for availability, 
 **Exam trap** · Average expected capacity alone does not guarantee a required service level during peaks.
 
 ### 11.02 · CAPEX appraisal and portfolio governance (M11-L03)
+
+#### Separate the investment case from its financing envelope
+
+A capital plan links forecast demand and available capacity to timed investment. Build a demand range, identify service gaps and assess non-capital options such as redeployment or demand management. Distinguish expansion, renewal and compliance needs. Identify enabling works and constraints on labour, approvals, outages and future operating budgets.
+
+Compare incremental cash flows against a consistent baseline. Match real cash flows to real rates and nominal cash flows to nominal rates. Discount year t by dividing by (1 + r) raised to t. NPV measures discounted surplus, payback describes recovery speed and an internal rate of return is a rate at which NPV vanishes. Non-conventional flows can have more than one such rate.
+
+A proposal needs 90k now and 50k next year. Funding limits are 100k and 40k. Combined funding equals combined need but year two is short 10k. Verify whether carry-forward is allowed before approval. Revisit assumptions at design, commitment and commissioning. Compare actual demand, cost and realised benefits with the authorised case.
+
+*IAM Syllabi v2.0 · 11.02 · p. 21*
+
+**Why might a smaller staged option win despite lower central NPV?**
+
+<details><summary>Check your reasoning</summary>
+
+It can satisfy annual limits or preserve the ability to delay expansion until new information arrives. Quantify the cost of waiting and the trigger for expansion, including lead time.
+
+</details>
 
 Identify alternatives and define investment criteria aligned with strategy, service, mandatory obligations, risk and sustainability. Appraise costs, benefits and uncertainty using consistent methods. Prioritize investments within funding and delivery constraints, account for dependencies and review actual benefits. Define decision gates and maintain a transparent investment register.
 
@@ -2374,6 +3302,24 @@ Expected effective capacity = 700 × 0.90 = 630 jobs/station/year. Base ceil(1,2
 
 ### 12.01 · Whole-life value and decision criteria (M12-L01)
 
+#### Make a whole-life recommendation that survives challenge
+
+Start with the service objective, decision owner, time horizon and counterfactual. Exclude unacceptable options before weighting preferences. Use cost comparison for equivalent service, cost-effectiveness for a common measurable outcome and multi-criteria analysis when important consequences resist monetary valuation.
+
+Define each criterion, direction, unit and anchored scale. Agree weights for the value of moving from the worst anchor to the best. This is swing weighting. A weighted sum permits compensation and assumes defensible trade-offs across criteria. It cannot protect a hard safety floor. Avoid correlated criteria representing the same outcome twice.
+
+Option A scores 90 on readiness and 40 on affordability. B scores 70 and 80. With readiness weight w, A = 40 + 50w and B = 80 − 10w. Equality needs 60w = 40, so w = 2/3. At 60% A earns 70 and B 74. At 80% A earns 80 and B 72. Present the switching point, range of credible weights and evidence that might change the recommendation.
+
+*IAM Syllabi v2.0 · 12.01 · p. 22*
+
+**If only A meets the minimum service requirement, should B win at 60%?**
+
+<details><summary>Check your reasoning</summary>
+
+No. Exclude B or develop a feasible modified option and score its additional costs and effects. Recheck A against affordability and every other constraint before approval.
+
+</details>
+
 Whole-life value combines financial and nonfinancial outcomes over the period an asset contributes to organizational objectives. Define stakeholder value and decision criteria; identify feasible options; compare costs, risk, service and sustainability across the lifecycle. Use multi-criteria decision analysis when meaningful, with transparent weights and sensitivity. Hard constraints remain pass/fail, not tradeable points.
 
 **Example** · A fleet replacement is evaluated for availability, safety, maintainability, emissions, cost and training burden.
@@ -2381,6 +3327,22 @@ Whole-life value combines financial and nonfinancial outcomes over the period an
 **Exam trap** · Weighted scores can hide unacceptable constraints; screen mandatory requirements first.
 
 ### 12.02 · Discounted whole-life costing and equivalent annual cost (M12-L02)
+
+#### Compare options with unequal economic lives
+
+Equivalent annual cost converts a present cost into a constant series of end-of-year payments. It supports comparisons under comparable service and repeatability assumptions. If demand ends on a known date or technology changes materially, model a common horizon and explicit residual values instead.
+
+At 10%, the two-year annuity factor is 1/1.1 + 1/1.1² = 1.73554. A total present cost of 210 therefore gives annual cost 210/1.73554 ≈ 121. A one-year service contract costing 115 at each year end is cheaper if it can be renewed on identical terms with equivalent service. Recheck renewal exposure and exclusions.
+
+*IAM Syllabi v2.0 · 12.02 · p. 22 · Anatomy §§7.5.9–10*
+
+**What if the second contract year rises to 140?**
+
+<details><summary>Check your reasoning</summary>
+
+Present cost = 115/1.1 + 140/1.21 ≈ 220.25. The two-year option at 210 now costs less on that horizon. Comparing the first annual payment alone would mislead.
+
+</details>
 
 For cost-only comparisons use present value of acquisition plus discounted future net costs less discounted residual value. For different lifetimes, compare equivalent annual cost (EAC) where repeating service and assumptions justify it: EAC = PV cost × r/[1−(1+r)^−n]. At zero discount, divide cost by years. Include all relevant activity costs and consistent timing; use real/nominal assumptions consistently.
 
@@ -2705,3 +3667,47 @@ EAC = PV × r/[1−(1+r)^−n]. A ≈ 60,000 × 0.230975 = CHF 13,858/year. B �
 - [IAM · The Pathway to Excellence in Asset Management v3.0](https://theiam.org/knowledge-library/the-pathway-to-excellence-in-asset-management-version-30/)
 - [IAM · Competences Framework (2014 overview)](https://theiam.org/knowledge-library/competences-framework/)
 - [ISO/TC 251 · ISO 55001:2024 changes, French overview p. 2](https://committee.iso.org/files/live/sites/tc251/files/guidance/ISO%20TC251%20ISO55001%20FR.pdf)
+
+
+## Anatomy and GFMAM reading guide
+
+- Anatomy §7.2.1 · GFMAM §1.1 · Purpose and context → M2-L01
+- Anatomy §7.2.2 · GFMAM §1.2 · Stakeholder needs → M2-L01, M2-L05
+- Anatomy §7.5.10 · GFMAM §1.3 · Cost and valuation → M5-L01, M3-L07, M12-L02
+- Anatomy §7.3.2 · GFMAM §2.1 · Policy → M2-L02
+- Anatomy §7.3.3 · GFMAM §2.2 · Management system → M1-L02, M2-L03
+- Anatomy §7.3.4 · GFMAM §2.3 · Audit and assurance → M4-L05
+- Anatomy §7.3.5 · GFMAM §2.4 · Standards and obligations → M8-L10, M4-L05
+- Anatomy §7.10.3 · GFMAM §2.5 · Control of changes → M6-L06, M7-L02, M9-L01
+- Anatomy §7.9.1 · GFMAM §2.6 · Risk → M4-L01, M6-L02
+- Anatomy §7.5.3 · GFMAM §3.1 · Strategy and objectives → M2-L03
+- Anatomy §7.5.1 · GFMAM §3.2 · Demand → M11-L01, M8-L04
+- Anatomy §7.5.2 · GFMAM §3.3 · Sustainability → M8-L01, M6-L07
+- Anatomy §7.5.4 · GFMAM §3.4 · Planning → M2-L04, M2-L05
+- Anatomy §7.6.1 · GFMAM §3.5 · Decisions → M3-L01, M12-L01
+- Anatomy §7.5.9 · GFMAM §3.6 · Life cycle value → M12-L01, M6-L07, M3-L07
+- Anatomy §7.5.7 · GFMAM §3.7 · Resources → M8-L09, M1-L05
+- Anatomy §7.5.5 · GFMAM §3.8 · Outages and shutdowns → M3-L06, M4-L04
+- Anatomy §7.5.6 · GFMAM §3.9 · Continuity and resilience → M4-L04, M6-L02
+- Anatomy §7.3.1 · GFMAM §4.1 · Leadership → M9-L03, M2-L02
+- Anatomy §7.4.1 · GFMAM §4.2 · Organisation → M9-L01
+- Anatomy §7.4.2 · GFMAM §4.3 · Culture → M9-L03
+- Anatomy §7.4.3 · GFMAM §4.4 · Competence → M8-L09
+- Anatomy §7.4.4 · GFMAM §4.5 · Organisational change → M9-L01, M6-L06
+- Anatomy §7.8.2 · GFMAM §4.6 · Knowledge → M7-L04
+- Anatomy §7.8.1 · GFMAM §5.1 · Information strategy → M7-L01, M1-L09
+- Anatomy §7.8.3 · GFMAM §5.2 · Data standards → M7-L02
+- Anatomy §7.8.4 · GFMAM §5.3 · Information lifecycle → M7-L04, M6-L09
+- Anatomy §7.8.5 · GFMAM §5.4 · Information systems → M7-L03
+- Anatomy §7.8.6 · GFMAM §5.5 · Configuration → M7-L02, M6-L09
+- Anatomy §7.7.2 · GFMAM §6.1 · Systems engineering → M3-L02
+- Anatomy §7.7.1 · GFMAM §6.2 · Acquisition → M3-L03, M3-L02
+- Anatomy §7.7.3 · GFMAM §6.3 · Reliability → M8-L02, M3-L04
+- Anatomy §7.7.4 · GFMAM §6.4 · Operations → M1-L05, M8-L04
+- Anatomy §7.7.5 · GFMAM §6.5 · Maintenance → M3-L06, M3-L04
+- Anatomy §7.7.6 · GFMAM §6.6 · Incident response → M8-L07, M4-L04
+- Anatomy §7.7.7 · GFMAM §6.7 · Repurposing and disposal → M8-L05, M3-L05
+- Anatomy §7.5.8 · GFMAM §6.8 · Supply chain → M10-L01, M6-L10
+- Anatomy §7.11.1 · GFMAM §7.1 · Impacts and outcomes → M1-L04, M5-L05
+- Anatomy §7.10.1 · GFMAM §7.2 · Monitoring → M8-L06, M4-L05
+- Anatomy §7.10.2 · GFMAM §7.3 · Continual improvement → M8-L08

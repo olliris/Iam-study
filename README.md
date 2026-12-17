@@ -1,6 +1,17 @@
 # Asset Management Study Lab — IAM Certificate & Diploma
 
-Version 3.1 · December 2026
+## Guided learning · 4.0
+
+Choose Certificate or Diploma on Home. Resume the last lesson opened at that level. Use Syllabus to search, the side menu to change lessons, Aa for larger type and the star to save a lesson. Use Review for notes and the lesson quiz. Full dashboard opens topic review, prior tools and error review. Save an export via History before changing devices. Notes are stored locally and travel in the export. Use fictional information only.
+
+The 128 previous lessons and 477 original practice questions remain. Each of the 58 numbered topics has one additional explanation and worked self-check in its linked lesson. Five interactive models explore capacity, emissions, weighting, stock and common cause. The course guide links 40 subject areas to the [Anatomy v4 §7](https://theiam.org/media/5615/iam-anatomy-version-4-final.pdf) and [GFMAM Landscape v3 §§1–7](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf). Section identifiers reflect each publication’s structure. Lesson assignments are editorial choices.
+
+The previous matrices below are historical assessments. This release adds practice to the 26 previously partial topics. Topic links do not demonstrate exhaustive coverage of the books, SSGs, Pathway, Competences Framework or the licensed ISO text. ISO references use the TC 251 overview. Module 6 still needs independent calibration against unfamiliar cases. The question feedback limits from v3.2 remain.
+
+Run `node qa.cjs` and `python3 check_math.py`. The simulated browser checks both levels, rendering, backup, quizzes and timing. Physical device layout and every technical assertion remain outside these automated checks.
+
+
+Version 4.0 · December 2026
 
 Independent English study material. The [IAM syllabi](https://theiam.org/self-study-syllabi/) remain the reference for scope. Scenarios are fictional. Practice questions are original and do not predict the official result.
 
@@ -10,7 +21,7 @@ Independent English study material. The [IAM syllabi](https://theiam.org/self-st
 
 ## Study route
 
-Use Topic review on Home or Syllabus to track the 58 numbered topics in this course. Certificate covers M1–M5, Diploma M1–M12. Start with the short lessons, then work through the decision exercises before revealing the reasoning. Check assumptions and units on paper. Use the module quiz and repeat missed items before taking a timed mock.
+Use Topic review in Full dashboard to track the 58 numbered topics in this course. Certificate covers M1–M5, Diploma M1–M12. Start with the short lessons, then work through the decision exercises before revealing the reasoning. Check assumptions and units on paper. Use the module quiz and repeat missed items before taking a timed mock.
 
 128 lessons, 59 additional decision exercises, 12 module cases, 477 questions, 10 additional M6 decision cases and 108 vocabulary cards. Mocks sample across lessons within each module. Passing the practice threshold requires at least 65% overall and 50% per module. A five-question module therefore requires three correct answers. Diploma distinction starts at 75% overall with every module passed. No discretionary moderation is simulated.
 
