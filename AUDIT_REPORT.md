@@ -1,5 +1,35 @@
 # IAM · Audit Report · 17 December 2026
 
+## 4.1 · Reading against the books
+
+Open **Book exercises** on Home or Syllabus. Diploma exposes all 11 entries. Each opens the relevant study, including its reference, operational example, question and expandable feedback. The previous 128 lessons, 477 questions and progress keys remain.
+
+This review compared selected passages of the IAM Anatomy v4 (2024) and GFMAM Landscape v3.0 (2024) to the lesson text. It identified missing terminology and gaps in application. For example, the old course discussed supplier responsibilities without teaching the guiding mind and servitization explicitly. It covered configuration history without working through a difference between the date of installation and the date of recording. Outage sequencing needed a worked comparison with continuity constraints. The table identifies the new material. These are original teaching examples. They do not impose an IAM or ISO documentation format.
+
+The reading list is a passage-level sample. The 40 subject links in the earlier guide are not a full-text audit. The complete ISO 55001 text, full SSG collection, Competences Framework and Pathway were not independently checked section by section in this pass. Earlier ratings remain historical. No examination equivalence claim.
+
+Checks passed with the Node simulated browser for all 11 reading links and answers, original study views, backup and both mock modes. Python checks the outage, recovery and expenditure examples alongside the previous quantitative cases. No physical iOS test.
+
+
+| ID | Study | Reading |
+|---|---|---|
+| M1-L03 | Use the ten capabilities to investigate a service failure | IAM Anatomy v4 (2024), §§5.1–5.4, pp. 28–33 |
+| M1-L06 | Who is the guiding mind when someone else owns the asset? | IAM Anatomy v4, §§6.7–6.7.2, p. 40 |
+| M3-L06 | Design a shutdown strategy before scheduling individual tasks | IAM Anatomy v4, §7.5.5, pp. 65–66 |
+| M4-L04 | Measure resilience through the service deficit | IAM Anatomy v4, §7.5.6, pp. 66–67 |
+| M4-L05 | Ask three assurance questions about the same event | IAM Anatomy v4, §7.3.4, pp. 55–56 |
+| M5-L01 | Reconcile TOTEX, valuation and service value | GFMAM Landscape v3.0 (2024), §1.3, pp. 18–19 |
+| M7-L02 | Reconstruct the configuration at a disputed date | GFMAM Landscape v3.0, §5.5, pp. 68–69 |
+| M7-L04 | Turn a specialist’s judgement into shared competence | GFMAM Landscape v3.0, §4.6, pp. 58–59 |
+| M8-L09 | Build a competence matrix that survives staff turnover | GFMAM Landscape v3.0, §4.4, pp. 54–55 |
+| M9-L02 | Separate management of change from organisational adoption | GFMAM Landscape v3.0, §§2.5 and 4.5, pp. 26 and 56–57 |
+| M3-L02 | Follow a requirement through the whole system | GFMAM Landscape v3.0, §6.1, pp. 70–71 |
+
+
+- [IAM · Anatomy v4, July 2024 · §§3–7](https://theiam.org/media/5615/iam-anatomy-version-4-final.pdf)
+- [GFMAM · Landscape v3.0, 2024 · §§1–7](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf)
+
+
 ## Guided learning · 4.0
 
 Choose Certificate or Diploma on Home. Resume the last lesson opened at that level. Use Syllabus to search, the side menu to change lessons, Aa for larger type and the star to save a lesson. Use Review for notes and the lesson quiz. Full dashboard opens topic review, prior tools and error review. Save an export via History before changing devices. Notes are stored locally and travel in the export. Use fictional information only.

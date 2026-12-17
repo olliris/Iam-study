@@ -58,6 +58,24 @@ An asset is something with actual or potential value to an organization. Asset m
 
 ### 1.02 · Management system and ISO family (M1-L03)
 
+#### Use the ten capabilities to investigate a service failure
+
+*IAM Anatomy v4 (2024), §§5.1–5.4, pp. 28–33*
+
+A capability describes what an organisation can repeatedly achieve. Reading the ten boxes as ten departments creates a problem. The same decision may need several capabilities, and one department may contribute to several of them. The older six-box picture and the newer ten-box picture group the work differently. When comparing an older guideline and a new assessment, map the activities and evidence before comparing scores.
+
+Consider a fleet with increasing unavailability. Start with purpose and context to establish whom the service protects. Check leadership and governance for authority to adjust service. Check organisation and people for qualified cover. Translate demand into strategy and planning. Use decision-making to compare extra stock, faster repair and a different fleet configuration. Life cycle delivery implements the choice.
+
+Information supplies records of actual demand and downtime. Risk management challenges dependence on a single workshop. Review and continual improvement tests whether downtime really fell. Value and outcomes asks whether users actually received the promised coverage. A shorter repair time is of little use if travel now dominates delay.
+
+**A team has complete purchase, maintenance and disposal procedures. What evidence would you seek before rating the organisation effective?**
+
+<details><summary>Check your reasoning</summary>
+
+Trace an outage from the service lost through the decision criteria, alternatives, authority and operating records to the result for users. Look for evidence that the next plan changed when the outcome disappointed. En français, vérifie les liens entre les capacités et le résultat réellement obtenu.
+
+</details>
+
 ISO 55000:2024 provides terminology, overview and principles; ISO 55001:2024 specifies management system requirements; ISO 55002 offers application guidance. A system addresses context, leadership, planning, support, operation, evaluation and improvement. Management reviews performance and resources; audits evaluate evidence against criteria. A certificate of conformity does not prove that every asset is safe or every investment optimal. The IAM qualification is individual knowledge recognition, not organization certification.
 
 **Example** · An organization sets its scope, assesses risk, documents decision criteria, checks results and improves the system after an audit.
@@ -121,6 +139,24 @@ Operations plans translate demand into service and staffing needs. Maintenance p
 **Exam trap** · A closed work order is not sufficient evidence that the asset is fit for use.
 
 ### 1.05 · External supply and accountability (M1-L06)
+
+#### Who is the guiding mind when someone else owns the asset?
+
+*IAM Anatomy v4, §§6.7–6.7.2, p. 40*
+
+The guiding mind is where coherent objectives and decisions about value are brought together. It may rely on several people. Ownership of a pump, authority to alter its configuration, specialist knowledge and responsibility for service continuity can sit in different organisations. Map the decisions before naming the responsible parties.
+
+In servitization, a provider might retain ownership and sell a specified pumping service. The customer defines demand, service limits and evidence of delivery. The provider may select, maintain and replace the machines under agreed conditions. In outsourced maintenance, the customer may still own the machines and decide renewal timing while the contractor executes tasks. Review the actual agreement in each case.
+
+For a hypothetical rescue fleet, record who may change an inspection regime, who accepts residual risk, who verifies service after a change and who receives history at exit. Test the answers on an urgent substitution and a supplier insolvency. An organisation can lose decision capability gradually when every technical judgement moves to a supplier.
+
+**A provider may change equipment without asking as long as availability remains high. Why might this be inadequate?**
+
+<details><summary>Check your reasoning</summary>
+
+Availability may omit compatibility, operator competence, data retention and common dependencies. Define change boundaries, evidence and escalation for material changes. En français, le décideur doit pouvoir justifier l’arbitrage et en contrôler les effets.
+
+</details>
 
 #### Specify what the owner must retain
 
@@ -756,6 +792,24 @@ Start with the service need. Compare do-nothing, repair, upgrade, replacement, a
 
 ### 3.02 · Needs, specifications and business case (M3-L02)
 
+#### Follow a requirement through the whole system
+
+*GFMAM Landscape v3.0, §6.1, pp. 70–71*
+
+A concept of operations explains who will use a system, in which conditions, to achieve which outcome. Decompose that requirement into functions and interfaces. Include manual decisions, information, data standards, maintenance, recovery and eventual withdrawal. Verification and validation should be planned while requirements can still be changed cheaply.
+
+A new return station must preserve equipment identity during a network interruption. The scanner must read a valid identifier, the application must retain one event per intended return and the interface must reconcile delayed events. A supervisor must have an authorised route for disputed items. Assign an owner and acceptance evidence to each interface.
+
+Test a valid return, an unknown identifier, repeated transmission, an interruption and a change of shift. Trace each observation back to the original requirement. Keep unresolved exceptions with the decision maker, not buried in a component report.
+
+**The interface test succeeds but staff cannot distinguish a retry from a new return. Is the service ready?**
+
+<details><summary>Check your reasoning</summary>
+
+The component met a technical requirement, but the intended operation has an unresolved ambiguity. Revisit event identity, user feedback and recovery, then repeat an end-to-end trial.
+
+</details>
+
 #### Write a functional requirement that can be tested
 
 Systems engineering connects a stakeholder need to system functions, subsystem requirements and verification. Verification asks whether the delivered item meets the specification. Validation asks whether it serves the intended use in its actual environment.
@@ -855,6 +909,24 @@ Review service capacity, condition, compliance, obsolescence, future demand and 
 **Exam trap** · Age alone does not determine replacement priority; an old asset can remain suitable if risk and performance are acceptable.
 
 ### 3.06 · Operations and work management (M3-L06)
+
+#### Design a shutdown strategy before scheduling individual tasks
+
+*IAM Anatomy v4, §7.5.5, pp. 65–66*
+
+An outage strategy chooses when to give up a service, for how long and for what work. Combining interventions saves repeated preparation and return-to-service time. A long outage also concentrates risk and can exceed the duration of alternative cover. Frequent short windows create repeated transitions, mobilisation and exposure to restart problems.
+
+In one workshop, each planned shutdown needs two hours to prepare and one to verify restoration. Two jobs need four and five hours in sequence. Two separate shutdowns take (2+4+1) + (2+5+1) = 15 hours in total. Combining them takes 2+4+5+1 = 12 hours. The saving is three hours. If alternative cover lasts only eight continuous hours, the single window is infeasible. The separate windows last seven and eight hours and still need an overrun plan.
+
+Challenge the critical path and the availability of specialists, spares, interfaces and shared access. Freeze the authorised scope, establish who can accept emergent work, and decide the latest time to revert or activate cover. Reserve time for independent checks and formal handback. Capture actual duration, emergent work and restart defects for the next window.
+
+**A contractor offers to run both jobs in parallel and forecasts eight hours. What must be demonstrated?**
+
+<details><summary>Check your reasoning</summary>
+
+The arithmetic is 2 + max(4,5) + 1 = 8. Require evidence that people, access and system dependencies permit simultaneous work and that fallback is credible. The plan has zero time margin.
+
+</details>
 
 #### Plan the job, then protect the schedule
 
@@ -1144,6 +1216,24 @@ Treatment may avoid, reduce, share or retain risk with authorized acceptance. Pr
 
 ### 4.02 · Continuity and contingency planning (M4-L04)
 
+#### Measure resilience through the service deficit
+
+*IAM Anatomy v4, §7.5.6, pp. 66–67*
+
+Business continuity planning defines how priority services continue through disruption. Resilience analysis also asks how far capability falls, how quickly it recovers and what can be learned. Start from the minimum acceptable service, threats and interdependencies. Evaluate both measures that reduce the initial drop and measures that shorten recovery.
+
+Assume demand for ten equipment checks per hour. During two hours of disruption only four can be completed per hour. The next three hours permit eight per hour. Deferred checks = (10−4) × 2 + (10−8) × 3 = 18. Restoring throughput to ten per hour stops further growth but leaves eighteen waiting. At thirteen per hour the spare rate is three. Clearing the backlog requires 18/3 = 6 further hours under constant demand.
+
+Plot demand and output over time. The accumulated shortfall represents a queue only if unfinished work really waits. A missed one-time deployment cannot be recovered by doing more tomorrow. Test shared facilities, communications and staff availability in a rehearsal. Update the recovery assumptions using observed times.
+
+**Two options have the same total shortfall. Are they equivalent?**
+
+<details><summary>Check your reasoning</summary>
+
+A deeper initial loss may breach an essential service floor. Compare minimum service, time below that floor, critical users affected, unmet demand and full clearance time before ranking.
+
+</details>
+
 #### Design an exercise that can disprove a recovery plan
 
 Business impact analysis starts from disruption to services and how its effects grow over time. Identify the minimum acceptable service and tolerable interruption. A recovery time objective concerns how quickly a function must return. A recovery point objective concerns how far data may roll back.
@@ -1167,6 +1257,24 @@ Business impact analysis identifies critical services, dependencies, disruption 
 **Exam trap** · A backup that has never been tested is an assumption, not proven recovery capability.
 
 ### 4.03 · Audit, review and improvement (M4-L05)
+
+#### Ask three assurance questions about the same event
+
+*IAM Anatomy v4, §7.3.4, pp. 55–56*
+
+Asset assurance concerns the item or system and its required function. Assurance about asset management concerns how people make and deliver decisions. Assurance about the management system concerns whether responsibilities, controls, review and improvement arrangements work across the defined scope. A single record has limited power across these levels.
+
+For a missed inspection, first establish the equipment identity, current condition and restrictions. Then trace the technical basis of the work, actual scheduling and escalation. Finally examine how changes to maintenance rules are approved, communicated and checked across the population. Compare sites that share the same rule, including assets with no generated order.
+
+A defensible finding states the applicable criterion, evidence, deviation and consequence. Record sampling limits and uncertainty. Use evidence from records, observation and interviews to test competing explanations. Retain the follow-up that shows whether the intervention worked.
+
+**A valid test certificate exists today. Does it close the wider finding?**
+
+<details><summary>Check your reasoning</summary>
+
+It may establish current status for the tested item within scope. The previous lapse, other affected assets and the control that allowed the lapse still require assessment and effectiveness evidence.
+
+</details>
 
 #### Design independent assurance
 
@@ -1293,6 +1401,24 @@ Before: 0.10 × 80,000 = 8,000/year. After: 0.10 × 20,000 = 2,000/year. Expecte
 ## M5 · Financial and Business Impact
 
 ### 5.01 · Service needs and strategic financial requirements (M5-L01)
+
+#### Reconcile TOTEX, valuation and service value
+
+*GFMAM Landscape v3.0 (2024), §1.3, pp. 18–19*
+
+Costing captures resources consumed over a defined lifecycle. Total expenditure, often called TOTEX, brings capital and operating expenditure into the same decision. State whether totals are undiscounted or in present terms. Valuation assigns financial amounts to assets on a defined basis under applicable rules. Service value can include avoided disruption and public outcomes that do not appear in the asset balance.
+
+For an illustrative five-year contract, purchase costs 60k, commissioning 5k, annual operating payments 8k and disposal 3k. Gross undiscounted expenditure is 60 + 5 + 5 × 8 + 3 = 108k. A separate resale receipt of 6k gives a net outflow of 102k. Neither number establishes a current market value. An annual depreciation charge must not be added again to this cash model.
+
+Reconcile purchase orders to commissioned units and replacement events. Define consistent allocation rules for shared labour, stores and overhead. Distinguish original estimates, actual costs and future forecasts. A cost per operating hour may unfairly penalise reserve capacity, so pair it with the service obligation it protects.
+
+**A buyer quotes a replacement cost of 75k. Should finance record that as the carrying amount?**
+
+<details><summary>Check your reasoning</summary>
+
+The quote is relevant to replacement planning. Finance must determine the applicable measurement basis and evidence. Keep the valuation question separate from the investment decision and document the intended use of each figure.
+
+</details>
 
 #### Reconcile financial records with the engineering view
 
@@ -2210,6 +2336,24 @@ Identify which business decisions require information, at what granularity, qual
 
 ### 7.02 · Asset information standards and hierarchy (M7-L02)
 
+#### Reconstruct the configuration at a disputed date
+
+*GFMAM Landscape v3.0, §5.5, pp. 68–69*
+
+A configuration item is an element whose identity and state must be controlled for a particular purpose. A technical baseline is an agreed snapshot including relationships, applicable documents and versions. Configuration status accounting records which changes are proposed, approved, installed, verified or outstanding. A baseline can remain authoritative even when the installation has drifted.
+
+Suppose a component change is approved on Monday, installed Wednesday and entered in a fictional HxGN EAM system on Friday. A Thursday event must be investigated against the installed configuration. Preserve effective time and entry time separately. Identify the old and new serials, approvals, affected interfaces and evidence of verification. Do not equate approval with installation or installation with release.
+
+Reconcile approved, installed and recorded states using independently selected evidence. A variance needs a decision, an owner, its permitted duration and disposition. After resolution update linked job plans, spares and training where affected. Retain superseded versions for traceability.
+
+**Which configuration should a retrospective report show for Tuesday and Thursday?**
+
+<details><summary>Check your reasoning</summary>
+
+Tuesday should reflect the earlier installation. Thursday should reflect the Wednesday installation with the actual verification and release state. A report of what staff could see on Thursday may differ. Preserve both histories and flag any unsafe reliance on stale records.
+
+</details>
+
 #### Control the physical and recorded configuration together
 
 An identifier tells you which item. A class groups items with similar characteristics. A functional location describes where a function is required. A parent-child relationship describes assembly at a point in time. Serialised components may change parent without changing identity.
@@ -2259,6 +2403,24 @@ CMMS emphasizes maintenance execution; EAM commonly covers broader lifecycle pro
 **Exam trap** · An integration does not make inconsistent master data correct. Do not query or change production without authorization.
 
 ### 7.04 · Data quality, acquisition and reporting (M7-L04)
+
+#### Turn a specialist’s judgement into shared competence
+
+*GFMAM Landscape v3.0, §4.6, pp. 58–59*
+
+Tacit knowledge includes patterns recognised through experience. Explicit knowledge can be recorded and checked. Socialisation passes judgement through shared observation. Externalisation makes the cues and reasoning explainable. Combination assembles those explanations with existing information. Internalisation develops the ability to use the result in new situations.
+
+A planner spots that orders closed at midnight are often automatic postings. A colleague shadows the planner. Together they describe how to recognise the posting route and exceptions. They combine the decision rule with workflow documentation and dated examples, then ask another shift to classify unfamiliar orders and defend its decisions.
+
+Treat the rule as provisional until checked against source records. Assign ownership and a review trigger when software or practice changes. Compare disagreement cases to expose where context was lost. Guard against turning a local shortcut into an organisation-wide rule.
+
+**Which evidence matters after the expert leaves?**
+
+<details><summary>Check your reasoning</summary>
+
+A successor can classify genuinely new cases, identify when the rule is unreliable and escalate appropriately. Successful file retrieval alone would test access.
+
+</details>
 
 #### Protect operational knowledge when experienced staff leave
 
@@ -2598,6 +2760,24 @@ Quality assurance builds confidence that processes meet requirements; quality co
 
 ### 8.08 · People, competency and workload (M8-L09)
 
+#### Build a competence matrix that survives staff turnover
+
+*GFMAM Landscape v3.0, §4.4, pp. 54–55*
+
+Begin with critical decisions from board approval through field execution. For each role specify what the person must know, what they must demonstrate, relevant experience, limits of authority and who may assess them. Distinguish training attendance, competence evidence and current authorisation.
+
+In an illustrative matrix, classify staff as observing, supervised, independently competent or authorised to assess others. These local categories are not an IAM scale. Record the last evidence, next review, scope and restrictions. Compare the roster with simultaneous needs. Two authorised staff can still leave a gap if both cover the same shift.
+
+Use observed work, an unfamiliar exception and a discussion of consequences. Check assessor consistency by reviewing borderline cases together. Provide protected practice time and test the contingency when the usual specialist is unavailable.
+
+**An external certificate covers the technology but not the local release decision. What evidence is missing?**
+
+<details><summary>Check your reasoning</summary>
+
+Confirm practical application to the specific configuration, understanding of local constraints and a valid delegation. Do not infer formal decision rights from training alone.
+
+</details>
+
 #### Build a competence and resource forecast
 
 Headcount, available hours and authorised competence are different constraints. Translate forecast activities into skill-specific effort and map credentials, expiry, supervision, absence and training. Identify shifts where only one person can authorise a critical task.
@@ -2919,6 +3099,24 @@ Review current structure, decision rights, process interfaces and competency gap
 **Exam trap** · Avoid giving multiple people unclear accountability or assuming software solves organizational conflict.
 
 ### 9.01 · Change impact, deployment and assurance (M9-L02)
+
+#### Separate management of change from organisational adoption
+
+*GFMAM Landscape v3.0, §§2.5 and 4.5, pp. 26 and 56–57*
+
+Management of change identifies a proposed alteration and controls its consequences for assets, processes and supporting arrangements. Organisational change management develops the willingness and ability to work differently. A technically approved change can fail through poor adoption, and a popular change can still compromise a dependency.
+
+Consider changing an EAM validation rule. Establish the baseline and affected assets, interfaces, reports and current work. Review risks, approval, test scope, rollback and exception ownership. In parallel identify affected roles, workload, incentives, communication and practice needs. Include temporary overrides and expiry dates.
+
+After deployment, reconcile transactions, measure exception volumes and observe how staff perform the task. Review whether the outcome improved and whether new workarounds appeared. Hand responsibility to the permanent owner and retain a decision trail for future changes.
+
+**The pilot shows 100% attendance but a growing queue of manual reviews. Which review is required?**
+
+<details><summary>Check your reasoning</summary>
+
+Investigate both tracks. Test the rule against actual data and capacity, then observe whether staff know when and how to resolve exceptions. Attendance cannot distinguish a technical defect from an adoption problem.
+
+</details>
 
 Define why change is needed, affected processes, people, systems, data and risks. Establish sponsor, baseline, communication, impact assessment, pilot, training, acceptance, transition, rollback and benefit tracking. Manage technical configuration through authorized change control; distinguish testing from production. Review post-implementation issues and stabilize.
 
@@ -3711,3 +3909,7 @@ EAC = PV × r/[1−(1+r)^−n]. A ≈ 60,000 × 0.230975 = CHF 13,858/year. B �
 - Anatomy §7.11.1 · GFMAM §7.1 · Impacts and outcomes → M1-L04, M5-L05
 - Anatomy §7.10.1 · GFMAM §7.2 · Monitoring → M8-L06, M4-L05
 - Anatomy §7.10.2 · GFMAM §7.3 · Continual improvement → M8-L08
+
+
+- [IAM · Anatomy v4, July 2024 · §§3–7](https://theiam.org/media/5615/iam-anatomy-version-4-final.pdf)
+- [GFMAM · Landscape v3.0, 2024 · §§1–7](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf)

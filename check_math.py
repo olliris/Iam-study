@@ -51,3 +51,9 @@ assert round(210/(1/1.1+1/1.21),2)==121
 assert round(115/1.1+140/1.21,2)==220.25
 assert [(round(40+50*w),round(80-10*w)) for w in [.6,.8]]==[(70,74),(80,72)]
 print('Guided IAM examples OK')
+
+# Additional book exercises
+assert 2+4+1+2+5+1==15 and 2+4+5+1==12 and 2+max(4,5)+1==8
+assert ((10-4)*2+(10-8)*3)/(13-10)==6
+assert 60+5+5*8+3==108 and 108-6==102
+print('Book exercises, outage, recovery and TOTEX OK')

@@ -1,5 +1,16 @@
 # Asset Management Study Lab — IAM Certificate & Diploma
 
+## 4.1 · Reading against the books
+
+Open **Book exercises** on Home or Syllabus. Diploma exposes all 11 entries. Each opens the relevant study, including its reference, operational example, question and expandable feedback. The previous 128 lessons, 477 questions and progress keys remain.
+
+This review compared selected passages of the IAM Anatomy v4 (2024) and GFMAM Landscape v3.0 (2024) to the lesson text. It identified missing terminology and gaps in application. For example, the old course discussed supplier responsibilities without teaching the guiding mind and servitization explicitly. It covered configuration history without working through a difference between the date of installation and the date of recording. Outage sequencing needed a worked comparison with continuity constraints. The table identifies the new material. These are original teaching examples. They do not impose an IAM or ISO documentation format.
+
+The reading list is a passage-level sample. The 40 subject links in the earlier guide are not a full-text audit. The complete ISO 55001 text, full SSG collection, Competences Framework and Pathway were not independently checked section by section in this pass. Earlier ratings remain historical. No examination equivalence claim.
+
+Checks passed with the Node simulated browser for all 11 reading links and answers, original study views, backup and both mock modes. Python checks the outage, recovery and expenditure examples alongside the previous quantitative cases. No physical iOS test.
+
+
 ## Guided learning · 4.0
 
 Choose Certificate or Diploma on Home. Resume the last lesson opened at that level. Use Syllabus to search, the side menu to change lessons, Aa for larger type and the star to save a lesson. Use Review for notes and the lesson quiz. Full dashboard opens topic review, prior tools and error review. Save an export via History before changing devices. Notes are stored locally and travel in the export. Use fictional information only.
