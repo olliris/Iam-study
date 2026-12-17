@@ -54,6 +54,24 @@ Asset management starts with organizational purpose, not with a maintenance sche
 
 ### 1.02 · Value, assets and asset management (M1-L02)
 
+#### Where asset management sits in an organisation
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.02, p. 4 · fictional fleet*
+
+A transport operator promises an accessible service throughout its network. A lift has value because it helps passengers reach the train. Its motor is a component, a lift plus its controls forms a functional system, and the fleet of lifts can be managed as a portfolio competing for renewal funding. The operating contract, drawings and specialist knowledge also matter. Identify which assets the organisation will manage directly and which dependencies it will govern through agreements.
+
+Consider three decisions. A technician identifies corrosion and diagnoses the likely loss of function. A service planner assesses diversions and passenger impact. Finance compares renewal with continued repair. Asset management brings these judgements into one decision over time. A professional working in this field must translate technical evidence into business consequences, challenge unsupported assumptions and communicate conflicts to the person with authority. Job titles alone confer no authority.
+
+In a central model, a common team may set investment criteria and compare sites. Local staff still know about constraints that a fleet average conceals. A decentralised model puts decisions near users but needs common boundaries and escalation for shared risks. In either model, identify who decides, who supplies evidence, who carries out the work and who verifies the outcome. En français, le métier relie les compétences et les décisions au service attendu.
+
+**The lift is owned by a landlord. The rail operator has no authority to alter it. What should the operator include in its planning?**
+
+<details><summary>Check your reasoning</summary>
+
+Record the dependency, agree how outages are notified, define an accessible alternative, test restoration arrangements with the landlord and monitor passenger impact. Respect ownership and authority. The operator can manage the service interface even when it cannot authorise physical changes.
+
+</details>
+
 #### Distinguish a management system from its software and its maturity
 
 An asset is something with actual or potential value. A system of assets delivers a function through their interaction. The management system for asset management connects policy, objectives, responsibilities, information, delivery, assurance and learning. A digital register supports this work. It cannot settle an unresolved conflict between finance and service commitments.
@@ -77,6 +95,22 @@ An asset is something with actual or potential value to an organization. Asset m
 **Exam trap** · An asset need not be expensive to be critical, and owning more equipment does not automatically create more value.
 
 ### 1.02 · Management system and ISO family (M1-L03)
+
+#### Audit a digital service against the 2024 changes
+
+*Certificate + Diploma · Further reading · ISO/TC 251 public change summary for ISO 55001:2024, §§4.5, 6.2.1, 7.6–7.7, 8.1, 8.3, 9.3, 10.3*
+
+Imagine an external platform predicting failure of stockroom conveyors. Start at the value decision. What interruption matters, who can approve downtime and which trade-offs govern that choice? Trace the answer to strategic planning. Identify the data required to support the prediction and the operational knowledge needed to interpret it. A vibration history is data. Knowing that a recent sensor replacement changed the baseline is decision context.
+
+Follow a recommendation into the life-cycle plan. Identify how the service provider reports changes, who checks the recommendation and how the team operates when the feed fails. At management review ask which decisions changed, whether the service improved and what new risks were created. This illustrates the topics highlighted by ISO/TC 251. It is not a clause checklist or a requirement to deploy predictive software.
+
+**The supplier presents an accurate forecast and claims that predictive action is proven. Which evidence is missing?**
+
+<details><summary>Check your reasoning</summary>
+
+Ask what the organisation anticipated, what it did before the consequence occurred and whether the action had the intended effect. Include the option of a justified decision to monitor. A prediction alone does not establish an organisational response. Check the full standard and audit scope before recording any nonconformity.
+
+</details>
 
 #### Use the ten capabilities to investigate a service failure
 
@@ -112,6 +146,24 @@ Separate the arrangements for making decisions, the ability to apply them and th
 
 ### 1.03 · Business impact and lifecycle economics (M1-L04)
 
+#### When the cheapest five-year option changes with the discount rate
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.03, p. 4 · worked extension*
+
+Return to the M1-D03 alternatives. Both deliver the same service for five years. A requires 40,000 now and 8,000 at each year end. B requires 52,000 now and 5,000 annually. Assume constant purchasing power, a real discount rate of 5%, equal disposal costs and no differences in residual value. Ignore common costs only after confirming that they really cancel.
+
+Use positive amounts for expenditure. The present cost difference B minus A is the initial premium of 12,000 less the present value of five annual savings of 3,000. For year t, divide the saving by (1 + r) raised to t, where r is the rate per year. The five factors are approximately 0.95238, 0.90703, 0.86384, 0.82270 and 0.78353. Their unrounded sum is about 4.32948. Present savings equal 3,000 × 4.32948 ≈ 12,988.43, using unrounded factors. B saves about 988.43 today.
+
+Before recommending B, establish whether specialist parts create a longer recovery period. If a credible outage would breach a mandatory service floor, seek mitigation or reject the option. Otherwise price verifiable incremental consequences once and describe unpriced impacts. Le coût actualisé compare des dates différentes. La valeur dépend aussi du service et du risque.
+
+**If B needs an extra service visit costing 1,200 at the end of year two, does it retain the cost advantage?**
+
+<details><summary>Check your reasoning</summary>
+
+Discount the visit by dividing 1,200 by 1.05². Its present cost is about 1,088.44. The revised difference is −988.43 + 1,088.44 ≈ +100.01 rounded after summing the cash flows. A becomes marginally cheaper. Verify the visit obligation and test sensitivity before treating such a small margin as decisive.
+
+</details>
+
 #### Trace value across departments
 
 An output is something delivered, an outcome is what changes for the user and an impact can extend to other people or future periods. Completing a hundred work orders is an output. Restoring reliable coverage is an outcome. Reduced disruption to neighbouring services is a wider impact.
@@ -136,6 +188,24 @@ Evaluate alternatives using whole-life costs, benefits and risk over an equivale
 
 ### 1.04 · Operations and asset care (M1-L05)
 
+#### Plan a refurbishment without promising unavailable capacity
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.04, p. 4*
+
+A workshop must process 42 jobs this week. Two interchangeable benches can each handle five jobs per day over five working days. The theoretical maximum is 2 × 5 × 5 = 50 jobs. A two-day planned refurbishment removes 2 × 5 = 10 slots. The 40 remaining slots leave two jobs uncovered, even before allowing for retests. Check staffing, parts, access and when each job is due. A weekly total can hide a shortage on Monday.
+
+Build the schedule backwards from the earliest deadline. Confirm authorised alternative capacity, identify transferable jobs and book the equivalent resources. Include instructions, evidence of completion and the person accepting the restored function. Track actual throughput, repeat work and outstanding demand daily. If a planned two-day outage becomes three, update remaining capacity and escalate the revised shortfall before promising delivery.
+
+Repeated repairs can restore function while underlying deterioration continues. Compare refurbishment, time-limited life extension and replacement against future duty, condition evidence, support, ongoing costs and residual risks. Define a review date and withdrawal criteria for any extension. At retirement arrange continuity, authorised withdrawal, appropriate disposal and reconciliation of equipment, records and remaining obligations. En français, une capacité théorique ne suffit pas pour engager une date.
+
+**A third day is lost and four jobs have confirmed external slots. How many still need an alternative?**
+
+<details><summary>Check your reasoning</summary>
+
+Internal capacity falls to 50 − 15 = 35. External slots lift the total to 39. The uncovered volume is 42 − 39 = 3 jobs. Verify that the external facility can meet the same acceptance conditions and delivery windows before counting those slots.
+
+</details>
+
 #### Convert a service promise into an operating plan
 
 Operating plans specify demand, available assets, people, permitted operating conditions and actions when conditions change. A maintenance plan makes interventions possible. Coordination is needed because an asset reserved for work is unavailable to operations during that window.
@@ -159,6 +229,24 @@ Operations plans translate demand into service and staffing needs. Maintenance p
 **Exam trap** · A closed work order is not sufficient evidence that the asset is fit for use.
 
 ### 1.05 · External supply and accountability (M1-L06)
+
+#### Select a supplier when offers use different clocks
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.05, p. 4*
+
+Start with the business promise. A maintenance service needs a compatible spare, evidence of origin and return to service inside a defined outage window. Translate each into a measurable condition. State what starts and stops the clock, who checks evidence and which substitutions require prior approval. Apply mandatory acceptance conditions before comparing prices or scoring preferences.
+
+Ask competing suppliers to trace one sample order through stock reservation, transport, installation support and recovery. One quotes next-day dispatch, another quotes two-day delivery to site. These promises cover different intervals. Ask for the same end point, investigate exceptions, assess peak capacity and compare total consequences, including fallback costs. A supplier's historical average may hide exactly the long delays that consume the reserve.
+
+After award, reconcile incoming goods against agreed identity and condition. For services, review actual restoration and exceptions, investigate repeat misses and verify corrective action. Test the handover of data to an alternative provider while support is still available. En français, distinguer la livraison du bien, la conformité du service et la capacité rétablie.
+
+**A supplier meets delivery time by sending a substitute with an unresolved compatibility question. What should the buyer measure?**
+
+<details><summary>Check your reasoning</summary>
+
+Record delivery time and acceptance separately. Refer the proposed substitution to the authorised reviewer and obtain evidence of compatibility. Track the time until a usable part and the restored service are available. Otherwise the supplier score rewards a delivery that left users waiting.
+
+</details>
 
 #### Who is the guiding mind when someone else owns the asset?
 
@@ -202,6 +290,24 @@ Supplier selection should consider capability, quality, lifecycle support, deliv
 
 ### 1.06 · Lifecycle stages and decision gates (M1-L07)
 
+#### Carry one requirement across the whole life cycle
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.06, p. 4*
+
+A laundry needs 60 completed loads in a ten-hour window. The minimum average flow is 60 ÷ 10 = 6 loads per hour. This says nothing about peak arrivals, downtime, drying or rework. First compare rescheduling, a service agreement, refurbishment and a new line. For a purchase, specify completed loads to the agreed quality under a stated mix, including the downstream constraint.
+
+Require a demonstration against that mix, review access for repairs and agree what support and records are supplied. After installation, verify the integrated line with actual interfaces and competent staff. Record baseline throughput and failures. Compare operating evidence with the original requirement. A pump repair might restore the original flow, but a demand increase could require redesign or added capacity instead.
+
+At renewal, decide what can transfer and how service continues during changeover. Record the withdrawal of old equipment, the disposition of parts and information, and remaining obligations. Feed the observed bottleneck back into the next specification. Le résultat attendu doit rester reconnaissable à chaque décision.
+
+**The new washers handle eight loads per hour, but the only dryer can finish five. How should the acceptance case be assessed?**
+
+<details><summary>Check your reasoning</summary>
+
+Over ten hours the dryer can finish at most 50 loads under these assumptions, ten below the target. A washer-only test cannot demonstrate end-to-end capacity. Check the agreed contractual boundary before assigning liability, then resolve the system constraint and repeat the integrated test.
+
+</details>
+
 #### Treat lifecycle transitions as changes in accountability
 
 An asset passes through need definition, development or purchase, commissioning, operation, interventions and final transition. Renewal can start another cycle while the old service still runs. Whole-life planning recognises that early design choices constrain later maintenance access and disposal.
@@ -225,6 +331,24 @@ The lifecycle spans need definition, concept, design, acquisition, installation,
 **Exam trap** · The lifecycle does not begin when a serial number is created in the EAM.
 
 ### 1.07 · Risk and constraints (M1-L08)
+
+#### Test a risk treatment for transferred consequences
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.07, p. 5 · fictional governance case*
+
+A service proposes to close a local depot and rely on a remote reserve. Identify the objective first. A blocked road during a disruption could prevent the reserve arriving within the agreed window. Assess frequency over a stated period, plausible duration, users affected and uncertainty. Check whether the same event could disable the normal route and the reserve route together. A historical travel average omits the very condition in question.
+
+Separate applicable law and regulatory conditions from contractual commitments, ethical concerns and wider social expectations. Confirm jurisdiction, applicability, evidence and ownership with competent advisers. Ask residents and workforce representatives who bears the longer delay. Even a compliant proposal may concentrate the burden on a community with few alternatives. Record the distribution of impacts and the decision rationale alongside monetary results.
+
+Consider keeping local capacity, agreeing an independent route or changing the service design. For each measure identify what it changes, who implements it and which exercise or service record will establish effectiveness. Apply the authorised limits and escalate any unresolved exposure. En français, déplacer une conséquence vers un tiers peut masquer la perte pour le service.
+
+**The transport contractor offers a penalty payment for late arrival. What part of the risk has changed?**
+
+<details><summary>Check your reasoning</summary>
+
+The agreement may offset some financial loss if enforceable and collectible. It does not shorten travel time or restore access. Test a fallback that changes arrival performance, then review the remaining service and community consequences.
+
+</details>
 
 #### Identify the owner of the residual decision
 
@@ -250,6 +374,24 @@ Risk concerns uncertainty affecting objectives; assess causes, events, consequen
 
 ### 1.08 · Information requirements and EAM (M1-L09)
 
+#### Turn an EAM requirement into an acceptance test
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 1.08, p. 5 · fictional HxGN EAM design, no product behaviour assumed*
+
+The fleet plan relies on a shared reserve. Dispatch needs to know whether a specific asset is available now. Specify a persistent equipment identifier, current service state, restriction reason, event time, version and source authority. Define who may record a restriction and who may later clear it. A scan supplies an identity. The authorised service record supplies the state.
+
+For this exercise the service owner sets a maximum propagation delay of 60 seconds. Define it as elapsed time from a committed change to the corrected dispatch display. Use aligned clocks, test normal and peak load, and agree how stale or unavailable information is signalled. Require an agreed fallback decision when status is uncertain. Verify role permissions, history, reconciliation after an outage and recovery of pending events.
+
+A restriction committed at 09:00:15 appears at 09:01:28. There are 45 seconds to the next minute, followed by 28 seconds, so the delay is 73 seconds. The record is accurate when read later but misses the agreed limit by 13 seconds. In the next plan review, compare such exceptions with periods when reserve cover was overstated. En français, la qualité des données dépend de la décision à prendre.
+
+**A delayed message now replays the earlier available state. How should the acceptance test finish?**
+
+<details><summary>Check your reasoning</summary>
+
+Verify that the old event cannot silently override the later authorised restriction. Check version ordering, conflict visibility, retained history and the reconciliation owner. A fast display that reverts to stale information fails the decision requirement.
+
+</details>
+
 #### Build the smallest reliable information requirement
 
 Information has value when it can change a decision in time. Specify the user and action before adding a field. For each item define the meaning, unit, source, permissible age and response to missing or disputed data.
@@ -273,6 +415,22 @@ Asset information must support decisions. Define identifiers, ownership, hierarc
 **Exam trap** · An RFID tag identifies an object; it does not prove serviceability or data quality.
 
 ### 1.02 · Stakeholders, governance and maturity (M1-L10)
+
+#### Does the certificate establish excellence?
+
+*Certificate + Diploma · Further reading · IAM Pathway to Excellence v3.0, December 2026, §§4.3.1–4.3.2, pp. 11–12*
+
+A steering group wants to give every department a maturity rating of five because one business unit holds an ISO 55001 certificate. First identify what was assessed, where and when. A management system assurance result is bounded by its scope. A maturity review asks how a capability works, including subjects outside the certified system. An individual's qualification answers a different question again.
+
+In this IAM model, 0 means Innocent, 1 Aware, 2 Developing, 3 Competent, 4 Optimizing and 5 Excellent. At 2, test whether the design has reached routine use. At 3, seek evidence of competent integrated practice. ISO 55001 conformity corresponds to this benchmark for the covered requirements. It cannot establish every additional capability. Beyond 3, assess the value of improvement in context. Record exceptions and the consequences for stakeholders alongside the rating.
+
+**A logistics centre has procedures and a new dashboard. What evidence would support a claim of optimisation?**
+
+<details><summary>Check your reasoning</summary>
+
+Trace a decision changed by the dashboard. Compare service outcomes, total cost and exposure with a credible baseline. Investigate adverse exceptions and check whether benefits persisted when demand changed. A dashboard proves a tool exists. Evidence of changed practice and sustained value supports a higher maturity judgement. En français, distingue la conformité du système et la maturité de chaque pratique.
+
+</details>
 
 Stakeholders include asset users, owners, regulators, communities, workforce, suppliers and finance. Identify needs and constraints, resolve conflicts using transparent criteria and assign decision rights. Governance sets accountability and oversight; management executes. Maturity assessment compares current capability with desired capability and prioritizes improvements based on value rather than chasing a score.
 
@@ -532,6 +690,24 @@ Readiness is 92%, below target by three assets. First establish why eight are un
 
 ### 2.01 · Context and policy alignment (M2-L01)
 
+#### Challenge the corporate goal before drafting the policy
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 2.01, p. 6*
+
+A utility proposes to cut the number of service counters. Its board wants lower cost while protecting access. The asset team can contribute before the goal is final. Show the travel burden by district, current use, alternative channels and the consequence of a digital outage. Ask affected users, including those absent from online surveys, what successful access means. Consider the opportunity to share premises with another provider.
+
+Build a short decision record. For each requirement identify its source, affected group, evidence, uncertainty, time horizon and who can resolve a conflict. Obtain qualified advice on applicable obligations. Check how changing energy prices, extreme weather, transport provision and household connectivity could affect the plan. A trend becomes useful when it changes a forecast, design condition or review trigger.
+
+Propose a corporate objective combining affordability with a defined minimum access standard for each district. The board decides the trade-off within binding constraints. Policy then requires service access to be demonstrated before closure decisions. Assign responsibility for checking results after implementation and reporting exceptions. La gouvernance précise qui doit répondre des conséquences et sur quelles preuves.
+
+**Digital uptake rises while one remote district loses its last bus route. Is rising uptake enough to support closure?**
+
+<details><summary>Check your reasoning</summary>
+
+Check whether the affected users can reliably use the digital channel and what happens during an outage. Update the transport assumption for that district. Compare options such as a shared local counter and return the evidence to the decision owner before proceeding.
+
+</details>
+
 #### From a changing context to a defensible governance model
 
 Context matters when it changes the service, a constraint or the authority to decide. List owners, customers, workers, neighbours and oversight bodies. Ask each for the service they depend on, the harm caused by failure, evidence of their requirement and how quickly it can change. Mark whether the source is binding, negotiated or aspirational. A stakeholder’s influence and the validity of a claim are separate questions.
@@ -557,6 +733,24 @@ Determine the organizational context, service objectives, stakeholders, applicab
 **Exam trap** · Copying a generic policy from another organization without adapting it to context weakens alignment.
 
 ### 2.02 · Developing and evaluating policy (M2-L02)
+
+#### Evaluate competing commitments and their consequences
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 2.02, p. 6*
+
+A fleet owner wants to reduce environmental impacts. One draft policy commits to the earliest feasible replacement of inefficient vehicles. Another requires whole-life comparison of retention, retrofit and replacement, subject to service and environmental limits. Agree how drafts will be judged before anyone scores them. First check binding obligations and consistency with corporate direction. Then test clarity, feasibility, fairness, evidence needs and authority for exceptions.
+
+Operations supplies duty cycles. Finance supplies cost and funding assumptions. Ask an independent specialist to challenge emissions boundaries and a supplier to demonstrate supportability. Record uncertainty and conflicts of interest. Consult operators, users and neighbouring communities about transition effects. Document which feedback changed the draft and why other suggestions were rejected.
+
+Leadership can adopt a principle of reducing whole-life impact while preserving the agreed service. Strategy then explains which asset groups to address first, what capability to develop, what resources to seek and when to review results. Evaluate policy through decisions and exceptions. Evaluate strategy through resulting impacts relative to the baseline. Une règle peut être suivie sans produire le résultat attendu.
+
+**Every renewal complied with the new policy, but fleet emissions rose. Should the policy be withdrawn?**
+
+<details><summary>Check your reasoning</summary>
+
+Separate growth in vehicle use from emissions per unit of service. Check whether the indicator boundary matches the original aim. Examine option assumptions and actual duty. A binding absolute limit still matters even if intensity improves. Determine whether the shortfall lies in the commitment, the strategy, execution or new demand.
+
+</details>
 
 #### Test a policy by making two decisions with it
 
@@ -584,6 +778,24 @@ Define policy commitments, scope, decision principles, responsibilities and expe
 
 ### 2.03 · SAMP and strategic objectives (M2-L03)
 
+#### Build a service gap from two forecasts
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 2.03, p. 7*
+
+A repair centre currently completes 100 standard jobs per week against demand of 90. Its policy promises timely access across districts. Users expect Saturday service next year and weekly demand may rise by 20%. Separately, condition assessments suggest achievable capacity could decline by 10% as equipment deteriorates. The percentages apply to different baselines.
+
+Forecast demand is 90 × 1.20 = 108 jobs. Forecast capacity is 100 × 0.90 = 90 jobs. The gap is 18 jobs each week. With no deterioration, the gap would still be eight. With flat demand and deterioration, capacity would exactly match weekly volume, leaving no margin for disruption. Model the Saturday peak separately because aggregate capacity may conceal an access problem.
+
+A fixed site footprint is a constraint under the present assumptions. A possible future loss of the only specialist is a strategic risk. Analyse local requirements, staff availability, energy cost trends and community impacts before comparing refurbishment, extended hours and external support. Ask users and workforce representatives to test the proposed service pattern. Include competence development, monitoring and a trigger for changing direction in the strategic asset management plan. Ne confonds pas prévision de demande et prévision de capacité.
+
+**A refurbishment restores the original 100 jobs. What requirement should the strategy still address?**
+
+<details><summary>Check your reasoning</summary>
+
+Provide at least eight more weekly jobs at forecast demand, with an explicit Saturday arrangement. Validate the margin needed for variability and interruptions. Avoid counting restoration to 100 as expansion beyond the original baseline.
+
+</details>
+
 #### Translate policy through the SAMP into a portfolio choice
 
 The strategic asset management plan explains how organisational objectives become asset management objectives and how the organisation will develop the arrangements to deliver them. The 2024 ISO/TC 251 overview discusses the SAMP under §6.2.1. A tactical plan makes the selected actions, timing, resources and owners explicit.
@@ -607,6 +819,24 @@ The SAMP explains how organizational objectives are translated into asset manage
 **Exam trap** · Do not confuse a strategic plan with a tactical schedule or a software implementation project.
 
 ### 2.04 · Portfolio planning and funding (M2-L04)
+
+#### Build the business plan behind a portfolio strategy
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 2.04, p. 7*
+
+A regional service must protect critical response capability while demand grows. The vehicle strategy proposes renewing two unsupported vehicles in year one. The workshop strategy adds a diagnostic station in year two. Operations must demonstrate a workable bridge between delivery and diagnostic readiness. Rank the consequences of deferral for each asset group and test the combined outage calendar with the service owner.
+
+Use illustrative budget categories agreed with finance. Two vehicles at 45,000 each require 90,000 capital expenditure in year one. External support of 600 per vehicle per month for twelve months adds 2 × 600 × 12 = 14,400 operating expenditure. In year two the station requires 30,000 capital expenditure plus 4,000 for training and 6,000 for annual support, both treated here as operating expenditure. Year-one cash demand is 104,400, year two is 40,000. The sum of 144,400 covers these two years only. A whole-life comparison must also allow for later running costs, renewals, disposal, residual value and timing.
+
+Before submitting the business plan, commission market checks on lead times and alternative support. Ask internal engineers and external specialists to test compatibility. Check changes in obligations, environmental conditions, affordability and local access. Specify the data exchange between workshops. Bring the two managers together to rehearse decisions when the station slips. Track required cover, actual downtime, expenditure and forecast completion at each review. Revise the programme if the original service case no longer holds. Distingue l’autorisation financière de la capacité de mise en œuvre.
+
+**The station is delayed three months. Support continues at the same price and all other costs are unchanged. What changes?**
+
+<details><summary>Check your reasoning</summary>
+
+Allow three additional months for both vehicles, or 2 × 600 × 3 = 3,600. Year-two cash demand becomes 43,600. Check the supplier extension and whether the interim route still protects response times. Escalate both the funding change and any uncovered service risk.
+
+</details>
 
 #### Build a plan that fits the people as well as the budget
 
@@ -633,6 +863,24 @@ Translate strategic outcomes into asset group strategies and prioritized interve
 **Exam trap** · A technically optimal plan may be undeliverable if resources or outage windows are ignored.
 
 ### 2.05 · Asset management plans and communication (M2-L05)
+
+#### Test whether the plan reached the people who must deliver it
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0, 2.05, p. 7*
+
+A service has frequent repeat failures on one supported equipment family. Its asset-group strategy favours refurbishment because the failure mechanism is understood and replacement would introduce a new training burden. A local decision rule sends units outside the approved condition envelope for engineering review. Explain the evidence behind that rule, who can amend it and the limits of its use.
+
+The asset management plan proposes eight refurbishments in two batches of four. Each needs three specialist hours plus one independent acceptance hour. Reserve 24 specialist hours and eight acceptance hours across the programme. For each batch secure access, four material kits, a temporary reserve, a qualified reviewer and any contracted tests. Specify the record, identity and performance evidence required for acceptance. Give dispatch the restricted-unit list, procurement the delivery dates and suppliers the acceptance arrangements.
+
+Monitor the number accepted against the plan, repeat failures per operating hour and the service lost during work. Test planning accuracy by comparing actual and estimated hours. Test communication by asking the next shift to identify affected assets, the current plan version and the change authority. Record discrepancies, fix their cause and repeat the check. La diffusion du plan ne démontre ni sa compréhension ni son exécution.
+
+**The first four jobs took 16 specialist hours instead of 12. What should the planner do before the second batch?**
+
+<details><summary>Check your reasoning</summary>
+
+Check whether a one-off setup or recurring work caused the difference. If the overrun recurs, allow 16 more hours for the second batch. The forecast total becomes 32 specialist hours, eight over the original plan. Recheck reviewer availability, reserve cover and costs, approve changes and verify that affected parties use the revised schedule.
+
+</details>
 
 #### Communicate a plan without losing its assumptions
 
@@ -808,6 +1056,26 @@ Policy: manage lifecycle decisions to achieve safe, reliable service within appr
 
 ### 3.01 · Lifecycle decision framework (M3-L01)
 
+#### Follow one design decision through to retirement
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.01, p. 8 · fictional depot*
+
+A depot needs to restore equipment between shifts. The strategic choice is whether to add its own washing capacity, share another depot or change the turnaround arrangement. Establish who needs the service, when, the peak backlog and the time without a usable reserve that the service can tolerate. A private operator might lose orders during delay. A public service may have to maintain coverage regardless of revenue. Both need an explicit measure of the outcome.
+
+Suppose the proposed washer fits the room but its drive cannot be removed through the installed doorway. Follow the consequences forward. The design restricts repair access, the procurement contract omits lifting provision, installation blocks a shared corridor, and every major repair may now require a long stoppage. Ask for the removal path, isolation interfaces and maintenance access to be demonstrated at design review and checked again after installation. Include temporary cover and future removal costs in the comparison.
+
+During operation compare actual cycles, repeat faults and turnaround with the design assumptions. Repair restores a particular failure. Refurbishment can restore several degraded functions and may extend useful service if obsolescence is also addressed. Compare both against replacement, including the period when capacity is unavailable. Before withdrawal, qualify the replacement service, identify any remaining dependencies, plan accountable disposal and use the measured cost of removal in the next specification.
+
+Le fil conducteur est la conséquence différée. Une économie au montage peut immobiliser le service lors de chaque réparation.
+
+**A wider doorway adds CHF 6,000 now. Each future drive exchange then avoids CHF 2,500 in access costs. At zero discount with equal service and no other differences, when does the wider doorway cost less?**
+
+<details><summary>Check your reasoning</summary>
+
+Let n be the number of exchanges. The extra cost is 6,000 − 2,500n. Equality occurs at n = 6,000 ÷ 2,500 = 2.4. Two exchanges leave CHF 1,000 extra cost. Three save CHF 1,500. Before relying on that threshold, test whether the original design even meets the maximum outage and whether later savings require discounting.
+
+</details>
+
 #### Separate feasibility from preference
 
 Start with the problem, decision authority and baseline. Define hard constraints first. Then agree criteria and how gains on one dimension can offset losses on another. Screening avoids recommending an unacceptable option purely because it is cheap.
@@ -831,6 +1099,26 @@ Start with the service need. Compare do-nothing, repair, upgrade, replacement, a
 **Exam trap** · Sunk costs should not justify an otherwise poor future decision.
 
 ### 3.02 · Needs, specifications and business case (M3-L02)
+
+#### From a capacity gap to authorised handover
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.02, p. 8 · acquisition case*
+
+At a fictional service centre the approved strategy requires local turnaround during peak demand. Dated demand records show 72 returns in the busiest two hours. An existing station processes 24 an hour. At that rate it completes 48, leaving 24. A second station is one response. Compare it with redeploying staff, changing arrival slots or contracting a service. Confirm the latest user volumes, tolerated waiting time and interface versions with named owners before freezing requirements.
+
+Translate the gap into acceptance criteria. The additional average rate required is 24 ÷ 2 = 12 returns per hour if arrivals are even and both stations are continuously usable. Simulate actual bursts and exceptions before accepting that as capacity. Record accepted returns per staffed hour, erroneous associations per return, hours lost during changeover and lifetime support cost per accepted return. A fast process that links records to the wrong asset fails its purpose.
+
+For the investment case, cost each option over the same period. Show the cost of parallel operation, remaining integration risk and who receives the benefit. Compare the project with competing uses of the same installation team, applying mandatory commitments first. Check physical layout, utilities, maintainability and system compatibility with maintainers and the installer. To protect current service, agree an outage window, temporary capacity, stop criteria and authority to revert.
+
+At commissioning, verify installed configuration against the approved revision. Witness representative peak, fault and recovery trials. Store identification, test conditions, results, open defects, owner, due dates, training, spare provision and formal acceptance. Confirm planned maintenance starts at the right event. La réception technique et la décision d’exploiter ont chacune besoin de preuves.
+
+**A new station passes its rate test. During migration, two asset identities are interchanged and the night shift cannot correct them. What should the acceptance lead do?**
+
+<details><summary>Check your reasoning</summary>
+
+Record the failed identity and recovery requirements against the installed version. Keep affected transactions under controlled arrangements, assess the scope of incorrect records and use the agreed fallback. Correct the interface and handover instructions, then repeat end-to-end trials with the night team. A throughput pass alone cannot close those exceptions.
+
+</details>
 
 #### Follow a requirement through the whole system
 
@@ -874,6 +1162,26 @@ Gather service needs, forecast demand and define functional requirements and per
 
 ### 3.03 · Procurement and design requirements (M3-L03)
 
+#### Judge the buying method before scoring the supplier
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.03, pp. 8–9 · illustrative procurement*
+
+A procurement policy rewards low purchase cost. Recent installations require specialist visits for routine adjustments. Review the policy with users, buyers and maintainers. Define measurable objectives for restoration time, support availability, access, installation disruption and exit rights. Check the applicable procurement rules, funding conditions, mandated sources and any authorised framework restrictions with the responsible function. Separate imposed conditions from terms open to negotiation.
+
+Survey the market before choosing a route. Separate lots can admit specialist firms but leave the buyer responsible for integration. One integrated package can simplify accountability but reduce competition or access to technical knowledge. Test supplier capacity, alternative sources and the owner’s ability to manage the interfaces. Specify what the site supplies, including access dates, lifting capacity, competent labour, data connections and test resources.
+
+Publish evaluation rules before offers. Screen binding conditions, record evidence, then score eligible alternatives on a common scale. Suppose higher is better and the pre-agreed weights are 60% for whole-life economy and 40% for support. A scores 90 and 60, giving 0.6 × 90 + 0.4 × 60 = 78. B scores 75 and 90, giving 45 + 36 = 81. Check that downtime has not been rewarded twice. A score measures the chosen preferences, not cash savings.
+
+Use permitted clarification and negotiation channels to resolve exclusions, service credits, response clocks, warranties and data access. Preserve the decision record. After award compare promised with actual restoration times and unresolved defects. Feed recurring gaps back to procurement policy. Une clause de prise en charge rapide ne garantit pas une remise en service rapide.
+
+**Bid B promises a call back within an hour. The mandatory requirement is restored capacity within four hours. Should the score of 81 decide the award?**
+
+<details><summary>Check your reasoning</summary>
+
+No. Acknowledgement starts the response, while restoration ends it. Obtain valid evidence of mobilisation, repair, testing and return to use through the permitted process. If B fails the required condition it cannot qualify on weighted preference alone. Retain the reason and evaluate the remaining eligible offers.
+
+</details>
+
 #### Decide what to buy, who designs it and who carries the interfaces
 
 An output specification states what the service must achieve and how it will be accepted. A prescriptive specification fixes aspects of the solution. Use output requirements where suppliers can innovate and the buyer can measure performance. Retain justified interface constraints where interchangeability, competence or compatibility matters. Distinguish the procurement route from the pricing mechanism.
@@ -900,6 +1208,26 @@ Select an appropriate sourcing route considering value, competition, law, risk a
 
 ### 3.04 · Maintenance strategies and spares (M3-L04)
 
+#### Choose where a spare must be and when the plan must change
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.04, pp. 8–9 · fictional process asset*
+
+Start with the lost function. A circulation pump can still run while flow falls below the required duty. Trend flow against comparable load to detect the performance loss. To investigate suspected bearing deterioration, a specialist might compare vibration trends under repeatable conditions. The readings answer different questions. Specify the monitored condition, who interprets the trend, the performance limit, the permitted response and the evidence required after maintenance.
+
+A warning is useful only if work can finish in time. Suppose the shortest credible warning is 12 days. In a conservative sequence allow five days to the next reading, one to decide, five for a central part and two for repair and verification. The total is 13 days, already one day late. Local stock reduces transfer to one day. The revised total is nine days, leaving three days for uncertainty. Confirm detection reliability and the actual range of logistics delays.
+
+For each depot record compatible revisions, serviceable stock, issue authority, storage life, transport and replenishment ownership. Reserve critical parts for the correct jobs, return repairables to the repair loop and verify condition before counting them as serviceable. Test whether two concurrent breakdowns could exhaust shared stock. Track unavailable hours caused by shortages and parts written off unused.
+
+Frequent failures after the same task justify reviewing the failure mechanism and repair quality. Compare restoring the unit, replacing an obsolete subsystem and retiring it. A life extension needs a technical basis, updated support arrangements, an approved period of use, monitoring and a stop criterion. Un stock physique peut être inutilisable si sa version ou son état ne convient pas.
+
+**The locally held spare cuts transfer time, but the shortest verified warning falls to eight days. Does the revised plan still protect the service?**
+
+<details><summary>Check your reasoning</summary>
+
+Nine days now exceed the warning by one. Reassess the sampling interval and response process, establish alternative cover or redesign the intervention. Do not book the nominal stock saving as risk reduction until the revised timing and reliability have been demonstrated.
+
+</details>
+
 #### Choose a maintenance task from the failure behaviour
 
 Begin with required function, functional failure and consequence. Time-based replacement needs an age-related mechanism for which renewal improves exposure. Condition monitoring needs a detectable warning and sufficient lead time for action. A hidden protective failure can justify a suitable functional check. Corrective maintenance may be acceptable when consequences and restoration are controlled.
@@ -923,6 +1251,26 @@ Choose corrective, time-based preventive, condition-based or predictive maintena
 **Exam trap** · More preventive tasks do not necessarily increase reliability; poorly designed maintenance can introduce failure.
 
 ### 3.05 · Renewal, rationalization and disposal (M3-L05)
+
+#### Decide what can leave the fleet and prove the benefit
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.05, p. 9 · rationalisation case*
+
+A network has three mobile testing units. Demand requires two in service. Selling one looks attractive until a separate refurbishment project withdraws a second unit for six weeks. Test the proposal on the combined project calendar. During overlap, three minus one sold minus one withdrawn leaves only one usable unit. Ask whether the service minimum is binding, whether qualified cover can arrive in time and whether a shared spare is compatible.
+
+Compare postponing sale, life extension, hired cover and permanent renewal. Define the baseline and include avoided fixed costs, lost resale proceeds from waiting, mobilisation costs, failure exposure and parts commitments. Where temporary extension is feasible, record the assessed condition, work needed, authority, revised review date and withdrawal trigger. Avoid ordering a full replenishment batch for assets leaving service while preserving support for those retained.
+
+Define the withdrawal project with a service owner, dependencies and a handover test. After authorised decommissioning, distinguish stopping use from final transfer or disposal. Verify ownership and restrictions, assess reuse and waste routes, protect sensitive records, disclose known limitations to recipients and document destination through an appropriate provider. Check the applicable local obligations with competent staff. Reconcile physical identifiers, EAM status, stores and finance entries.
+
+After implementation compare actual net proceeds, hire, unserved requests, downtime and stock losses with the approved case at equivalent workload. Investigate unintended effects on other projects. Sortie du parc, mise hors service et cession peuvent relever de décisions séparées.
+
+**Selling now yields CHF 12,000. Waiting six weeks yields CHF 11,000 and costs CHF 600 in holding costs. Verified equivalent cover during those six weeks costs CHF 2,400 if sold now. Ignore discounting. Which option is better financially?**
+
+<details><summary>Check your reasoning</summary>
+
+Selling now nets 12,000 − 2,400 = CHF 9,600. Waiting nets 11,000 − 600 = CHF 10,400. Waiting is ahead by CHF 800, assuming equal service, acceptable retained condition and no other cost differences. Revisit the decision if the refurbishment overruns.
+
+</details>
 
 #### Remove redundancy only after measuring the service lost
 
@@ -949,6 +1297,26 @@ Review service capacity, condition, compliance, obsolescence, future demand and 
 **Exam trap** · Age alone does not determine replacement priority; an old asset can remain suitable if risk and performance are acceptable.
 
 ### 3.06 · Operations and work management (M3-L06)
+
+#### Replan urgent work without hiding the displaced risk
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.06, p. 9 · work management case*
+
+The operations strategy protects morning availability. The maintenance plan requires a workshop outage while another project needs the same contractor. Build a single implementation calendar. Check access conditions, working-time constraints, disruption to neighbours, environmental commitments and contractor rates. Translate relevant changes into dates, resources and acceptance criteria. A recurring conflict may justify changing the operating model or the refurbishment sequence.
+
+In an illustrative HxGN EAM workflow, record the request, verify the affected asset and failure consequence, then check whether an approved job plan is suitable. A planner estimates hours by competence and reserves materials. The scheduler confirms actual people, access and authorisation before commitment. Technical checks, operational handback and cost completion provide different evidence. Local status names can vary.
+
+Suppose the weekly limit is 80 specialist hours. Ready planned work takes 70 hours. An urgent failure needs 18 hours, leaving a gap of 70 + 18 − 80 = 8 hours. Compare authorised extra capacity, a changed sequence and deferral of genuinely lower-risk work. Name the person accepting each exception, record the revised due date and advise the users affected. Do not assume hours from another trade are interchangeable.
+
+Review actual time, restoration quality, repeat faults, readiness failures and risk remaining in the backlog. Keep the original commitment visible. If recurring emergencies consume the same skill every week, review staffing and the failure-prevention strategy. Une intervention urgente déplace parfois le risque vers un autre équipement.
+
+**Can a planner clear the eight-hour gap by moving a routine ten-hour job if it is the only task that can be moved?**
+
+<details><summary>Check your reasoning</summary>
+
+The arithmetic leaves 70 − 10 + 18 = 78 hours and a margin of two. Confirm the task is truly deferrable, check its deadline and dependencies, confirm the specialist is available at the right times and obtain the necessary authority. A weekly total alone cannot demonstrate a feasible sequence.
+
+</details>
 
 #### Design a shutdown strategy before scheduling individual tasks
 
@@ -991,6 +1359,26 @@ Translate plans into executable jobs with scope, skills, tools, parts, permits, 
 **Exam trap** · Planning decides what and how; scheduling decides when and with whom. Closing incomplete jobs distorts KPIs.
 
 ### 3.07 · Whole-life cost model (M3-L07)
+
+#### Turn actual unit costs into a better lifecycle forecast
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.07, p. 10 · cost review*
+
+Define the decision the model must support. For equivalent service over a fixed horizon, present cost can rank feasible alternatives. If outputs differ, estimate the incremental benefits or show the service difference explicitly. A unit-cost model helps estimate recurrent tasks. A scenario model is useful where support withdrawal, energy prices or throughput can change several cost drivers together. Keep the accounting carrying amount separate from the current cost of replacement and the net proceeds expected at exit.
+
+Reconcile EAM quantities with invoices, time sheets and the ledger. Interview the crew to identify access constraints absent from the job code. Twenty comparable tasks used 60 paid hours at CHF 50 and CHF 1,000 in parts. Labour is CHF 3,000. Total direct cost is CHF 4,000. The unit estimate is 4,000 ÷ 20 = CHF 200. For 90 comparable tasks the forecast is CHF 18,000 before overheads, disruption and other stages.
+
+Construct a dated cash-flow schedule with visible inputs, units, ownership and version history. Verify a sample independently. A future requirement to recover waste could change both contractor prices and downtime. Consider service disruption to neighbours, emerging obligations, environmental effects and economic trends as separate assumptions. Ask which scenario would reverse the recommendation and whether risk remains tolerable.
+
+When cost reviews reveal recurring access delays, give a named owner responsibility for trialling a different work package. Check actual time, defects and service impact, then update the estimate while preserving the original case. Le coût unitaire ne se transpose que si le travail reste comparable.
+
+**Of the 90 forecast tasks, 30 now need two extra paid hours at CHF 50. What is the corrected direct cost and how should it be used?**
+
+<details><summary>Check your reasoning</summary>
+
+Extra hours are 30 × 2 = 60. The additional CHF 3,000 brings direct cost to CHF 21,000. Retain separate rates of CHF 200 and CHF 300 so that a different mix can be modelled. Verify the extra work was excluded from the reference sample and compare the revised cost with an access improvement.
+
+</details>
 
 #### Construct and challenge a lifecycle cost model
 
@@ -1087,6 +1475,24 @@ B saves (8 − 3) × 2 = 10 per intervention. Its premium is 20. Two interventio
 </details>
 
 ### 3.04 · Selecting maintenance and inventory strategies (M3-D04)
+
+#### A repairable spare is also a future return
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 3.04, p. 9 · illustrative repair loop*
+
+A fleet uses identical exchange units. A defective unit is removed, an approved spare is fitted, and the removed unit goes to a workshop. Returning the repaired unit to serviceable stock requires acceptance. A shelf count combining ready, reserved and awaiting-test units can overstate cover. Follow each serial number through issue, return, repair, verification and restocking.
+
+Three serviceable spares are available on Monday morning. One replacement is needed on Monday and two on Tuesday. One repaired unit comes back on Wednesday but is accepted only on Thursday. Another replacement is required on Wednesday. After Monday, three minus one leaves two. Tuesday consumes both. There is a shortfall of one on Wednesday even though a unit has physically arrived.
+
+Consider a qualified loan pool, earlier acceptance capacity, a different repair arrangement or extra stock. Compare the consequences of a late restoration with holding cost, obsolescence, compatibility and the risk that a common defect removes several units at once. Rebuild the timeline under a late-return scenario. En français, vérifie quand la pièce redevient réellement disponible pour l’ordre de travail.
+
+**A manager proposes moving the Thursday test to Wednesday afternoon. The replacement is needed at the start of Wednesday. Does this resolve the gap?**
+
+<details><summary>Check your reasoning</summary>
+
+No. The deadline precedes acceptance. Verify whether an already approved spare can arrive before that deadline, or whether the service owner can authorise an alternative arrangement. A daily balance can hide a failure within the day.
+
+</details>
 
 **Stock positioning**
 
@@ -1214,6 +1620,24 @@ A = 40,000 + 5 × 9,000 + 2,000 − 5,000 = 82,000. B = 55,000 + 5 × 5,000 + 1,
 
 ### 4.01 · Risk process and assessment (M4-L01)
 
+#### Keep a risk control accountable after the project closes
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 4.01, p. 11 · fictional standby service*
+
+A control room depends on backup power. A successful start signal has been used as evidence that the whole service can continue. Ask what could happen between starting and delivering the required duty. A changeover fault could interrupt dispatch while the engine is running. Describe that event, exposed functions, affected groups, duration and consequences before assigning a rating. Escalate a dependency affecting several sites through the organisation’s risk process with a shared scenario identifier.
+
+The asset lead specifies the performance needed under representative demand. Competent operators supply authorised test results including load, duration, unsuccessful transfers and recovery. The control owner reviews exceptions and validates changes to the test method. The service owner evaluates remaining exposure against approved criteria and identifies alternate cover while the issue is unresolved. Changing neighbourhood restrictions, fuel cost and access arrangements can invalidate earlier assumptions. Keep the basis of each decision and its review trigger.
+
+A change programme can finish every planned task while the control still fails. Track implementation milestones and separately track failures per comparable demand, duration of lost service and repeat causes. Review the procedure with users after an exception, verify the corrective action and update both the operational and enterprise risk records. Un contrôle réalisé et un risque maîtrisé sont deux jugements différents.
+
+**There were two failures in ten comparable trials, followed by one in twenty. Can the owner close the issue?**
+
+<details><summary>Check your reasoning</summary>
+
+The observed rates fell from 2 ÷ 10 = 20% to 1 ÷ 20 = 5%. That is 15 percentage points. The small samples leave uncertainty and one failure remains. Investigate it, confirm comparability, check any binding performance criteria and obtain an authorised decision on residual risk before closure.
+
+</details>
+
 #### Choose a risk method and test whether the barriers really work
 
 Start with an objective at risk. State the initiating event, loss of control and consequences separately. A risk matrix supports screening when data are limited. Its categories are ordinal. A score of eight need not represent twice the expected harm of four. Reconsider rare severe outcomes and binding requirements outside a simple ranking.
@@ -1256,6 +1680,24 @@ Treatment may avoid, reduce, share or retain risk with authorized acceptance. Pr
 
 ### 4.02 · Continuity and contingency planning (M4-L04)
 
+#### Test recovery as the customer experiences it
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 4.02, p. 11 · fictional disruption*
+
+A warehouse loses access to its inventory system. Trace which services stop first. Urgent dispatch may depend on confirming issue status, while routine replenishment can wait. Identify what the minimum service must deliver, which records can support it, what event activates fallback, who gives authority and who informs affected users. Compare a local read-only snapshot with transfer to a second store. Check whether both depend on the same connection.
+
+Exercise the chosen route with actual role coverage, realistic transport times, approved alternative records and someone able to reconcile issues once service resumes. Record detection, decision, mobilisation, transfer and verification times separately. An exercise that stops when a contractor arrives cannot establish when a customer receives the service. Test the loss of a key person and the availability of the alternate team during peak demand.
+
+Un objectif de reprise se mesure jusqu’au service minimum convenu. Close the exercise by comparing the result with the target, naming owners for shortfalls and retesting after corrections. Validate data reconciliation before retiring fallback.
+
+**The recovery target is 90 minutes from disruption. Detection takes 10 minutes, authorisation 15, mobilisation 35, transport 25 and confirmation 10, all in sequence. What if mobilisation and transport can overlap by ten minutes?**
+
+<details><summary>Check your reasoning</summary>
+
+The first timeline totals 10 + 15 + 35 + 25 + 10 = 95 minutes. The target is missed by five. Verified overlap would give 95 − 10 = 85 minutes and five minutes of margin. Demonstrate that people and resources really permit the overlap, including on nights.
+
+</details>
+
 #### Measure resilience through the service deficit
 
 *IAM Anatomy v4, §7.5.6, pp. 66–67*
@@ -1297,6 +1739,24 @@ Business impact analysis identifies critical services, dependencies, disruption 
 **Exam trap** · A backup that has never been tested is an assumption, not proven recovery capability.
 
 ### 4.03 · Audit, review and improvement (M4-L05)
+
+#### Give the oversight committee a usable account
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 4.03, p. 11 · worked review*
+
+A new EAM release automatically closes some orders. Completion rises while users report more missed handovers. Start with the stewardship question. Are assets fit for the promised service and are managers disclosing exceptions? Choose verified handovers per required handover, preserve the original due dates, and define the evidence, cut-off, exclusions and accountable reviewer. Pair this service measure with late verification counts and causes.
+
+Trace a sample in both directions. From completed orders find the associated release evidence. From dispatch records check whether every required release was represented in EAM. Compare old and new closure logic on the same records. Control the change through approval, test results, release criteria, a fallback and a post-release review. An auditor compares evidence with a defined criterion. Management chooses how to address the implications for resources and remaining risk.
+
+A stewardship report gives the governing body the trend, confidence limits where justified, known omissions, material exceptions, owners, dates and decisions requested. Link each action to the measure that would show effectiveness. Rendre compte implique de signaler aussi les limites de ses propres chiffres.
+
+**An audit finds 6 unsupported releases in 30 records deliberately selected from exceptions. Can the report state that 20% of all releases lack support?**
+
+<details><summary>Check your reasoning</summary>
+
+Six divided by thirty gives 20% in the selected records. Selection targeted anomalies, so the population rate is unknown. Report the finding and its selection method, investigate affected records, and define a representative check or complete reconciliation to estimate the wider extent.
+
+</details>
 
 #### Ask three assurance questions about the same event
 
@@ -1442,6 +1902,24 @@ Before: 0.10 × 80,000 = 8,000/year. After: 0.10 × 20,000 = 2,000/year. Expecte
 
 ### 5.01 · Service needs and strategic financial requirements (M5-L01)
 
+#### Estimate when a critical service will run short
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 5.01, p. 12 · fictional network*
+
+Start by asking who depends on each service, which peak must be met and how long substitutes can maintain it. Verify requests, refusals and forecast changes with users. A recently installed interface can be critical if its loss disconnects every depot. An older unit can have little service impact where a compatible substitute exists. Record the consequence of loss separately from condition and probability of failure.
+
+Build a year-by-year picture of capacity. A fleet has 30 suitable units today. In two years, four may lose technical support and two others may be under overhaul. Assume unsupported units cannot count towards the approved service offer. Available capacity then becomes 30 − 4 − 2 = 24. If demand reaches 26 and two additional standby units are required, the shortfall is 26 + 2 − 24 = 4. Confirm that withdrawal and overhaul lists do not overlap.
+
+Compare retaining support, moving work windows, borrowing capacity and purchasing. Consider changing accessibility requirements, public expectations, waste effects, energy prices and financing constraints. Name the assumptions that will trigger a changed funding date and what happens if action is delayed. Une dégradation probable doit influencer le calendrier de financement avant la panne.
+
+**How does the case change if support is extended for three units but demand grows to 28?**
+
+<details><summary>Check your reasoning</summary>
+
+Available capacity becomes 24 + 3 = 27. Requirement becomes 28 + 2 = 30. Three units remain uncovered. Verify whether support extends to parts and competence, and check the timing of peak demand before committing funds.
+
+</details>
+
 #### Reconcile TOTEX, valuation and service value
 
 *GFMAM Landscape v3.0 (2024), §1.3, pp. 18–19*
@@ -1486,6 +1964,24 @@ Understand current and future demand, asset condition, criticality, service obli
 
 ### 5.02 · Capital, operating cost and financial appraisal (M5-L02)
 
+#### Separate fast repayment from value over the full horizon
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 5.02, p. 12 · incremental appraisal*
+
+Management wants to reduce paid rework. Compare doing the minimum, changing the process and acquiring equipment. Verify that every candidate meets the service constraints. Work with finance to distinguish an actual reduction in invoices from spare time that could be used for other tasks. Express each option as changes from the same reference case.
+
+Two feasible projects each cost CHF 10,000 now and save CHF 5,000 at the end of each of the first two years. Simple payback is two years for each. A then stops paying. B saves a further CHF 3,000 at the end of year three. At 10%, the first two savings are worth 5,000 ÷ 1.10 = 4,545.45 and 5,000 ÷ 1.10² = 4,132.23 today. Using unrounded terms, A has NPV of −1,322.31. B adds 3,000 ÷ 1.10³ = 2,253.94, giving NPV of CHF 931.63.
+
+Ask what must be true for B to deliver that third payment. An expiring supplier agreement could eliminate the saving. Identify the owner of the renewal decision and ask whether residual risks and benefits beyond cash would change the ranking. Le délai de récupération simple ignore les flux plus tardifs.
+
+**If B needs an additional CHF 1,500 service payment at the end of year three, should it be selected solely for its positive financial return?**
+
+<details><summary>Check your reasoning</summary>
+
+Deduct 1,500 ÷ 1.10³ = 1,126.97 today. B falls to roughly −195.34. It still ranks ahead of A but falls below a feasible zero-increment reference case. Review whether binding requirements, other benefits or a different option change the decision.
+
+</details>
+
 #### Compare investment metrics when they disagree
 
 Discounted cash flow recognises that timing affects value. Payback measures how long cumulative flows take to recover the initial investment. Simple payback ignores subsequent cash and discounting. NPV includes incremental flows over the chosen horizon at the required rate.
@@ -1518,6 +2014,24 @@ Use incremental costs and benefits relative to a baseline. Exclude sunk costs fr
 
 ### 5.03 · Budgeting, resources and variance (M5-L04)
 
+#### Reconcile delivery, spending and the work left over
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 5.03, p. 12 · annual planning*
+
+Translate a service objective into work packages. For each, specify task volume, hours by qualification, parts, external services, access windows, owner, acceptance evidence and remaining risk. Check calendars with operations, obtain supplier commitments and include both recurring and exceptional work in the funding request. Assign authority to amend the plan and define when deferrals require escalation.
+
+A workshop budgets 100 jobs with CHF 80 variable cost each and CHF 2,000 fixed cost. The plan totals 100 × 80 + 2,000 = CHF 10,000. It delivers 75 jobs for CHF 8,600. Against the original budget it appears CHF 1,400 under. A flexible budget at actual volume allows 75 × 80 + 2,000 = CHF 8,000. The lower volume accounts for CHF 2,000 less planned spending. Actual spending exceeds the adjusted benchmark by CHF 600.
+
+Check comparable scope, material prices, extra effort and rework. Trace the 25 uncompleted jobs to service commitments, access constraints and their next feasible dates. Verify outcomes after completion. Un budget non dépensé peut révéler des travaux en retard.
+
+**The remaining 25 jobs can be completed for CHF 90 variable cost each with no extra fixed costs. What is the forecast final cost?**
+
+<details><summary>Check your reasoning</summary>
+
+Add 25 × 90 = 2,250 to 8,600. The forecast of CHF 10,850 exceeds plan by CHF 850. Confirm the work can be completed with the authorised skills and funding before relying on the forecast.
+
+</details>
+
 #### Explain a budget variance without blaming the wrong person
 
 Choose and state the sign convention. For costs, actual minus budget is positive when spending exceeds plan. Separate variation in activity volume from variation in unit rate. A flexible budget asks what actual volume would have cost at the planned rate.
@@ -1541,6 +2055,24 @@ Convert asset plans into annual and multi-year budgets for labour, materials, co
 **Exam trap** · A positive budget variance alone is not evidence of improved value.
 
 ### 5.04 · Business case and benefits realization (M5-L05)
+
+#### Write the approval request before buying equipment
+
+*Certificate + Diploma · IAM Qualifications Syllabi v2.0 · 5.04, p. 12 · business case*
+
+A regional testing service is considering another bench. Verify the strategic requirement against incoming demand, repeat tests, existing capacity, turnarounds and rejected requests. Separate a temporary surge from a sustained gap. If the true constraint is specialist availability, an additional bench may add costs without any increase in accepted output.
+
+Present comparable options with a common service boundary, including the consequences of maintaining the present arrangement. A second shift could start quickly but depends on scarce staff. An external provider may absorb peaks but depends on transport and acceptance evidence. A new bench introduces commissioning, training, support and eventual removal. Record costs, dates, risks, benefits, ownership and confidence in each assumption. Identify who gains and whether the same benefit has been counted twice.
+
+Request a specific decision, the resources needed now, the next gate, conditions for proceeding and authority to stop. Agree a baseline for accepted tests delivered on time and identify who will verify actual outcomes. Un dossier d’investissement doit permettre aussi de refuser ou de différer le projet.
+
+**A proposal counts both reduced contractor invoices and the full value of internal hours released by ending the same contract. What should the committee ask?**
+
+<details><summary>Check your reasoning</summary>
+
+Follow the old and proposed work through payroll and contracts. Establish which charges disappear, what internal labour must replace the supplier, and whether any freed hours can be redeployed. Quantify separate effects only once. Return the case for revision if benefits depend on unverified labour assumptions.
+
+</details>
 
 #### Write a business case that can later be audited
 
@@ -1600,7 +2132,7 @@ IAM Syllabi v2.0 pp. 12, topic 5.02
 
 Use incremental cash flows relative to a baseline and consistent timing. NPV equals the sum of discounted net cash flows including initial investment. Positive NPV indicates that monetized benefits exceed costs at the chosen discount rate under assumptions, but does not establish feasibility. Simple payback ignores discounting and flows after payback; IRR is the discount rate at which NPV equals zero and may mislead for mutually exclusive or non-conventional cash flows. Use the organization's approved rate; real cash flows require a real rate and nominal cash flows a nominal rate. Compare risk and service constraints and run sensitivity analysis for cost, savings, timing and demand. Document benefit ownership and confidence.
 
-**Example** · A 20k project yields 8k at year end for three years. At 5%, PV savings ≈ 21,786 and NPV ≈ +1,786. If annual savings fall to 7k, NPV ≈ −938. The decision depends strongly on realized savings.
+**Example** · A 20k project yields 8k at year end for three years. At 5%, PV savings ≈ 21,786 and NPV ≈ +1,786. If annual savings fall to 7k, NPV ≈ −937.26. The decision depends strongly on realized savings.
 
 **Exam trap** · A positive NPV is not permission to violate safety, service or legal constraints.
 
@@ -1932,6 +2464,24 @@ Review contracted obligations, actual performance and business impact. Contain i
 
 ### 6.01 · Judgement: retain, refurbish or replace (M6-D01)
 
+#### Plan the handover before deciding what to retire
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.01, p. 13 · original Diploma scenario*
+
+The service needs a working test facility for two more years. A refurbishment costs CHF 40,000 and lasts exactly that long. A new bench costs CHF 90,000 and should last six years. At closure the old bench has no recovery value. Both routes meet the duty, have equal running costs and have no other end costs. Use zero discount in this exercise. Comparing one year of each asset would assume a buyer or user for the unused years.
+
+Start with the exit decision. Write R for the cash actually recoverable on sale after removal and transport, in thousands of francs. Buying new costs 90 − R over the service period. Refurbishment costs 40. They tie when 90 − R = 40, hence R = 50. A resale estimate based on remaining accounting life may be very different from an enforceable purchase offer. En français, la valeur comptable ne garantit aucun encaissement.
+
+Before signing either offer, identify when the current facility may be released. Allocate interim testing, witness acceptance under representative demand, reconcile instruments and records, and retain fallback until the service owner agrees the transfer. Assign responsibility for removal and close out outstanding maintenance and information obligations at retirement.
+
+**The dealer offers 55 net at closure. Transition to the new bench alone requires cover costing 8. What changes? **
+
+<details><summary>Check your reasoning</summary>
+
+Buying now costs 90 + 8 − 55 = 43. Refurbishment costs 40. The earlier resale threshold rises to 58. Prefer refurbishment under these assumptions, conditional on support through closure. Reopen the case if the site stays open or the dealer changes the offer. Keep the two-year service constraint visible.
+
+</details>
+
 **Replacement timing**
 
 Rebuild the short scenario with sale proceeds, exit cost and stranded commitments. Compare to the long scenario using equivalent service. Repeating an asset cycle after site closure would assume a service nobody needs.
@@ -1969,6 +2519,24 @@ Qualification now takes six months. The chain grows to 22 months. Start immediat
 </details>
 
 ### 6.02 · Judgement: prioritizing competing risks (M6-D02)
+
+#### Decide whether an independent reserve is worth funding
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.02, p. 13 · original Diploma scenario*
+
+Two branches share a network. An outage of that network disables both in 2% of shifts. When the network works, each branch independently fails in 10% of shifts. The service loses both branches either through network loss or through two local failures with the network intact. Those paths cannot occur together in this model. Their combined probability is 0.02 + 0.98 × 0.10 × 0.10 = 0.0298.
+
+The service owner sets a fictional tolerance of at most 1% of shifts with total loss. Adding a third branch to the same network leaves a lower bound of 2%, even with perfect local operation. A truly independent reserve unavailable on 20% of shifts would reduce the joint probability to 0.0298 × 0.20 = 0.00596, or 0.596%. This assumes the reserve has enough capacity and activates in time. A reserve that operates only during working hours needs a separate model by shift.
+
+Verify independence by tracing utilities, access, decision authority and staff. Witness a timed exercise with the normal route unavailable. Record unmet demand and the uncertainty around the estimates. Keep interim cover and a named review date while gathering evidence. Une dépendance commune peut annuler le bénéfice attendu de la redondance.
+
+**The reserve uses the same network after all. On working-network shifts its independent local failure probability is 20%. Can management keep the original recommendation?**
+
+<details><summary>Check your reasoning</summary>
+
+No. Total loss now has probability 0.02 + 0.98 × 0.10 × 0.10 × 0.20 = 0.02196, or 2.196%. This exceeds the stated tolerance. Escalate the gap and compare a separate communication route with alternative cover. A revised probability alone is no protection.
+
+</details>
 
 **Common cause**
 
@@ -2008,6 +2576,24 @@ A shared network is discovered. The original 2.98% is conditional on the old mod
 
 ### 6.03 · Judgement: policy conflict and strategic alignment (M6-D03)
 
+#### Expose the missing denominator in a service plan
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.03, p. 13 · original Diploma scenario*
+
+A city promises an immediate reserve of 20 deployable vehicles at all times. Procurement promotes high fleet utilisation. The plan lists 100 vehicles, of which eight are in scheduled maintenance. The remaining vehicles meet the required specification and have crews. The planning team treats every parked vehicle as spare capacity.
+
+Translate the commitment into a constraint on assignments. Start with the owned fleet, remove unavailable units and protect the required reserve. That leaves 100 − 8 − 20 = 72 vehicles for routine work. Routine commitment is 72% of the owned fleet or 72 ÷ 92 = 78.26% of deployable vehicles. Comparing those percentages without their bases would reward a change of definition. Vérifie le parc réellement mobilisable au moment critique.
+
+Use the policy to justify why reserve comes first. The strategy can combine staggered maintenance and shared cover under stated response conditions. The asset plan names dates, budgets and people for the maintenance windows. Dispatch confirms the actual reserve before assigning work. The executive owning both targets resolves any conflict outside local authority. Validate the plan during peak demand and review missed responses as well as utilisation.
+
+**A manager proposes sending 78 vehicles because the daily average has been adequate. Six additional vehicles are promised within 24 hours. What evidence would permit dispatch now?**
+
+<details><summary>Check your reasoning</summary>
+
+Only 92 − 78 = 14 remain immediately, leaving a gap of six. A future delivery cannot meet an immediate commitment. Confirm six suitable and staffed vehicles available now, reschedule assignments or use the authorised escalation route. Check that sharing does not breach the other district’s promise.
+
+</details>
+
 **Policy conflict**
 
 Quantify what reserve the response target needs. Present the conflict to the owner of the objectives. Agree a compatible utilisation measure and review actual mobilisation, including what happens during maintenance.
@@ -2046,6 +2632,24 @@ If standby overlaps normal operations for five of the twelve hours, only seven a
 
 ### 6.04 · Judgement: finance and business consequences (M6-D04)
 
+#### Find the minimum saving that makes a business case credible
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.04, p. 13 · original Diploma scenario*
+
+Finance challenges the three-year digital work order proposal. Implementation consumes CHF 10,000 today. The annual support bill is CHF 8,000. Each cancelled overtime hour saves CHF 60. The discount rate is 10% per year, flows occur at each year end and there is no resale value. How much avoided expenditure must the sponsor substantiate?
+
+Let h be annual paid overtime hours genuinely removed. Annual net cash is 60h − 8,000. Each annual franc is worth 1 ÷ 1.10 today for year one, 1 ÷ 1.10² for year two and 1 ÷ 1.10³ for year three. Their sum is 2.486852. At break-even, (60h − 8,000) × 2.486852 = 10,000. Divide by the factor, add support, then divide by 60. The result is about 200.35 hours per year. For identical whole hours every year, require at least 201.
+
+Compare payroll lines with the same service volume and mix, identify who authorises the cancelled shifts and test whether the same hours reappear as agency labour. Record additional work done with released staff time separately. Une capacité libérée devient une économie de trésorerie seulement si une dépense disparaît.
+
+**Only 180 hours are avoidable each year. Under the same assumptions, what is the most the organisation could pay up front for a nonnegative cash NPV?**
+
+<details><summary>Check your reasoning</summary>
+
+180 × 60 = 10,800. Deduct 8,000 to leave 2,800 annually. Multiply by 2.486852 to get about CHF 6,963.19 today. The original investment exceeds that ceiling. A service improvement could still justify a separately documented decision if the responsible authority accepts the extra cost.
+
+</details>
+
 **Financial judgement**
 
 Identify which payment ceases, its timing and its evidence. Released effort may serve additional demand without reducing the wage bill. Record that capacity outcome separately and avoid charging it twice.
@@ -2083,6 +2687,24 @@ One more avoided overtime hour per year adds 60 × 2.48685 ≈ CHF 149.21. The r
 </details>
 
 ### 6.05 · Judgement: investment portfolio constraints (M6-D05)
+
+#### Convert a demand forecast into a commitment date
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.05, p. 13 · original Diploma scenario*
+
+A workshop handles up to 140 comparable jobs each month. Its demand data contain only completed orders. A full workshop can finish 140 while requests accumulate, so a forecast built on completions alone can conceal the need for capacity. Reconcile requests received, withdrawals, transfers and opening and closing queues. Separate a one-off campaign from recurring growth and check which jobs consume unusually long bench time.
+
+This month there are 100 new jobs. Under a high scenario the monthly requirement grows by five jobs each month. In month m the arrival volume is 100 + 5m. Capacity is reached at m = (140 − 100) ÷ 5 = 8. Demand exceeds capacity at month 9. New capacity must be accepted by the start of month 9. If approval to acceptance takes four months, commit by the start of month 5. These dates assume uniform loads, no existing backlog and no reserve requirement.
+
+Test the alternative of leased capacity while confirming growth. Compare whole costs, delivery slots and dependencies with other capital projects. Report the cost and service impact of waiting. Refresh the forecast against actual requests before the order date, assigning the review to a named planner. La demande refusée ou différée reste invisible dans les seuls travaux terminés.
+
+**The board reserves 10 jobs of monthly capacity for emergencies. What is the new commitment date, and what if growth is only two jobs each month?**
+
+<details><summary>Check your reasoning</summary>
+
+Routine capacity falls to 130. At five additional jobs per month, the first excess occurs in month 7, so commit by month 3. At two, capacity is reached in month 15 and breached in month 16. Commit by month 12 in that scenario. Preserve the earlier option while the growth rate remains uncertain.
+
+</details>
 
 **Portfolio judgement**
 
@@ -2148,6 +2770,24 @@ A has the highest benefit per unit of budget but leaves four unusable units. B p
 
 ### 6.06 · Judgement: EAM implementation and organizational change (M6-D06)
 
+#### Decide who is ready for a change in decision rights
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.06, p. 13 · fictional HxGN EAM implementation*
+
+A digital inspection project moves the approval of exceptions from a central planner to shift leads. The team has configured the screens, tested transactions and trained day staff. Night crews still telephone the former planner. Ask what organisational capability is changing. Approving a record can involve delegated judgement, access to evidence and authority to act on an exception. A login test exercises only part of that capability.
+
+Draw up a before-and-after decision list. For each exception, name who decides, what evidence they see, where authority ends and who handles a disputed case. Obtain explicit delegation through the local process. Ask staff on both shifts to explain their reasoning on the same anonymised cases, including an incomplete record and an out-of-scope request. Compare each decision with a pre-agreed reference and investigate disagreements.
+
+Define release conditions and a fallback before the trial. A service lead might require all critical cases to be referred correctly on every shift and an independently reconciled queue after fallback. These are local choices. Recheck unauthorised overrides, time to resolution and repeat cases after rollout. Une habilitation informatique et une délégation de décision sont deux preuves distinctes.
+
+**All routine cases pass. A night lead correctly refuses an exception, but no authorised reviewer is available until the next day. Is the change ready for a round-the-clock service requiring immediate review?**
+
+<details><summary>Check your reasoning</summary>
+
+The operator acted correctly and the service still failed. Remedy the escalation rota or retain a verified alternative route, then retest the same scenario across a handover. Avoid training the operator to bypass the boundary. The owner should approve rollout only when the full decision chain works.
+
+</details>
+
 **Change judgement**
 
 Follow real exceptions and compare task design, permissions, available time and incentives. Ask users to demonstrate the missing decision path. Test the change with the people who face the constraint.
@@ -2185,6 +2825,24 @@ Identical retries now update one row but stock is debited twice. Keep the gate c
 </details>
 
 ### 6.07 · Judgement: whole-life value and sustainability (M6-D07)
+
+#### Identify the value judgement that changes the preferred option
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.07, p. 13 · original Diploma scenario*
+
+Two feasible depot locations meet the same minimum service requirement over the planning period. Whole-life cost and disruption to neighbours matter. The board converts each criterion into an agreed 0–100 preference scale with higher scores better. Option A scores 90 for cost and 40 for neighbourhood impact. B scores 80 and 70. Before weighting, check what the endpoints mean. A ten-point difference must represent a meaningful change in preference within that scale.
+
+Let w be the share assigned to neighbourhood impact, between zero and one. The cost weight is 1 − w. A earns 90(1 − w) + 40w = 90 − 50w. B earns 80(1 − w) + 70w = 80 − 10w. Subtract B from A to get 10 − 40w. At w = 10 ÷ 40 = 0.25 the options tie. Below that A wins. Above it B wins.
+
+The calculation assumes these preferences can be traded and added. Ask whether any impact is a binding limit, whether the same disturbance has already been counted in cost, and whose views determined the scales. Report the crossover and uncertain scores with the cost and impact evidence in original units. Un poids traduit un arbitrage collectif, pas une constante scientifique.
+
+**What happens at weights of 20% and 30%? A later review sets a mandatory minimum of 50 on the neighbourhood scale.**
+
+<details><summary>Check your reasoning</summary>
+
+At 20%, A earns 80 and B earns 78. At 30%, A earns 75 and B earns 77. With the new minimum, A’s score of 40 is inadmissible. Evaluate feasible B or redesign A before comparing preferences again.
+
+</details>
 
 **Value judgement**
 
@@ -2224,6 +2882,42 @@ A training package costs 6k up front. The repairable option now costs 93k. Reass
 
 ### 6.08 · Judgement: failure investigation and recurrence (M6-D08)
 
+#### Separate the effect of a revised task from a change of material
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 6.08, p. 13 and 8.06, p. 17 · fictional Diploma case*
+
+A warehouse changes the roller material and its alignment procedure on the same day. Failures decline. Both changes are plausible, and work volume also declined. Identify the event precisely, verify exposure and preserve the versions and observations linking each unit to each change. A before-and-after comparison alone leaves several explanations open.
+
+Suppose approved test facilities provide equal exposure of 1,000 operating hours in each of four combinations under comparable load. With the old material, failures fall from eight to six under the revised procedure. With the new material, they fall from seven to two. The observed reduction associated with the procedure is two failures per thousand hours on the old material and five on the new. The difference between reductions is three. This suggests the effect may depend on the material.
+
+Treat that contrast as a clue. Small counts can move noticeably through chance. Check repeated observations, exposure, unit assignment, shift differences and the proposed physical mechanism. When legitimate comparison is impossible, acknowledge uncertainty and use suitable evidence from existing cohorts. Do not remove required controls to create a comparison. Une interaction signifie que le résultat d’un changement peut dépendre de l’autre.
+
+**Can management claim the new material alone prevented six failures per thousand hours?**
+
+<details><summary>Check your reasoning</summary>
+
+No. Eight to two compares both changes together. Holding the procedure fixed at its original version gives eight versus seven. Holding it at its revised version gives six versus two. Report both contrasts, verify the mechanism and monitor recurrence after any authorised decision.
+
+</details>
+
+#### Choose a maintenance task that can interrupt the failure mechanism
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.08, p. 13 · original Diploma scenario*
+
+A noncritical conveyor repeatedly stops after bearing wear. A detectable warning appears before loss of function. The interval from first detectability to functional failure is often called the P–F interval. A condition task is useful only if detection is reliable and enough time remains to act. A shorter inspection interval can add downtime and waste if the warning is poorly understood.
+
+In a fictional deterministic model the shortest warning period is 18 operating days. Diagnosis, spare delivery and intervention together take seven operating days after detection. A warning appearing just after inspection could wait almost an entire inspection interval. With a 12-day interval, allow up to 12 + 7 = 19 days. The plan can miss the opportunity. An eight-day interval gives 18 − 8 − 7 = 3 days of margin in this model.
+
+In practice, validate the warning under actual duty and check missed detections, changing utilisation and uncertainty in lead time. Compare an improved sensor, a shorter response route and redesign against repeat interventions, waste and production losses. Review recurrence per operating hour together with false alarms and maintenance disruption. La fréquence utile dépend aussi du temps nécessaire pour intervenir.
+
+**A supplier change lengthens response to eleven operating days. Is the eight-day plan still supported by the model?**
+
+<details><summary>Check your reasoning</summary>
+
+Eight plus eleven equals nineteen, beyond the eighteen-day bound. For positive margin under these assumptions the interval must be less than seven days. Reassess the response route and the evidence behind the bound before issuing any revised task. This exercise cannot set a field inspection schedule.
+
+</details>
+
 **Failure judgement**
 
 Seek comparable configurations that differ in one intervention or a planned factorial comparison where appropriate. Preserve exposure and reporting quality. A bundled rollout estimates the combined association only.
@@ -2262,6 +2956,24 @@ If a new alarm now detects minor events previously missed, reconstruct comparabl
 
 ### 6.09 · Judgement: information migration and assurance (M6-D09)
 
+#### Rebuild the decision that a data migration silently changed
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.09, p. 13 · original Diploma scenario*
+
+A legacy planner calculates a due date from the last qualifying inspection. A replacement system appears to use the latest closed work order. A repair closed after the inspection can postpone a task without changing the imported inspection date or the total number of jobs. Decide which business rule is authorised before reconciling records.
+
+In a controlled example the qualifying event is on operating day 20 and the interval is 90 operating days. An unrelated repair closes on day 48. The approved due day is 20 + 90 = 110. A faulty mapping produces 48 + 90 = 138, moving the deadline by 28 operating days. On day 115, the original task is overdue by five days and the new report shows 23 days remaining.
+
+Reproduce examples for each relevant class including missing evidence, an approved reset and a late correction. Compare the next due day and whether an order is actually raised. Ask the rule owner to confirm the expected result, retain input snapshots and trace the version used. Review all records affected by the rule and preserve a workable prior schedule until acceptance. Une date correctement copiée peut alimenter une mauvaise règle.
+
+**An analyst suggests subtracting 28 days from every new date. What would this break?**
+
+<details><summary>Check your reasoning</summary>
+
+The gap depends on each repair history. Units without an intervening repair would be shifted early, and genuine reset events could be mishandled. Correct the event selection, regenerate schedules, reconcile differences and confirm outstanding jobs before release.
+
+</details>
+
 **Migration judgement**
 
 Join old and new work orders on persistent identifiers. Compare linked asset, status and due date. Review authorised remappings and reject unresolved critical links before treating the migration as accepted.
@@ -2299,6 +3011,24 @@ A clean-looking parent carries an incorrect inherited maintenance rule. Trace al
 </details>
 
 ### 6.10 · Judgement: supplier failure and recovery (M6-D10)
+
+#### Negotiate an exit that restores productive capacity
+
+*Diploma · IAM Qualifications Syllabi v2.0, 6.10, p. 13 · original Diploma scenario*
+
+A contractor stops accepting repairs. The incoming provider is qualified for the job and promises short turnaround, but its capacity is limited. Distinguish the elapsed time for one job from the number of accepted repairs returned per week. Fast individual service can coexist with a growing queue.
+
+Start with 30 jobs waiting. Twelve new jobs arrive each week and the replacement supplier returns ten accepted repairs weekly. Ignoring transfers and cancellations, closing queue = opening queue + arrivals − accepted returns. After four weeks, 30 + 4 × (12 − 10) = 38. Paying for priority on one item could simply move another down the queue.
+
+Set an exit agreement covering rights to records, work in progress, parts, tooling, acceptance and responsibility for rejected returns. Test a representative job with the incoming supplier. Confirm any secondary resource is genuinely additional and track serviceable pool, age of the oldest critical job and quality on return. Un délai annoncé par appareil ne donne pas le débit du prestataire.
+
+**A second provider adds five accepted repairs weekly from the start of week five. How long to clear the accumulated queue?**
+
+<details><summary>Check your reasoning</summary>
+
+Combined throughput is 10 + 5 = 15. Net clearance is 15 − 12 = 3 per week. Clearing 38 needs 38 ÷ 3 = 12.67 weeks, so the queue clears during the thirteenth additional week under uniform flow. Test shared parts constraints and immediate continuity independently of this average recovery forecast.
+
+</details>
 
 **Supplier judgement**
 
@@ -2494,6 +3224,24 @@ Data are recorded facts; information organizes data for meaning; knowledge combi
 
 ### 7.01 · Information strategy, ownership and governance (M7-D01)
 
+#### Fund information that changes a decision
+
+*Diploma · IAM Qualifications Syllabi v2.0, 7.01, p. 14 · example of a data improvement programme*
+
+A service must decide today whether an item can be dispatched and next year which fleet to replace. For dispatch, staff need identity, release status and current restrictions before issue. For replacement, planners need failure exposure, cost, condition and support forecasts over several years. One monthly update cannot serve both time scales. Define the decision owner, harm from an error and time available to detect it before specifying a field.
+
+A policy might require a traceable, authorised source for release decisions. The strategy specifies how to achieve that commitment across sites. The business owner approves the definition, risk tolerance and funding route. A steward investigates anomalies, a system custodian controls availability and the team performing the service records evidence at source. Specify rejection and escalation when release evidence is incomplete. Put collection, validation, publication and correction responsibilities in the operating procedure.
+
+Build a gap register comparing needs with actual records. Separate fields that are unavailable from those that are present but wrong or obsolete. Prioritise a pilot by service consequence, effort and number of decisions affected. Measure corrected decisions and the continuing cost of capture. Review the register after a new service, merger or change in obligations. La qualité nécessaire dépend du risque lié à la décision.
+
+**Among 200 dispatch records, 198 have a status and 188 of those are verified correct. Which percentage should management use?**
+
+<details><summary>Check your reasoning</summary>
+
+Completeness is 198 ÷ 200 = 99%. Verified accuracy among populated statuses is 188 ÷ 198 ≈ 94.95%. Confirmed correct coverage across the full population is 188 ÷ 200 = 94%. Report the missing and incorrect groups separately. A high completeness rate cannot authorise an individual release.
+
+</details>
+
 **Information governance**
 
 Assign accountability to a business role with authority over use, funding and exceptions. A steward maintains definitions and resolves issues. IT can host and protect the record without owning its business meaning.
@@ -2517,6 +3265,42 @@ Start with a decision that could change. If better information avoids 12,000 exp
 </details>
 
 ### 7.02 · Asset information standards, taxonomy and configuration (M7-D02)
+
+#### Calibrate the people assigning condition grades
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 7.02, p. 14 · illustrative information control*
+
+An asset plan sends severe surface defects to engineering review. Two teams assign the same numbered grades but disagree on the boundary for referral. Start with a set of independently reviewed reference cases representing normal, borderline and severe observations under comparable conditions. Record the evidence, required referral, reason and version of the classification rule.
+
+Suppose there are 100 reference cases. Ninety require no referral and ten require referral. An assessor labels all 100 as needing no referral. Overall agreement is 90 ÷ 100 = 90%. Yet the share of required referrals identified is 0 ÷ 10 = 0%. The class balance makes a poor decision process look reliable. Report missed and unnecessary referrals separately.
+
+Rework the boundary using reference examples and a route for uncertain cases. Retest on fresh records and investigate whether lighting, camera angle, handling time or training explains the disagreement. Compare classification performance with the consequences and workload allowed by the approved plan. Une note globale peut masquer toutes les erreurs critiques.
+
+**After revision, the assessor identifies nine of the ten cases requiring referral and incorrectly refers four of the other ninety. Did performance improve despite the extra reviews?**
+
+<details><summary>Check your reasoning</summary>
+
+Correctly classified cases now total 9 + (90 − 4) = 95. Agreement is 95%. Nine out of ten required referrals are detected. One is still missed and four additional reviews were unnecessary. Evaluate the remaining miss against service risk and confirm performance on new cases before accepting the revised method.
+
+</details>
+
+#### Calibrate condition grades against the function required
+
+*Diploma · IAM Qualifications Syllabi v2.0, 7.02, p. 14 · illustrative information standard*
+
+For a packaging line, the agreed function is to process at least 90 compliant cartons per minute under a defined load. A visible defect is an observed departure from the agreed condition standard. A functional failure occurs when the required duty is lost. A worn roller may still deliver 96 cartons per minute. A healthy roller can sit on a line delivering only 80 because a different part has failed. Record the observation and the function separately.
+
+Develop a class dictionary with the physical identifier, location, units, operating conditions, method, assessment date, evidence, assessor and version of the standard. Define each grade by observable examples. Use reference images and borderline cases, ask two teams to grade independently, then resolve disagreement and retest. Keep unknown separate from good condition. Specify the service period required, support horizon and method for reassessing remaining life under changed loading.
+
+For performance use accepted output per running minute. For utilisation define running time divided by time available under the agreed calendar. Record exclusion rules. Check with operations that the measure supports the plan. A high utilisation target can consume reserve capacity needed for peak demand. Un taux d’utilisation ne prouve pas l’aptitude à remplir une fonction.
+
+**A line runs for 300 of 400 available minutes and delivers 26,400 compliant cartons. Does it meet the running-rate requirement?**
+
+<details><summary>Check your reasoning</summary>
+
+Utilisation is 300 ÷ 400 = 75%. Running rate is 26,400 ÷ 300 = 88 compliant cartons per minute, two below the specified average under the stated conditions. Output per available minute is 66. That last measure includes downtime and answers a different question. Check measurement boundaries before diagnosing the cause.
+
+</details>
 
 **Condition standards**
 
@@ -2560,6 +3344,24 @@ Keep a stable component identity and distinct functional positions. Close the ol
 
 ### 7.03 · Selecting and integrating EAM systems (M7-D03)
 
+#### Prove an integration works outside the demonstration
+
+*Diploma · IAM Qualifications Syllabi v2.0, 7.03, p. 15 · fictional HxGN EAM and ERP implementation*
+
+Follow one item from job planning to a stock issue and financial posting. List the decisions at each step and identify which application owns each value. Ask the two suppliers to demonstrate the same normal transaction and the same exceptions with representative users. Score integration reliability, recovery effort, accessibility and lifecycle cost against pre-agreed criteria. A feature list cannot show whether a user can resolve an ambiguous result during a shift.
+
+Suppose the ERP records the stock issue but the EAM client never receives confirmation. A retry should carry the same unique business transaction key. The receiving system recognises the completed event and returns its result without issuing stock again. A genuinely new issue needs a new key even when item, quantity and time appear identical. Reconcile source and destination and assign unresolved exceptions to an owner. Un doublon technique et deux sorties légitimes peuvent avoir le même contenu.
+
+Before rollout, trial real workloads across shifts. Observe scanners, gloves, network delays, language and workarounds. Check applicable retention and access obligations, workforce effects, device disposal costs and supplier price changes. Rehearse migration and rollback, reconcile balances and obtain process-owner acceptance. After launch trend duplicate postings, incomplete links, correction time and support cost per accepted transaction. Review any shift in error patterns.
+
+**A buyer proposes blocking every repeated issue of the same item to the same job for one minute. Which two tests challenge this shortcut?**
+
+<details><summary>Check your reasoning</summary>
+
+First record two legitimate issues of the same quantity within one minute. Both must post. Then retry a single confirmed transaction after several minutes due to lost acknowledgement. It must remain a single issue. Compare stock, work-order consumption and finance entries in both applications.
+
+</details>
+
 **System integration**
 
 Give each business event a stable key. The receiver records the committed result and recognises a replay. Test loss of acknowledgement as well as duplicate delivery. Two legitimate issues must have separate keys.
@@ -2583,6 +3385,24 @@ Separate the authoritative job from the stock ledger. Send a unique transaction 
 </details>
 
 ### 7.04 · Quality, acquisition, reporting and knowledge retention (M7-D04)
+
+#### Reconstruct a trend before reporting a deterioration
+
+*Diploma · IAM Qualifications Syllabi v2.0, 7.04, p. 15 · reporting and handover*
+
+A site changes its failure code so that warning alarms now count as breakdowns. The monthly total rises from 20 to 36 while exposure increases from 10,000 to 12,000 operating hours. Preserve source events and coding versions. Review work orders against an agreed definition and flag missing exposure or inconsistent event dates. Correct records with an attributable change history rather than silently replacing the original observations.
+
+Twelve of the 36 events were alarms without loss of function. Under a consistent breakdown definition, the new total is 36 − 12 = 24. Rates per thousand hours are 20 ÷ 10,000 × 1,000 = 2 and 24 ÷ 12,000 × 1,000 = 2. Report both the coding break and the adjusted rates. Equal observed rates do not establish equal underlying failure risks. Compare operating duty, uncertainty and repeat events before drawing that conclusion.
+
+Release a dated report with population, exclusions, source, owner and recipients. Store approved versions and evidence under controlled access. At handover provide asset identities, installed configuration, test and acceptance evidence, open limitations, maintenance triggers, technical references and named support. Ask the operating team to retrieve the record, identify the next task and explain how a later change will reach every affected user. La transmission réussit quand le destinataire peut agir avec les données reçues.
+
+**Only eight of the twelve suspected alarms have supporting records. How should the report change?**
+
+<details><summary>Check your reasoning</summary>
+
+Four remain uncertain. With eight confirmed exclusions the maximum is 36 − 8 = 28 breakdowns, or about 2.33 per thousand hours. The minimum remains 24, or 2 per thousand. Show this range and assign investigation of the four cases. It represents classification uncertainty, not a statistical confidence interval.
+
+</details>
 
 **Information delivery**
 
@@ -2868,6 +3688,24 @@ Maintain a register of applicable obligations and translate them into controls, 
 
 ### 8.01 · Sustainable lifecycle management (M8-D01)
 
+#### Can a returnable crate improve the whole service?
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.01 · p. 16*
+
+An emergency depot wants fewer discarded packages while maintaining access to small remote stations. Translate that organisational aim into a purchasing principle covering waste and access. The strategy is a shared return route. The asset plan specifies who issues, cleans, tracks, repairs and finally recycles each crate. Bring operators, procurement, finance, environmental specialists and station users together before fixing criteria.
+
+Compare one successful delivery of the same quantity and quality over a stated route. Suppose manufacturing and end-of-life treatment together account for 12 kg CO₂e per reusable crate. Each completed cycle adds 0.4 kg for cleaning and extra transport. A one-way pack incurs 1 kg per delivery on the same boundary. Common transport cancels only if loading and distance really are unchanged. After n positive cycles the reusable intensity is 12/n + 0.4. For this to fall below 1, n must exceed 12/0.6 = 20. The first strictly better whole number is 21.
+
+En français, le seuil dépend des rotations effectivement réalisées. A design life of 50 cycles does little good if crates disappear after ten. Pilot the return process, measure completed cycles, cash cost, water use, lifting burden, missed deliveries and absolute emissions. Revisit the sourcing decision where losses concentrate.
+
+**A depot achieves 30 cycles per crate but expands from 1,000 to 1,500 deliveries. Did its packaging footprint fall?**
+
+<details><summary>Check your reasoning</summary>
+
+At 30 cycles, each delivery accounts for 12/30 + 0.4 = 0.8 kg. Total emissions rise from 1,000 × 1 = 1,000 to 1,500 × 0.8 = 1,200 kg. Against 1,500 one-way deliveries the depot avoids 300 kg. Give both comparisons and explain whether the strategy targets total emissions or intensity.
+
+</details>
+
 **Sustainable service**
 
 Define the functional unit, service quality, boundary and number of successful reuses. Include social and operational consequences and also show absolute totals. Lower intensity can accompany higher total burden.
@@ -2891,6 +3729,24 @@ Convert to a common delivered service. A uses 3 kg per cycle, B uses 2.5. B has 
 </details>
 
 ### 8.02 · Maintenance effectiveness, reliability and stores (M8-D02)
+
+#### When maintenance depends on the last mile
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.02 · p. 16*
+
+A repairable conveyor must clear outbound orders before dispatch. Compare its throughput and condition trend under equivalent load. For a bearing with a credible vibration precursor, establish how long the warning lasts. Where deterioration is abrupt or observations unreliable, a route of periodic readings may not manage the risk. Select an approved alternative such as redundancy or redesign according to consequences.
+
+Suppose the shortest credible warning window is 12 days. In a conservative sequential scenario detection takes up to 4 days, confirmation 1, delivery to site 6 and restoration 2. That is 13 days, already too late. Reducing the supplier journey to 2 days gives 9 days, leaving 3 days for uncertainty. Check that the part can actually reach the correct shift. Reserve a compatible revision, specify replenishment and location, monitor shelf life and prove transfer from the store to the job.
+
+Turn the decision into a work package with competent staff, downtime cover, scope, acceptance evidence and a return-to-service authority. Compare achieved throughput, new warning intervals and repeat repairs with the original assumptions. To recommend refurbishment, show that renewed capability and remaining support justify the interruption and cost. Reconsider regulatory constraints, noise affecting neighbours, discarded materials and energy prices before extending service.
+
+**The store reports full stock, yet jobs await parts. Which measure should change?**
+
+<details><summary>Check your reasoning</summary>
+
+Trace the requested part and revision from reservation to receipt at the worksite. Measure complete, compatible kits delivered by the required time against kits due. Split shortages from picking delays, obsolete revisions and restricted access. Recalculate the intervention margin with observed delivery times before changing the inspection interval.
+
+</details>
 
 **Maintenance effectiveness**
 
@@ -2916,6 +3772,24 @@ Mean uptime per failure is 90 hours and active repair averages 3. A simplified i
 
 ### 8.03 · Capacity, utilization and asset rationalization (M8-D03)
 
+#### Prove a consolidation can survive peak load
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.03 · p. 17*
+
+Two inspection rooms serve the same area. Retiring one frees funds for a digital project, but that project will also take specialists off the roster. Map the original service specification, current demand by shift and work that can move between rooms. Include buffers, service deadlines and disruptions. A standby room with low use may still provide recovery capacity.
+
+After consolidation, booking can release 36 items per day, testing can handle 32 and final acceptance can handle 30. For jobs requiring all three stages, sustainable daily output cannot exceed the smallest capacity, 30, even before variability. Demand of 28 fits on average. During implementation, acceptance falls to 24 for five days. The queue grows by (28 − 24) × 5 = 20 items. At 30 per day afterwards, only 2 slots a day clear the backlog.
+
+Compare temporary support, staggered implementation and keeping both rooms against cost, waiting-time risk and resilience. Define the trial period, who can stop the transition and the criteria for releasing the redundant site. Retain spares for surviving equipment and verify supplier support. After implementation compare net savings, actual delays and resilience with the approved case including effects on the digital project.
+
+**Would ten days of normal operation always restore compliance?**
+
+<details><summary>Check your reasoning</summary>
+
+Ten days is the arithmetic minimum to clear 20 items at two spare slots per day. Demand surges, unavailable staff and delivery delays increase it. Clearing a queue cannot undo a missed deadline. Assess individual job ages and test the transition against the required service window before closure.
+
+</details>
+
 **Capacity balance**
 
 Estimate sustainable throughput after downtime, mix and staffing. Locate the bottleneck and inspect downstream blocking. Spare capacity at another step cannot compensate unless work can actually move there.
@@ -2939,6 +3813,24 @@ The current ceiling is eight with sufficient demand and no other losses. Increas
 </details>
 
 ### 8.04 · Renewal, life extension and retirement strategy (M8-D04)
+
+#### Compare a temporary extension with immediate renewal
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.04 · p. 17*
+
+A transport fleet needs service for four more years. A refurbishment costing 24,000 covers two years if technical review confirms continued suitability. The remaining two years require a rental at 18,000 per year. Immediate replacement costs 65,000 with a forecast sale receipt of 12,000 after four years. At zero discount with equal operating and withdrawal costs the bridge costs 24,000 + 2 × 18,000 = 60,000. Replacement costs 65,000 − 12,000 = 53,000.
+
+Test the residual value, rental availability and handover risk. Check that the replacement can be commissioned before the current approval expires. For any extension define monitoring, intervention limits, responsible authority and a fallback if conditions deteriorate. Track actual deterioration and extra downtime against the extension case.
+
+Before retirement establish an approved receiving route, competent control of hazards, responsibility for data and documentation and criteria for reuse. Disclose known defects to the recipient. Reconcile serial numbers, custody, treatment evidence and financial records. Verify residual liabilities and recipient performance rather than treating transfer of possession as the last control.
+
+**How low could the sale receipt fall before replacement loses its cost advantage?**
+
+<details><summary>Check your reasoning</summary>
+
+Solve 65,000 − receipt = 60,000. The options tie at 5,000. Below that amount the bridge is cheaper under the stated assumptions. If the bridge is technically inadmissible, a favourable price cannot restore its eligibility.
+
+</details>
 
 **Responsible retirement**
 
@@ -2964,6 +3856,24 @@ Work backwards from required accepted service. Sixteen sequential months leave t
 
 ### 8.05 · Performance measures, benchmarking and improvement (M8-D05)
 
+#### Read performance in three layers
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.05 · p. 17*
+
+An organisation wants reliable service. First establish condition by a repeatable assessment using the same grading criteria across sites. Next measure function, such as loss of service per operating hour. Finally check the work process, such as the share of high-priority actions verified by the due date. A deteriorating condition score may precede service loss. A high action completion rate can coexist with poor asset performance.
+
+The baseline records 6 failures in 3,000 running hours. After a maintenance change there are 8 in 6,000. Per 1,000 hours these are 6 × 1,000 / 3,000 = 2 and 8 × 1,000 / 6,000 ≈ 1.33. The apparent fall is one third. Establish consistent failure definitions and compare operating load, age and reporting changes before claiming a causal gain. Small counts warrant caution.
+
+For each corrective action record its owner, predicted change, due date, evidence of implementation and date for checking service impact. Escalate a missed milestone separately from an intervention that failed despite timely completion. An unsuitable task calls for a procedure review. Demand exceeding the design assumption can require a revised strategy and policy review.
+
+**Failure rates fall but service loss rises from 12 to 36 hours in the same periods. What should the review address?**
+
+<details><summary>Check your reasoning</summary>
+
+The service burden rose from 12/3,000 × 1,000 = 4 to 36/6,000 × 1,000 = 6 lost hours per 1,000 running hours. Investigate restoration delays and severity by event. Retain the frequency measure alongside the outcome that matters to users.
+
+</details>
+
 **Performance review**
 
 Agree a failure definition, time at risk, observation period and exclusions. Compare similar duty and age strata and show uncertainty for small counts. A rate still cannot identify the cause of divergence.
@@ -2987,6 +3897,24 @@ Rates are 2 and 1.5 failures per 1,000 hours. B has the lower observed rate desp
 </details>
 
 ### 8.06 · Root cause analysis and reliability learning (M8-D06)
+
+#### Investigate a suspected batch defect
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.06 · p. 17*
+
+Several replacement seals leak. The immediate failure mode is leakage. Loss of delivered capacity is the effect. A suspected material change is a hypothesis. Agree the investigation lead, protect affected operations under local authority and preserve the original parts, work records, photographs, batch labels and operating history. Interview operators and maintainers to reconstruct what happened and when.
+
+Batch A had 6 failed units among 60 exposed. Batch B had 3 among 150. For comparable duty and follow-up, the proportions are 10% and 2%. Their ratio is 5, an association that justifies investigation. If all A units were installed at a hotter site, compare like temperatures and verify installation, material and exposure history before attributing the difference to manufacture.
+
+Ask the supplier to test the proposed physical mechanism against unaffected samples. If a change was introduced without review, address the item, the procurement change process and the installation procedure. Assign responsibility, verify adoption and check future cohorts for recurrence. Share the finding with other sites using the same specification.
+
+**What if only failed units have recorded batch numbers?**
+
+<details><summary>Check your reasoning</summary>
+
+Rebuild the exposed population from issue records, installation logs and inventory reconciliation. Without denominators, six returns versus three cannot establish relative risk. Label unknown batch assignments and test whether plausible reassignment would alter the decision.
+
+</details>
 
 **Causal investigation**
 
@@ -3012,6 +3940,24 @@ Estimate change per cycle with uncertainty and verify stable reporting. The bund
 
 ### 8.07 · Quality assurance, control and continuous improvement (M8-D07)
 
+#### Test whether the quality control actually works
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.07 · p. 17*
+
+An EAM report counts a job as complete whenever an attachment exists. An audit finds blank PDFs. Define acceptable evidence with the receiving team, including the correct asset identity, applicable procedure revision, result and authorised decision. A check on one attachment is output control. Assurance asks why the process allowed invalid evidence and whether its prevention is reliable.
+
+Trace a defective file back to its source. If a mobile form accepts a blank export, reproduce the error with a test record. Pilot a controlled template, meaningful validation and an exception route for failed uploads. Verify valid records still pass. Train reviewers to recognise a plausible but irrelevant document.
+
+Use a fresh sample across shifts and devices after release. Count invalid records per completed job under the same definition as before. Monitor processing delays, records awaiting synchronisation and unreported work so the defect cannot simply move out of sight. Assign an owner to review exceptions and reopen the investigation if the failure returns.
+
+**The defect count falls from 12 in 300 files to 5 in 100. Should the change be signed off?**
+
+<details><summary>Check your reasoning</summary>
+
+The rate rose from 12/300 = 4% to 5/100 = 5%. The lower count is explained partly by fewer opportunities. Review sample mix and uncertainty, investigate remaining mechanisms and gather further evidence before claiming success.
+
+</details>
+
 **Quality assurance**
 
 Select later work across shifts after the new control has operated. Trace versions, observe use and compare recurrence by opportunity. A single corrected file demonstrates correction rather than durable prevention.
@@ -3035,6 +3981,40 @@ With independent random items and a true 1% rate, the probability of observing z
 </details>
 
 ### 8.08 · Workforce capability and resource planning (M8-D08)
+
+#### Assess the person who accepts a repaired asset
+
+*Diploma · Further reading · IAM Competences Framework v3 (2014), part 1, unit 5.1, E5.1.4 and part 2, §2.5*
+
+A service manager must choose who can accept a repaired unit on nights. Begin with the decision and its consequences. Describe the evidence the person must interpret, the limits of their authority and the exception they must recognise. Distinguish understanding the acceptance rule, applying it under pressure and holding a current local delegation. A training record alone cannot establish all three.
+
+Select naturally occurring evidence, such as completed work records and an observed handover. Add a controlled simulation for a rare exception. Check whether the individual actually made the decision recorded under a shared team account. Use several types of evidence over time, increasing the evidence sought when an incorrect release carries greater consequences. These are illustrative assessment choices, not a prescribed IAM sample size.
+
+**A technician passes a written test but accepts a record that refers to a different serial number in the simulation. What should the assessor record?**
+
+<details><summary>Check your reasoning</summary>
+
+Describe the missed identity mismatch and its effect on the decision. Retain the written result as evidence of knowledge. Keep this decision supervised until targeted practice and a fresh observation demonstrate the missing skill. Review system design as well if the interface obscures asset identity.
+
+</details>
+
+#### Justify additional skill coverage by shift
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.08 · pp. 17–18*
+
+A new service commitment requires 18 specialist jobs of two hours each and six hours of review every week. Demand is 18 × 2 + 6 = 42 specialist hours. Two authorised staff can provide 24 and 20 net hours. Overall capacity appears sufficient. On Friday, however, 12 hours must be delivered and only eight are available.
+
+Separate work that can move earlier from work tied to Friday. Compare reassignment of qualified staff, supervised development and prequalified external support. Show management the remaining gap by day, consequences for service and cost of each option. Verify that shifting staff does not create an equivalent exposure elsewhere.
+
+For each task define competence, evidence, assessor and authority to allocate. Observe normal work and an exception after practice, document feedback and agree a reassessment date. During transition nominate a shift lead and explicit handovers. Monitor backlog, rework and fatigue as well as total hours.
+
+**A trainee attends a course and can cover six hours on Friday. Can the four-hour deficit be closed immediately?**
+
+<details><summary>Check your reasoning</summary>
+
+Only if assessment and authorisation cover the actual work and any required supervision is available. If training uses four hours of the only specialist’s time with no independent output, capacity may fall temporarily. Document the bridging arrangement and the date when independent deployment is expected.
+
+</details>
 
 **Competence deployment**
 
@@ -3077,6 +4057,24 @@ Effective supply is 7,200 hours, leaving 300 unmet. Then break the schedule down
 </details>
 
 ### 8.09 · Compliance, ethical decisions and assurance (M8-D09)
+
+#### Trace an obligation from change notice to field evidence
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 8.09 · p. 18*
+
+A fictional service contract changes the evidence required after overhaul. Record the source, version, effective date, affected sites, applicability decision, owner and required proof. Keep legal obligations, contractual terms and voluntary ethical commitments distinguishable. Verify local interpretation with the appropriate authority. A clause in this example does not establish a legal requirement elsewhere.
+
+Translate the requirement into instructions, approvals and accessible tools. Check whether subcontractors, open work orders and offline copies are affected. Support implementation with examples and a route for reporting unclear cases. Consider stakeholders who rely on service continuity or accessible information even where contract wording is silent.
+
+Sample completed work on either side of the change date and compare actual practice with the applicable version. Where evidence is missing, assess exposure and escalate within authority. Preserve the original record. Correct affected cases through an authorised process, investigate why old templates remained available, change document control and audit later jobs for recurrence.
+
+**A manager proposes backdating missing approvals to avoid a poor audit result. What should the reviewer do?**
+
+<details><summary>Check your reasoning</summary>
+
+Preserve the distinction between the original event and any later assessment. Record the gap, seek genuine contemporaneous evidence and use the designated escalation route. Check whether incentives or missing system access drove the omission. A new review must show its actual date and scope.
+
+</details>
 
 **Compliance assurance**
 
@@ -3190,6 +4188,24 @@ Culture shapes how people actually make decisions. Leaders demonstrate prioritie
 
 ### 9.01 · Organization design, change and capability transition (M9-D01)
 
+#### Redesign a handover before changing the organisation chart
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 9.01 · p. 19*
+
+An HxGN EAM project centralises job plan administration. Map actual decisions on recent changes. Measure time waiting for approval, conflicting instructions, missing owners and rework. Interview staff across shifts. Distinguish a poor allocation of authority from a simple access problem. A new team will not resolve a broken permission by itself.
+
+For a proposed local exception, the local engineer can assemble the justification, a designated asset owner decide within authority, and an administrator implement the approved version. A separate reviewer can compare the live configuration against the decision. Define who can decide during absence and which conflicts need escalation. These are illustrative organisational choices, independent of software defaults.
+
+Walk a routine request, a rejected change and an emergency exception through the proposed roles. Consult affected teams, agree competence and resource changes, pilot with limited scope and reconcile outstanding requests before cutover. Retain the previous version and a rollback owner. Review unresolved decisions and defects after the first operating cycle.
+
+**Approval time falls but two different job plans reach the field. Is the redesign effective?**
+
+<details><summary>Check your reasoning</summary>
+
+Faster authorisation improved one handover. Trace publication, version withdrawal, local cache refresh and acknowledgement. Assign the missing distribution decision, retest the affected path and verify which version crews actually use.
+
+</details>
+
 **Organisational design**
 
 Map current and future accountabilities at the point where work crosses teams. Test a conflict, an absence and an urgent change. Align system permissions to real delegations and review unresolved handoffs after rollout.
@@ -3213,6 +4229,24 @@ Separate standard ownership, local implementation, technical evaluation and auth
 </details>
 
 ### 9.02 · Culture, leadership and sustained adoption (M9-D02)
+
+#### Observe culture when a performance target is at risk
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 9.02 · p. 19*
+
+A director wants reliable service and early disclosure of weak signals. Supervisors earn recognition for a low defect count. Under pressure, deferring a report can be locally rational even if it increases future downtime. Explain the organisational benefit of early reporting through a specific case where advance notice allowed planned intervention.
+
+Describe observable expectations. A technician records a concern, the supervisor acknowledges it, the owner triages it and the originator receives feedback. Invite teams to identify friction and test the revised process. Managers demonstrate the new norm by allocating investigation time and reviewing difficult disclosures fairly. Align recognition with honest reporting and verified resolution.
+
+Observe handovers and trace a sample of disclosures through decisions. Combine confidential feedback, unresolved issues by age, repeat failures and service outcomes. Compare shifts exposed to different workloads. En français, le nombre de signalements dépend aussi de la confiance dans le dispositif.
+
+**Reports double after the intervention. What would distinguish increasing trust from worsening condition?**
+
+<details><summary>Check your reasoning</summary>
+
+Compare reports per unit of exposure with independent condition observations, near-term response and later failures. More reports with stable inspected condition and earlier intervention support a change in disclosure. A deterioration in physical indicators invites another explanation. Check both before assigning cause.
+
+</details>
 
 **Organisational culture**
 
@@ -3326,6 +4360,24 @@ Set acceptance criteria, inspection or sampling plans, competence requirements a
 
 ### 10.01 · Supplier strategy, contracting and performance governance (M10-D01)
 
+#### Choose a contract and prove the fallback
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 10.01 · p. 20*
+
+A low-price calibration service controls release of several test benches. Trace what stops if delivery fails, how long reserves last and how long a substitute would take to qualify. Identify upstream laboratories used by competing bidders. Two logos may conceal one technical dependency.
+
+Specify the instruments, scope, ranges, tolerances, records and response to an out-of-tolerance result. Evaluate sample deliverables and capacity alongside competence, financial resilience, applicable requirements, working conditions and transport impact. A fixed price per defined calibration can make routine costs predictable. For uncertain remedial work, a time-based arrangement with agreed rates, approvals and a ceiling can preserve flexibility. Check incentives for unnecessary repairs or rushed acceptance.
+
+Agree clock boundaries, acceptance, data access, subcontracting, change approval, escalation and exit arrangements. Review failures jointly and coach the provider on recurring documentation gaps. Verify effectiveness on later deliveries. Recheck market changes, support withdrawal, exchange-rate exposure and viable alternatives before renewal.
+
+**A backup takes six weeks to qualify. Existing cover lasts four weeks. What must the sourcing plan address?**
+
+<details><summary>Check your reasoning</summary>
+
+At least two weeks remain exposed even if qualification begins immediately and the backup then delivers without additional delay. Verify capacity and actual lead time, begin advance qualification or arrange temporary covered service. Exercise the transfer with representative records and confirm accepted output.
+
+</details>
+
 **Supplier strategy**
 
 Map impact, time to replace, market capacity and upstream dependencies. Define proportionate specifications and review frequency. Low annual spend can coexist with a long interruption and high consequence.
@@ -3367,6 +4419,24 @@ Trace critical dependencies beyond tier one. Estimate time to exhaust usable sto
 </details>
 
 ### 10.02 · Quality assurance and supplier development (M10-D02)
+
+#### Find out whether supplier quality improved beyond sorting
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 10.02 · p. 20*
+
+An incoming shipment contains mismatched serial numbers. Record the requirement, affected lots and full population potentially exposed. Control suspect items in the receiving process, trace any units already distributed and establish responsibility for disposition. Correctly relabelling one shipment only demonstrates containment of that shipment.
+
+Follow the supplier’s creation of labels from order entry to packaging. Challenge competing explanations such as shared print queues and a wrong customer file. If concurrent jobs mix labels, agree a controlled correction, a responsible owner and a test that recreates the original conflict. Verify both positive matches and deliberately mismatched test records.
+
+Define a follow-up sample covering later lots, staff and busy periods. Compare defects arriving at receipt with defects escaping to users. Specify additional review or alternative sourcing if performance remains unacceptable. A reduction in customer complaints may result entirely from extra screening at the receiving site.
+
+**Incoming mismatches remain at 8 per 1,000. Escapes fall from 4 per 1,000 to 1 per 1,000 under the same exposure. What can be claimed?**
+
+<details><summary>Check your reasoning</summary>
+
+The observed escape rate fell by (4 − 1)/4 = 75% relative to baseline. Upstream mismatch incidence is unchanged. Check detection methods and uncertainty, then verify the supplier’s process correction before relaxing receiving controls.
+
+</details>
 
 **Supplier quality**
 
@@ -3462,6 +4532,24 @@ Identify alternatives and define investment criteria aligned with strategy, serv
 
 ### 11.01 · Forecasting, capacity and uncertainty (M11-D01)
 
+#### Backtest a demand forecast at the actual decision horizon
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 11.01 · p. 21*
+
+A service orders capacity two months ahead. Count eligible requests by month, including unmet demand and removing repeat submissions. Separate peak and routine work. Reconcile requests with completed jobs and waiting lists. Record changes in eligibility or technology that might break historical comparability.
+
+Suppose demand from January through May is 80, 90, 100, 110 and 120 jobs. At the end of February a two-month trailing mean predicts April at (80 + 90)/2 = 85. At the end of March the same rule predicts May at (90 + 100)/2 = 95. Define error as actual minus forecast. Both errors are +25, so mean absolute error is (25 + 25)/2 = 25 jobs. Positive average error warns of underforecasting.
+
+A trend of ten extra jobs per month predicts 90 + 2 × 10 = 110 and 100 + 2 × 10 = 120. It wins these two tests. Two test points offer weak evidence about seasonality. Extend the rolling test, compare the cost of shortages and excess, and inspect unusual periods. A new vendor’s self-service product may remove simple requests and increase average handling time for those remaining.
+
+**If the product removes 20 of 120 jobs but average handling rises from one hour to 1.3 hours, can staffing fall proportionally?**
+
+<details><summary>Check your reasoning</summary>
+
+The previous workload was 120 × 1 = 120 hours. The new one is 100 × 1.3 = 130 hours. At 50 currency units per productive hour the direct workload cost rises from 6,000 to 6,500 before licences and implementation. Test the service deadline against peak staffing and validate vendor claims in a pilot.
+
+</details>
+
 **Demand forecasting**
 
 Move the forecast origin through time. Fit only to information then available and score predictions at the actual decision horizon. Compare a seasonal baseline, bias and cost of shortage. Avoid future data leakage.
@@ -3503,6 +4591,24 @@ Define error as actual minus forecast. Errors are 10, 20 and −30. Mean error i
 </details>
 
 ### 11.02 · CAPEX planning and investment governance (M11-D02)
+
+#### Price the option to wait
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 11.02 · p. 21*
+
+A depot can expand now or pay for a study and decide later. Establish mandatory continuity and environmental conditions first. Screen shift changes, shared capacity, staged purchases and expansion against these conditions. Ask users about service access, assess local disruption and verify staff, power and funding dependencies. The following comparison assumes both shortlisted approaches pass.
+
+Use incremental present values in thousands relative to continuing the existing service. Immediate expansion gives +80 if demand is high and −40 otherwise. A scenario assessment assigns high demand probability 0.6. Expected net benefit is 0.6 × 80 + 0.4 × (−40) = 32. Assume an ideal study reveals demand before commitment. Delayed expansion gives +60 in the high state after delay costs. In the low state, cancellation gives zero. The study costs 5 in either case.
+
+Work backwards. At the later decision choose expansion only in the high state. Waiting gives 0.6 × 60 + 0.4 × 0 − 5 = 31. Immediate investment leads by 1. Test probability, study accuracy and delivery risk before recommending a narrow winner. Record funding year, change triggers and the benefit owner. Compare actual service, constraints, costs and outcomes with the approved investment plan after delivery.
+
+**At what high-demand probability p do the two choices tie under those assumptions?**
+
+<details><summary>Check your reasoning</summary>
+
+Immediate value is 80p − 40(1 − p) = 120p − 40. Waiting gives 60p − 5. Equality requires 60p = 35, hence p = 35/60 ≈ 58.33%. Below that threshold waiting beats immediate investment, but compare doing nothing too if feasible. An imperfect study requires a revised decision tree.
+
+</details>
 
 **Capital appraisal**
 
@@ -3598,6 +4704,24 @@ Use activity quantities and validated unit costs for labour, materials, energy, 
 
 ### 12.01 · Whole-life value, decision analysis and constraints (M12-D01)
 
+#### Show whose value changes the decision
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 12.01 · p. 22*
+
+A public service compares a central depot with a distributed network. Leadership wants affordable continuity. Remote users value access, staff value manageable journeys and communities value reduced emissions. Document how consultation changes the criteria. Check mandatory coverage, risk limits and resource constraints first. Consider build impacts, operating journeys, maintenance, future adaptation, renewal and disposal on the same horizon.
+
+For illustration, translate each criterion to a scale from 0 to 100 with agreed worst and best anchors. Higher is better. Central scores 90 for whole-life affordability, 50 for access and 80 for environmental performance. Distributed scores 60, 90 and 70. Stakeholders assign weights 0.5, 0.3 and 0.2 to the respective full improvements. This additive model assumes the trade-offs are acceptable and the criteria do not count the same benefit twice.
+
+Central scores 0.5 × 90 + 0.3 × 50 + 0.2 × 80 = 76. Distributed scores 0.5 × 60 + 0.3 × 90 + 0.2 × 70 = 71. A score of 76 is a preference under those assumptions. It is neither a financial return nor evidence that a facility delivers 76% of its potential. Record disputed impacts and monitor actual journeys, service and cost over time.
+
+**Access becomes more important. Move 0.1 of weight from affordability to access. Does the preference change?**
+
+<details><summary>Check your reasoning</summary>
+
+Central now scores 0.4 × 90 + 0.4 × 50 + 0.2 × 80 = 72. Distributed scores 0.4 × 60 + 0.4 × 90 + 0.2 × 70 = 74. The ranking reverses. Explain the contested trade-off to the decision authority and verify whether minimum access belongs among the mandatory constraints.
+
+</details>
+
 **Whole-life value**
 
 Define criteria that do not double count, anchor worst and best performance, and agree the value of moving between those anchors. Assess sensitivity and check that compensation between criteria is acceptable.
@@ -3621,6 +4745,42 @@ For service weight w, A scores 40 + 40w and B scores 90 − 30w. Equality occurs
 </details>
 
 ### 12.02 · Discounted whole-life cost, EAC and model assurance (M12-D02)
+
+#### Model a cost shock that changes several assumptions together
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 12.02, p. 22 · extension to the two-year overhaul example*
+
+A support withdrawal can raise future servicing costs and remove the market for the equipment at the same time. A sensitivity check changing one input while fixing all others can miss the combined exposure. At the original investment date, compare two mutually exclusive, illustrative scenarios. Keep the two-year horizon and 5% real rate. Use constant purchasing power and year-end payments.
+
+Under continued support, initial purchase and commissioning cost 10,500. Annual operation and service cost 2,500. Removal is 400 and the sale returns 900 at the end of year two. Present cost is 10,500 + 2,500 ÷ 1.05 + (2,500 + 400 − 900) ÷ 1.05² = 14,695.01. Under withdrawal before year one, annual cost becomes 2,800 and no sale proceeds are available. Present cost is 10,500 + 2,800 ÷ 1.05 + (2,800 + 400) ÷ 1.05² = 16,069.16.
+
+If the withdrawal probability is assumed to be 20%, expected present cost is 0.80 × 14,695.01 + 0.20 × 16,069.16 ≈ 14,969.84. The adverse scenario still needs funding if it happens. Ask where the probability came from, what evidence would change it and whether continued use remains feasible after withdrawal. Avoid adding another allowance for the same modelled losses. La moyenne pondérée ne finance pas le scénario défavorable.
+
+**Another feasible option has a certain present cost of 15,000 and equivalent service. Which probability would reverse the expected-cost ranking?**
+
+<details><summary>Check your reasoning</summary>
+
+Let p be the probability of withdrawal. Set 14,695.01 + p × (16,069.16 − 14,695.01) equal to 15,000. The gap of 304.99 divided by the increase of 1,374.15 gives approximately 22.2%. Above that threshold, the certain option has lower expected cost. Separate this calculation from a decision about tolerable exposure, funding or continuity.
+
+</details>
+
+#### Reconcile an overhaul estimate and revise whole-life cost
+
+*Diploma · IAM Qualifications Syllabi v2.0 · 12.02 · p. 22*
+
+Create an activity breakdown with date, quantity, unit, source and uncertainty. Reconcile technician time to approved work orders and material issues to returns and invoices. Check whether labour rates already include overhead. Ask supervisors why abnormal hours occurred before extrapolating them. Specify the basis for asset value, distinguishing an accounting balance from a recoverable disposal receipt.
+
+A two-year service option costs 10,000 to acquire and 500 to commission now. Each year operation costs 1,000 plus ten services. Each service needs two hours at 60 and parts at 30, or 2 × 60 + 30 = 150. Annual expenditure is 1,000 + 10 × 150 = 2,500. Removal costs 400 at the end of year two and a buyer pays 900 then. All amounts use constant purchasing power with an illustrative real rate of 5%.
+
+Present cost is 10,500 + 2,500/1.05 + (2,500 + 400 − 900)/1.05² = 10,500 + 2,380.95 + 1,814.06 = 14,695.01. Keep unrounded amounts until the end. At year one, actual service cost is 180 per job. Check volume, work mix, price and efficiency separately. Keep the approved baseline and record actuals alongside the latest forecast.
+
+**If the higher unit cost persists in year two, how far does the revised total move on the original valuation date?**
+
+<details><summary>Check your reasoning</summary>
+
+Each year adds 10 × (180 − 150) = 300. The present increase is 300/1.05 + 300/1.05² ≈ 557.82. Using unrounded components gives 15,252.83 total. At the year-one decision date only future differences matter. Test a lost disposal receipt and correlated cost increases separately. Assign a reviewer to refresh the rates and record when a one-off event should be excluded.
+
+</details>
 
 **Cost model revision**
 
@@ -3658,7 +4818,7 @@ IAM syllabus 12.01–12.02
 
 <details><summary>Compare your answer</summary>
 
-Divide each present cost by its annuity factor. A gives 120/2.72325 = 44.06 annually and B gives 180/4.32948 = 41.58. B has lower annual cost. Verify that repeating cycles remains realistic. If a programme ends after three years, explicitly value B’s remaining service or sale proceeds instead.
+Divide each present cost by its annuity factor. A gives 44.07 annually using the unrounded three-year annuity factor and B gives 180/4.32948 = 41.58. B has lower annual cost. Verify that repeating cycles remains realistic. If a programme ends after three years, explicitly value B’s remaining service or sale proceeds instead.
 
 </details>
 

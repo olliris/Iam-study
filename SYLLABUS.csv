@@ -1,59 +1,59 @@
 topic,scope,pages,capability,lessons,items,historical_rating,review,evidence
 1.01,Certificate+Diploma,4–5,Traceability of objectives,"M1-L01, M1-D01",10,C,reviewed,Trace-101-A/B/C
-1.02,Certificate+Diploma,4–5,Scope of the management system,"M1-L02, M1-L03, M1-L10, M1-D02",17,C,pending,
-1.03,Certificate+Diploma,4–5,Investment impact,"M1-L04, M1-L11, M1-D03",11,C,pending,
-1.04,Certificate+Diploma,4–5,Operating resource plan,"M1-L05, M1-D04",6,C,pending,
-1.05,Certificate+Diploma,4–5,Supplier acceptance,"M1-L06, M1-D05",6,C,pending,
-1.06,Certificate+Diploma,4–5,Life-cycle transition,"M1-L07, M1-D06",7,C,pending,
-1.07,Certificate+Diploma,4–5,Residual exposure,"M1-L08, M1-D07",6,C,pending,
-1.08,Certificate+Diploma,4–5,Information requirements,"M1-L09, M1-D08",8,C,pending,
-2.01,Certificate+Diploma,6–7,Context analysis,"M2-L01, M2-D01",6,P,pending,
-2.02,Certificate+Diploma,6–7,Policy evaluation,"M2-L02, M2-D02",6,P,pending,
-2.03,Certificate+Diploma,6–7,Strategic direction,"M2-L03, M2-D03",8,C,pending,
-2.04,Certificate+Diploma,6–7,Portfolio feasibility,"M2-L04, M2-D04",8,P,pending,
-2.05,Certificate+Diploma,6–7,AMP communication,"M2-L05, M2-D05",9,C,pending,
-3.01,Certificate+Diploma,8–10,Option screening,"M3-L01, M3-D01",6,C,pending,
-3.02,Certificate+Diploma,8–10,Functional need,"M3-L02, M3-D02",6,C,pending,
-3.03,Certificate+Diploma,8–10,Procurement route,"M3-L03, M3-D03",7,P,pending,
-3.04,Certificate+Diploma,8–10,Stock positioning,"M3-L04, M3-D04",9,C,pending,
-3.05,Certificate+Diploma,8–10,Rationalisation,"M3-L05, M3-D05",5,P,pending,
-3.06,Certificate+Diploma,8–10,Work execution,"M3-L06, M3-D06",5,C,pending,
-3.07,Certificate+Diploma,8–10,Cost assurance,"M3-L07, M3-D07",11,C,pending,
-4.01,Certificate+Diploma,11,Barrier assessment,"M4-L01, M4-L02, M4-L03, M4-D01",22,P,pending,
-4.02,Certificate+Diploma,11,Contingency readiness,"M4-L04, M4-D02",7,C,pending,
-4.03,Certificate+Diploma,11,Stewardship,"M4-L05, M4-D03",5,C,pending,
-5.01,Certificate+Diploma,12,Strategic funding,"M5-L01, M5-D01",6,P,pending,
-5.02,Certificate+Diploma,12,Investment comparison,"M5-L02, M5-L03, M5-D02",23,C,pending,
-5.03,Certificate+Diploma,12,Financial control,"M5-L04, M5-D03",7,C,pending,
-5.04,Certificate+Diploma,12,Business justification,"M5-L05, M5-D04",7,C,pending,
-6.01,Diploma,13,Replacement timing,"M6-L01, M6-D01",6,P,pending,
-6.02,Diploma,13,Common cause,"M6-L02, M6-D02",6,P,pending,
-6.03,Diploma,13,Policy conflict,"M6-L03, M6-D03",6,P,pending,
-6.04,Diploma,13,Financial judgement,"M6-L04, M6-D04",6,P,pending,
-6.05,Diploma,13,Portfolio judgement,"M6-L05, M6-D05",7,P,pending,
-6.06,Diploma,13,Change judgement,"M6-L06, M6-D06",6,P,pending,
-6.07,Diploma,13,Value judgement,"M6-L07, M6-D07",7,P,pending,
-6.08,Diploma,13,Failure judgement,"M6-L08, M6-D08",7,P,pending,
-6.09,Diploma,13,Migration judgement,"M6-L09, M6-D09",7,P,pending,
-6.10,Diploma,13,Supplier judgement,"M6-L10, M6-D10",6,P,pending,
-7.01,Diploma,14–15,Information governance,"M7-L01, M7-D01",6,P,pending,
-7.02,Diploma,14–15,Condition standards,"M7-L02, M7-D02",7,C,pending,
-7.03,Diploma,14–15,System integration,"M7-L03, M7-D03",6,P,pending,
-7.04,Diploma,14–15,Information delivery,"M7-L04, M7-L05, M7-D04",9,C,pending,
-8.01,Diploma,16–18,Sustainable service,"M8-L01, M8-D01",5,P,pending,
-8.02,Diploma,16–18,Maintenance effectiveness,"M8-L02, M8-L03, M8-D02",19,C,pending,
-8.03,Diploma,16–18,Capacity balance,"M8-L04, M8-D03",5,C,pending,
-8.04,Diploma,16–18,Responsible retirement,"M8-L05, M8-D04",5,P,pending,
-8.05,Diploma,16–18,Performance review,"M8-L06, M8-D05",13,C,pending,
-8.06,Diploma,16–18,Causal investigation,"M8-L07, M8-D06",5,C,pending,
-8.07,Diploma,16–18,Quality assurance,"M8-L08, M8-D07",5,C,pending,
-8.08,Diploma,16–18,Competence deployment,"M8-L09, M8-D08",5,C,pending,
-8.09,Diploma,16–18,Compliance assurance,"M8-L10, M8-D09",5,P,pending,
-9.01,Diploma,19,Organisational design,"M9-L01, M9-L02, M9-D01",11,P,pending,
-9.02,Diploma,19,Organisational culture,"M9-L03, M9-D02",9,C,pending,
-10.01,Diploma,20,Supplier strategy,"M10-L01, M10-L02, M10-D01",12,C,pending,
-10.02,Diploma,20,Supplier quality,"M10-L03, M10-D02",8,P,pending,
-11.01,Diploma,21,Demand forecasting,"M11-L01, M11-L02, M11-D01",17,C,pending,
-11.02,Diploma,21,Capital appraisal,"M11-L03, M11-D02",6,P,pending,
-12.01,Diploma,22,Whole-life value,"M12-L01, M12-D01",7,P,pending,
-12.02,Diploma,22,Cost model revision,"M12-L02, M12-L03, M12-D02",17,C,pending,
+1.02,Certificate+Diploma,4–5,Scope of the management system,"M1-L02, M1-L03, M1-L10, M1-D02",17,C,reviewed,"M1-L02 · M1-L02, L03, L10 and D02 · asset, discipline, system and profession, ownership boundary, cross-functional authority, leased interfaces and governance evidence, p. 4 · M1-D02-Q1 / M1-L10 · Does the certificate establish excellence? / M1-L03 · Audit a digital service against the 2024 changes"
+1.03,Certificate+Diploma,4–5,Investment impact,"M1-L04, M1-L11, M1-D03",11,C,reviewed,"M1-L04 · M1-L04, L11 and D03 · benefits, service constraints, risk and incremental cost, five-year discounting and reversal after extra visit, p. 4 · M1-D03-Q1"
+1.04,Certificate+Diploma,4–5,Operating resource plan,"M1-L05, M1-D04",6,C,reviewed,"M1-L05 · M1-L05 and D04 · weekly capacity, work and resource schedules, refurbishment slippage, performance, extension and retirement controls, p. 4 · M1-D04-Q1"
+1.05,Certificate+Diploma,4–5,Supplier acceptance,"M1-L06, M1-D05",6,C,reviewed,"M1-L06 · M1-L06 and D05 · supplier selection, service and goods conditions, clocks, substitutions, evidence, monitoring and exit, p. 4 · M1-D05-Q1"
+1.06,Certificate+Diploma,4–5,Life-cycle transition,"M1-L07, M1-D06",7,C,reviewed,"M1-L07 · M1-L07 and D06 · need through specification, acquisition, readiness, repair, renewal, disposal and end-to-end throughput, p. 4 · M1-D06-Q1"
+1.07,Certificate+Diploma,4–5,Residual exposure,"M1-L08, M1-D07",6,C,reviewed,"M1-L08 · M1-L08 and D07 · risk scenarios, control verification, legal, regulatory, ethical and social consequences of service relocation, p. 5 · M1-D07-Q1"
+1.08,Certificate+Diploma,4–5,Information requirements,"M1-L09, M1-D08",8,C,reviewed,"M1-L09 · M1-L09 and D08 · strategy to data requirements, status freshness, permissions, interface delay, event replay and recovery, p. 5 · M1-D08-Q1"
+2.01,Certificate+Diploma,6–7,Context analysis,"M2-L01, M2-D01",6,P,reviewed,"M2-L01 · M2-L01 and D01 · shaping corporate goals, policy alignment, governance authority, stakeholder constraints and external trends, p. 6 · M2-D01-Q1"
+2.02,Certificate+Diploma,6–7,Policy evaluation,"M2-L02, M2-D02",6,P,reviewed,"M2-L02 · M2-L02 and D02 · policy options and criteria, stakeholder consequences, expert evidence, deployment and strategy evaluation, p. 6 · M2-D02-Q1"
+2.03,Certificate+Diploma,6–7,Strategic direction,"M2-L03, M2-D03",8,C,reviewed,"M2-L03 · M2-L03 and D03 · policy to SAMP, service gap with condition and demand forecasts, risks, constraints, external trends and Saturday access, p. 7 · M2-D03-Q1"
+2.04,Certificate+Diploma,6–7,Portfolio feasibility,"M2-L04, M2-D04",8,P,reviewed,"M2-L04 · M2-L04 and D04 · related portfolios, demand, criticality, timing, CAPEX and OPEX, whole-life scope, market research, information systems, management rehearsal and review, p. 7 · M2-D04-Q1"
+2.05,Certificate+Diploma,6–7,AMP communication,"M2-L05, M2-D05",9,C,reviewed,"M2-L05 · M2-L05 and D05 · group rationale, specific policy, quality, work volumes and contracted services, indicators and feedback on planning and communication, p. 7 · M2-D05-Q1"
+3.01,Certificate+Diploma,8–10,Option screening,"M3-L01, M3-D01",6,C,reviewed,"M3-L01 · Cross-stage access, repair, renewal, retirement and cost threshold · Field-M3-D01-1"
+3.02,Certificate+Diploma,8–10,Functional need,"M3-L02, M3-D02",6,C,reviewed,"M3-L02 · Strategic need, performance gap, investment case, commissioning risk, installed identity and handover · Field-M3-D02-1"
+3.03,Certificate+Diploma,8–10,Procurement route,"M3-L03, M3-D03",7,P,reviewed,"M3-L03 · Market route, policy constraints, design resources, offer evaluation, negotiation and contract review · Field-M3-D03-1"
+3.04,Certificate+Diploma,8–10,Stock positioning,"M3-L04, M3-D04",9,C,reviewed,"M3-L04 · Condition vs function, intervention window, spare distribution, revision control and life extension · Field-M3-D04-1 / M3-D04 · A repairable spare is also a future return"
+3.05,Certificate+Diploma,8–10,Rationalisation,"M3-L05, M3-D05",5,P,reviewed,"M3-L05 · Combined service capacity, portfolio overlap, sale timing, spares, controlled disposal and benefit check · Field-M3-D05-1"
+3.06,Certificate+Diploma,8–10,Work execution,"M3-L06, M3-D06",5,C,reviewed,"M3-L06 · Strategy and context, calendar, skill constraints, urgent work, displaced risk and feedback · Field-M3-D06-1"
+3.07,Certificate+Diploma,8–10,Cost assurance,"M3-L07, M3-D07",11,C,reviewed,"M3-L07 · Cost-model selection, asset values, ledger reconciliation, uncertain access costs and improvement review · Field-M3-D07-1"
+4.01,Certificate+Diploma,11,Barrier assessment,"M4-L01, M4-L02, M4-L03, M4-D01",22,P,reviewed,"M4-L01 · Risk scenario, enterprise escalation, control design and comparison of observed failure rates · Field-M4-D01-1"
+4.02,Certificate+Diploma,11,Contingency readiness,"M4-L04, M4-D02",7,C,reviewed,"M4-L04 · Service interruption, fallback resource availability, activation, sequential time and retest · Field-M4-D02-1"
+4.03,Certificate+Diploma,11,Stewardship,"M4-L05, M4-D03",5,C,reviewed,"M4-L05 · KPI definition, evidence sampling, software change, stewardship and decision ownership · Field-M4-D03-1"
+5.01,Certificate+Diploma,12,Strategic funding,"M5-L01, M5-D01",6,P,reviewed,"M5-L01 · Criticality, user demand, changing obligations, loss of support, service shortfall and timing · Field-M5-D01-1"
+5.02,Certificate+Diploma,12,Investment comparison,"M5-L02, M5-L03, M5-D02",23,C,reviewed,"M5-L02 · Feasible options, incremental discounted savings, payback limits and adverse service-cost scenario · Field-M5-D02-1"
+5.03,Certificate+Diploma,12,Financial control,"M5-L04, M5-D03",7,C,reviewed,"M5-L04 · Resources, flexed benchmark, spending and volume variance, unfinished work and final forecast · Field-M5-D03-1"
+5.04,Certificate+Diploma,12,Business justification,"M5-L05, M5-D04",7,C,reviewed,"M5-L05 · Strategic service need, competing delivery routes, ownership, benefit duplication and gates · Field-M5-D04-1"
+6.01,Diploma,13,Replacement timing,"M6-L01, M6-D01",6,P,reviewed,"M6-D01 · Common horizon, terminal proceeds threshold, transition and disposal · Field-M6-D01-1"
+6.02,Diploma,13,Common cause,"M6-L02, M6-D02",6,P,reviewed,"M6-D02 · Shared utility risk, conditional probability, tolerance and independent fallback · Field-M6-D02-1"
+6.03,Diploma,13,Policy conflict,"M6-L03, M6-D03",6,P,reviewed,"M6-D03 · Ownership, utilisation denominator, strategic reserve and conflict resolution · Field-M6-D03-1"
+6.04,Diploma,13,Financial judgement,"M6-L04, M6-D04",6,P,reviewed,"M6-D04 · Cashable benefit threshold, discounted support costs, substituting labour and funding limit · Field-M6-D04-1"
+6.05,Diploma,13,Portfolio judgement,"M6-L05, M6-D05",7,P,reviewed,"M6-D05 · Arrival forecast, reserve, latest commitment date, indivisibility and outage competition · Field-M6-D05-1"
+6.06,Diploma,13,Change judgement,"M6-L06, M6-D06",6,P,reviewed,"M6-D06 · Delegation, representative shift trial, escalation, adoption and rollback · Field-M6-D06-1"
+6.07,Diploma,13,Value judgement,"M6-L07, M6-D07",7,P,reviewed,"M6-D07 · Weight crossover, stakeholder preferences, non-compensable threshold and uncertainty · Field-M6-D07-1"
+6.08,Diploma,13,Failure judgement,"M6-L08, M6-D08",7,P,reviewed,"M6-D08 · Failure mechanism, intervention margin, monitoring and separation of concurrent changes · Field-M6-D08-1 / M6-D08 · Separate the effect of a revised task from a change of material"
+6.09,Diploma,13,Migration judgement,"M6-L09, M6-D09",7,P,reviewed,"M6-D09 · Source relationships, qualifying event logic, due dates, reconciliation and rollback · Field-M6-D09-1"
+6.10,Diploma,13,Supplier judgement,"M6-L10, M6-D10",6,P,reviewed,"M6-D10 · Provider failure, record portability, verified throughput and backlog recovery · Field-M6-D10-1"
+7.01,Diploma,14–15,Information governance,"M7-L01, M7-D01",6,P,reviewed,"M7-D01 · Strategic and operational data needs, roles, quality denominators and improvement roadmap · Field-M7-D01-1"
+7.02,Diploma,14–15,Condition standards,"M7-L02, M7-D02",7,C,reviewed,"M7-D02 · Defects and failure, calibrated grades, rate denominator, utilisation and service horizon · Field-M7-D02-1 / M7-D02 · Calibrate the people assigning condition grades"
+7.03,Diploma,14–15,System integration,"M7-L03, M7-D03",6,P,reviewed,"M7-D03 · Business requirements, idempotency, human factors, lifecycle cost and post-launch monitoring · Field-M7-D03-1"
+7.04,Diploma,14–15,Information delivery,"M7-L04, M7-L05, M7-D04",9,C,reviewed,"M7-D04 · Coding effects, exposure, bounded uncertainty, controlled publication and handover · Field-M7-D04-1"
+8.01,Diploma,16–18,Sustainable service,"M8-L01, M8-D01",5,P,reviewed,"M8-D01 · M8-D01 p. 16 · organisational commitments, stakeholder roles, life-cycle boundaries, return threshold and absolute totals · Field-M8-D01-1"
+8.02,Diploma,16–18,Maintenance effectiveness,"M8-L02, M8-L03, M8-D02",19,C,reviewed,"M8-D02 · M8-D02 p. 16 · condition and performance, warning window, work package, spare distribution, regime review and extension constraints · Field-M8-D02-1"
+8.03,Diploma,16–18,Capacity balance,"M8-L04, M8-D03",5,C,reviewed,"M8-D03 · M8-D03 p. 17 · current capacity, disruption scenario, dependent projects, parts continuity, implementation and benefit check · Field-M8-D03-1"
+8.04,Diploma,16–18,Responsible retirement,"M8-L05, M8-D04",5,P,reviewed,"M8-D04 · M8-D04 p. 17 · extension and renewal economics, ethical withdrawal, responsibilities and outcome verification · Field-M8-D04-1"
+8.05,Diploma,16–18,Performance review,"M8-L06, M8-D05",13,C,reviewed,"M8-D05 · M8-D05 p. 17 · condition, service and work baselines, progress versus impact and adjustment of plans · Field-M8-D05-1"
+8.06,Diploma,16–18,Causal investigation,"M8-L07, M8-D06",5,C,reviewed,"M8-D06 · M8-D06 p. 17 · evidence preservation, investigation roles, competing causes and controlled response across sites · Field-M8-D06-1"
+8.07,Diploma,16–18,Quality assurance,"M8-L08, M8-D07",5,C,reviewed,"M8-D07 · M8-D07 p. 17 · detect and reproduce a process fault, pilot prevention and measure recurrence independently · Field-M8-D07-1"
+8.08,Diploma,16–18,Competence deployment,"M8-L09, M8-D08",5,C,reviewed,"M8-D08 · M8-D08 pp. 17–18 · time-phased skill gap, allocation, supervision, development and resource justification · Field-M8-D08-1 / M8-D08 · Assess the person who accepts a repaired asset"
+8.09,Diploma,16–18,Compliance assurance,"M8-L10, M8-D09",5,P,reviewed,"M8-D09 · M8-D09 p. 18 · applicability, ethical and social impact, local support, audit sample, escalation and procedural correction · Field-M8-D09-1"
+9.01,Diploma,19,Organisational design,"M9-L01, M9-L02, M9-D01",11,P,reviewed,"M9-D01 · M9-D01 p. 19 · diagnose approval structure, assign authority, pilot and verify team handovers · Field-M9-D01-1"
+9.02,Diploma,19,Organisational culture,"M9-L03, M9-D02",9,C,reviewed,"M9-D02 · M9-D02 p. 19 · connect strategic benefit to incentives, change behaviour and evaluate disclosure outcomes · Field-M9-D02-1"
+10.01,Diploma,20,Supplier strategy,"M10-L01, M10-L02, M10-D01",12,C,reviewed,"M10-D01 · M10-D01 p. 20 · criticality, sourcing terms, competence, wider impacts, development and second-source qualification · Field-M10-D01-1"
+10.02,Diploma,20,Supplier quality,"M10-L03, M10-D02",8,P,reviewed,"M10-D02 · M10-D02 p. 20 · containment, cause reproduction, supplier improvement and later-lot escape measures · Field-M10-D02-1"
+11.01,Diploma,21,Demand forecasting,"M11-L01, M11-L02, M11-D01",17,C,reviewed,"M11-D01 · M11-D01 p. 21 · demand data, rolling forecast error, vendor adoption, workload, costs and service levels · Field-M11-D01-1"
+11.02,Diploma,21,Capital appraisal,"M11-L03, M11-D02",6,P,reviewed,"M11-D02 · M11-D02 p. 21 · multi-option screening, external constraints, staged value, probability threshold and benefits review · Field-M11-D02-1"
+12.01,Diploma,22,Whole-life value,"M12-L01, M12-D01",7,P,reviewed,"M12-D01 · M12-D01 p. 22 · stakeholder value, whole-life impacts, feasibility, weight sensitivity and preference reversal · Field-M12-D01-1"
+12.02,Diploma,22,Cost model revision,"M12-L02, M12-L03, M12-D02",17,C,reviewed,"M12-D02 · M12-D02 p. 22 · verified activity costs, asset value basis, discounted stages, scenario revision and periodic review · Field-M12-D02-1 / M12-D02 · Model a cost shock that changes several assumptions together"

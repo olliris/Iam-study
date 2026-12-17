@@ -64,3 +64,112 @@ assert Fraction(108,120)==Fraction(9,10)
 assert round(10800/116,2)==93.10 and round(11200/120,2)==93.33
 assert 120*95//100==114>112
 print("1.01 · coverage and missing data bounds OK")
+
+
+# IAM modules 1 and 2 • independent checks using annuity and direct costing
+from decimal import Decimal as _ia1D
+_ia1r = _ia1D('0.05')
+_ia1pv = (1 - (1 + _ia1r)**-5) / _ia1r
+assert round(3000 * _ia1pv - 12000, 2) == _ia1D('988.43')
+assert round(12000 - 3000 * _ia1pv + 1200 / (1 + _ia1r)**2, 2) == _ia1D('100.01')
+assert 40000 + 8000 * 5 - (52000 + 5000 * 5) == 3000
+assert 20000 + 4000 * 5 - (28000 + 2000 * 5) == 2000
+assert (100 - 80) * 30 + 200 == 800
+assert 42 - (5 * 5 + 3 * 5) == 2 and 42 - (5 * 5 + 2 * 5 + 4) == 3
+assert (1000 - 10 - 50) * 100 // 1000 == 94 and (1000 - 10) * 100 // 1000 == 99
+assert 60 / 10 == 6 and 60 - min(8,5) * 10 == 10
+assert 1000000 / 100 == 20000 / 2 == 10000
+assert 480 * 100 / 500 == 96 and 60 + 28 - 15 == 73 and 73 - 60 == 13
+assert 90 * 120 / 100 - 100 * 90 / 100 == 18 and 108 - 100 == 8
+assert 2 * (45000 + 600 * 12) == 104400
+assert 104400 + 30000 + 4000 + 6000 == 144400
+assert 40000 + 3 * 2 * 600 == 43600
+assert 36 + 28 - (3 * 24 - 16) == 8 and 3 * 40 - 100 == 20
+assert 240 + 120 + 100 - 400 == 60 and 400 - 240 == 160
+assert 8 * 3 == 24 and 2 * 16 - 24 == 8
+print('IAM 1.02–2.05 investment, capacity, service and resource cases OK')
+
+
+
+def verify_iam_m345():
+    assert 6000-2500*2==1000 and 6000-2500*3==-1500
+    assert (72-24*2)/2==12
+    assert (90*6+60*4,75*6+90*4)==(780,810)
+    assert (5+1+5+2,5+1+1+2)==(13,9)
+    assert (11000-600)-(12000-2400)==800
+    assert 70+18-80==8 and 80-(70-10+18)==2
+    assert (60*50+1000)/20*90+30*2*50==21000
+    assert round(2/10-1/20,3)==.15
+    assert sum([10,15,35,25,10])==95 and 95-10==85
+    assert 6/30==.2 and 26+2-(30-4-2)==4 and 28+2-(30-4-2+3)==3
+    assert [round(sum(5000*1.1**(-x) for x in (1,2))+v*1.1**(-3)-10000,2) for v in (0,3000,1500)]==[-1322.31,931.63,-195.34]
+    assert round(7000*(1-1.05**(-3))/.05-20000,2)==-937.26
+    assert 8600-(2000+75*80)==600 and 8600+25*90-10000==850
+verify_iam_m345()
+
+
+
+def verify_iam_m67():
+    from math import ceil, isclose
+    assert 90-40==50 and 90+8-55==43 and 90+8-40==58
+    a=.02+.98*.1**2
+    assert isclose(a,.0298) and isclose(a*.2,.00596) and isclose(.02+.98*.1**2*.2,.02196)
+    assert 100-8-20==72 and round(7200/92,2)==78.26 and 92-78==14
+    factor=(1-1.10**(-3))/.10
+    assert round(factor,6)==2.486852 and round((10000/factor+8000)/60,2)==200.35
+    assert round(factor*(180*60-8000),2)==6963.19
+    assert [next(m for m in range(50) if 100+g*m>cap)-4 for cap,g in [(140,5),(130,5),(130,2)]]==[5,3,12]
+    assert [(90-50*w,80-10*w) for w in [.2,.25,.3]]==[(80,78),(77.5,77.5),(75,77)]
+    assert [18-x-y for x,y in [(12,7),(8,7),(8,11)]]==[-1,3,-1]
+    assert 20+90==110 and 48+90==138 and 115-110==5 and 138-115==23
+    assert 30+4*(12-10)==38 and ceil(38/(10+5-12))==13
+    assert 198/200==.99 and round(18800/198,2)==94.95 and 188/200==.94
+    assert 300/400==.75 and 26400/300==88 and 26400/400==66
+    assert 20/10==(36-12)/12==2 and round((36-8)/12,2)==2.33
+verify_iam_m67()
+
+
+
+# IAM study cases, topics 8.01–12.02. Independent reconstruction of the numerical examples.
+from fractions import Fraction as F
+assert min(n for n in range(1,51) if F(12,n)+F(2,5)<1)==21
+assert (12*50+1500*F(2,5),1500-1200)==(1200,300)
+assert [12-sum([4,1,travel,2]) for travel in (6,2)]==[-1,3]
+assert min(36,32,30)==30
+queue=0
+for capacity in [24]*5+[30]*10:
+ queue+=28-capacity
+assert queue==0 and 5*(28-24)==20
+assert 24000+2*18000==60000 and 65000-12000==53000 and 65000-60000==5000
+assert F(8,6000)/F(6,3000)==F(2,3) and [F(t*1000,h)for t,h in [(12,3000),(36,6000)]]==[4,6]
+assert F(6,60)/F(3,150)==5 and [F(n*100,t)for n,t in [(12,300),(5,100)]]==[4,5]
+assert 18*2+6==42 and 24+20==44 and 12-8==4
+assert 6-4==2 and (4-1)*100/4==75
+demand=[80,90,100,110,120]
+for end in (1,2):
+ actual=demand[end+2]
+ assert actual-sum(demand[end-1:end+1])/2==25
+ assert actual==demand[end]+2*(demand[end]-demand[end-1])
+assert 120*50==6000 and (120-20)*F(13,10)*50==6500
+for prob in (F(3,5),F(7,12)):
+ gain=prob*80+(1-prob)*(-40)
+ delay=prob*60-5
+ assert (gain,delay)==((32,31) if prob==F(3,5) else (30,30))
+for weights,expected in [([5,3,2],[76,71]),([4,4,2],[72,74])]:
+ assert [sum(a*b for a,b in zip(weights,scores))/10 for scores in [[90,50,80],[60,90,70]]]==expected
+totals=[]
+for rate in (2*60+30,180):
+ annual=1000+10*rate
+ totals.append(sum(F(20,21)**t*cash for t,cash in enumerate([10500,annual,annual-500])))
+assert [round(x*100) for x in totals+[totals[1]-totals[0]]]==[1469501,1525283,55782]
+print('IAM 8–12 numerical study checks passed')
+
+
+assert 120/3-180/5==4
+assert round(120/sum(1.05**(-t)for t in range(1,4)),2)==44.07
+assert round(180/sum(1.05**(-t)for t in range(1,6)),2)==41.58
+assert 3-1-2-1==-1 and 7-2-(8-6)==3 and 90-4+9==95
+from fractions import Fraction
+x=Fraction(20,21)
+a,b=10500+2500*x+2000*x*x,10500+2800*x+3200*x*x
+assert round((4*a+b)/5*100)==1496984 and round(1000*(15000-a)/(b-a))==222

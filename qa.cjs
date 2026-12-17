@@ -38,7 +38,7 @@ function boot(){
  assert.equal(new Set(ls.filter(l=>l.master).map(l=>lean?l.id:l.topic)).size,lean?62:58);
  ev('for(const [id,m] of Object.entries(models)) if(currentList().some(l=>l.id===id)){reader(id);assert(root.innerHTML.includes("projection"));for(let x=m[2];x<=m[3];x+=m[5])assert(!/NaN|Infinity|undefined/.test(readModel(id,x)))}');
  const books=ls.flatMap(l=>(l.book||[]).map((b,j)=>({id:l.id,j,b})));
- assert.equal(books.length,lean?30:13);
+ assert.equal(books.length,77);
  for(const {id,j,b} of books){
   ev('home()');
   assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.title)+'))'));
@@ -46,8 +46,8 @@ function boot(){
   assert(ev('root.innerHTML.includes("reading-'+id+'-'+j+'")'));
   assert(ev('root.innerHTML.includes(safe('+JSON.stringify(b.answer)+'))'));
  }
- assert.equal(qs.length,lean?451:480);
- for(const q of qs.filter(x=>['D01','M1-L01','M1-D01'].includes(x.lesson))){
+ assert.equal(qs.length,480);
+ for(const q of qs.filter(x=>["Case-M1-D01", "Case-M12-D02", "Field-M1-D01-1", "Field-M1-D01-2", "Field-M10-D01-1", "Field-M10-D02-1", "Field-M11-D01-1", "Field-M11-D02-1", "Field-M12-D01-1", "Field-M12-D02-1", "Field-M3-D01-1", "Field-M3-D02-1", "Field-M3-D03-1", "Field-M3-D04-1", "Field-M3-D05-1", "Field-M3-D06-1", "Field-M3-D07-1", "Field-M4-D01-1", "Field-M4-D02-1", "Field-M4-D03-1", "Field-M5-D01-1", "Field-M5-D02-1", "Field-M5-D03-1", "Field-M5-D04-1", "Field-M6-D01-1", "Field-M6-D02-1", "Field-M6-D03-1", "Field-M6-D04-1", "Field-M6-D05-1", "Field-M6-D06-1", "Field-M6-D07-1", "Field-M6-D08-1", "Field-M6-D09-1", "Field-M6-D10-1", "Field-M7-D01-1", "Field-M7-D02-1", "Field-M7-D03-1", "Field-M7-D04-1", "Field-M8-D01-1", "Field-M8-D02-1", "Field-M8-D03-1", "Field-M8-D04-1", "Field-M8-D05-1", "Field-M8-D06-1", "Field-M8-D07-1", "Field-M8-D08-1", "Field-M8-D09-1", "Field-M9-D01-1", "Field-M9-D02-1", "M1-D01-Q1", "M1-D02-Q1", "M1-D03-Q1", "M1-D04-Q1", "M1-D05-Q1", "M1-D06-Q1", "M1-D07-Q1", "M1-D08-Q1", "M1-Q001", "M1-Q002", "M1-Q033", "M2-D01-Q1", "M2-D02-Q1", "M2-D03-Q1", "M2-D04-Q1", "M2-D05-Q1", "Trace-101-A", "Trace-101-B", "Trace-101-C"].includes(x.id))){
   assert.equal(q.reasons.length,q.options.length);
   const c=ev('contrast('+JSON.stringify(q)+')');
   q.reasons.forEach((v,j)=>{if(j!==q.answer)assert(c.includes(ev('safe('+JSON.stringify(v)+')')))});
