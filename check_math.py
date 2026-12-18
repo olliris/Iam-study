@@ -173,3 +173,48 @@ from fractions import Fraction
 x=Fraction(20,21)
 a,b=10500+2500*x+2000*x*x,10500+2800*x+3200*x*x
 assert round((4*a+b)/5*100)==1496984 and round(1000*(15000-a)/(b-a))==222
+
+def verify_m1_applications():
+    from fractions import Fraction as F
+    assert (100-60)*30+200==1400
+    assert 100*(1000-30-20)/1000==95
+    assert [n for n in range(10) if n*9==26-6+n*4]==[4]
+    shifts=[8,8,6,6]
+    assert sum(shifts)//6==4 and min(shifts)>=2*3
+    assert 40-(38+36-35)==1
+    assert F(8,100)*F(30,100)==F(24,1000)
+verify_m1_applications()
+
+
+def _iam_module2_questions():
+    # M2-Q015: monthly versus quarterly performance
+    from fractions import Fraction
+    readiness=[93,96,98]
+    assert sum(v<95 for v in readiness)==1 and round(sum(readiness)/3,2)==95.67
+    # Case-M2-D04: annual totals before checking access
+    assert (3*40-100,130-3*40)==(20,10) and Fraction(130-100,100)==Fraction(3,10)
+    # Case-M2-D05: exposure-specific rate change
+    old,new=[Fraction(8*1000,h) for h in (1000,2000)]
+    assert (old,new)==(8,4) and (old-new)/old==Fraction(1,2)
+    # Field-M2-D04-2: find the first feasible whole hour of transfer
+    feasible=[h for h in range(76) if 30+45-h<=60 and 20+h<=60]
+    assert min(feasible)==15 and max(feasible)==40 and 120-(30+45+20)==25
+_iam_module2_questions()
+print('IAM module 2 reviewed questions · monthly thresholds, capacity and rate comparisons OK')
+
+
+def verify_iam3_bank():
+    from decimal import Decimal as D
+    for buy,annual,years,resale,key in [(24000,3000,6,4000,38000),(35000,6000,5,5000,60000),(18000,4500,4,2000,34000),(60000,8000,7,10000,106000),(12000,2000,3,1500,16500),(45000,7000,8,6000,95000)]:
+        assert sum([buy]+[annual]*years+[-resale])==key
+    assert (6*2+4,30+30)==(16,60)
+    assert (D(1100)-D(550))/D('1.10')==500
+    assert [110+3*2*i-(90+8*2*i) for i in range(4)]==[20,10,0,-10]
+    assert 90+8*2*2==122 and 2+2-3==1
+    assert (200000//4,60000-200000//4)==(50000,10000)
+    assert [round(100*x/y,1) for x,y in [(30,40),(36,40),(30,35),(30,48)]]==[75,90,85.7,62.5]
+    assert D('1.21')/D('1.10')**2==1
+    assert 8*3+6-(19+14-5)==2
+    assert round(10000+2000/1.05+1000/1.05**2)==12812
+verify_iam3_bank()
+
