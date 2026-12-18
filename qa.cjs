@@ -21,6 +21,7 @@ let backup;
 function boot(){
  const ctx=vm.createContext({document:{getElementById:get,addEventListener(){},createElement(){return {click(){}}}},
  window:{scrollTo(){},addEventListener(){}},localStorage:{getItem:k=>mem[k],setItem:(k,v)=>mem[k]=v},clearInterval(){},setInterval(){},setTimeout(){},confirm(){return true},alert(m){throw Error(m)},Blob,URL:{createObjectURL(b){backup=b;return 'blob:test'}},console,assert});
+ if(fs.existsSync('figures.js'))vm.runInContext(read('figures.js'),ctx);
  vm.runInContext(src,ctx);
  return s=>lean?ctx.evaluate(s):vm.runInContext(s,ctx)
 }

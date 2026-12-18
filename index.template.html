@@ -1,100 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asset Management | Study Lab</title><style>
-:root{color-scheme:light;--bg:#f4f6f7;--panel:#fff;--ink:#172a38;--muted:#597080;--line:#dce4e8;--accent:#17645d;--accent2:#e8f4ef;--bad:#9d3838;--good:#17645d;--radius:14px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}header{background:#173744;color:#fff;padding:22px max(18px,calc((100vw - 1060px)/2));}header h1{font-size:clamp(23px,4vw,36px);margin:0;letter-spacing:-.7px}header p{margin:3px 0;color:#d4e5e9;font-size:14px}nav{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}nav .nav-inner{max-width:1060px;margin:auto;padding:8px 14px;display:flex;gap:7px;overflow-x:auto}button,select,input{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:var(--panel);color:var(--ink);font-weight:600;line-height:1.35;min-height:44px}button:hover{border-color:var(--accent)}button.primary,button.active{background:var(--accent);border-color:var(--accent);color:white}button:disabled{opacity:.5;cursor:default}main{max-width:1060px;margin:0 auto;padding:24px 18px 60px}h2{font-size:25px;line-height:1.3;margin:0 0 12px}h3{font-size:19px;margin:0 0 8px}h4{margin:15px 0 4px}p{margin:8px 0 14px}.muted,small{color:var(--muted)}.eyebrow{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--accent)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.grid .panel{margin:0}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:15px 0}.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px}.stat b{font-size:25px;display:block;line-height:1.3}.bar{height:8px;background:#dfe7ea;border-radius:20px;overflow:hidden;margin:6px 0 10px}.bar span{display:block;height:100%;background:var(--accent);border-radius:20px}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.tag{display:inline-block;background:var(--accent2);color:var(--accent);padding:2px 8px;border-radius:5px;font-size:12px;font-weight:650;margin-right:5px}.note{border-left:3px solid var(--accent);padding:10px 14px;background:var(--accent2);margin:14px 0;border-radius:0 8px 8px 0}.trap{background:#faf1e6;border-color:#ad7636}.qopt{display:block;width:100%;text-align:left;margin:8px 0;font-weight:500;min-height:52px;padding:13px}.qopt.chosen{border:2px solid var(--accent);background:var(--accent2)}.qopt.correct{border:2px solid var(--good);background:#dff1e7}.qopt.wrong{border:2px solid var(--bad);background:#fae4e3}.result-good{color:var(--good);font-weight:700}.result-bad{color:var(--bad);font-weight:700}.lesson{border-top:1px solid var(--line);padding:16px 0}.lesson summary{cursor:pointer;font-weight:650}.lesson summary small{font-weight:400}.lesson[open] summary{margin-bottom:13px}.question-title{font-size:21px;font-weight:650;line-height:1.4;margin:15px 0}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.module-title{font-weight:700;font-size:18px;line-height:1.35}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px 7px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--muted)}a{color:var(--accent);overflow-wrap:anywhere}select,input[type=search]{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:10px;min-height:44px;max-width:100%}.flash{min-height:200px;display:grid;place-items:center;text-align:center;padding:25px;cursor:pointer}.flash b{font-size:24px}.qmap{display:flex;flex-wrap:wrap;gap:5px}.qmap button{min-width:36px;min-height:36px;padding:6px;font-size:13px}.qmap button.answered{background:var(--accent2)}.qmap button.flag{outline:2px solid #ad7636}.qmap button.current{border:2px solid var(--accent)}.footer{margin-top:30px;font-size:13px;color:var(--muted)}@media(max-width:600px){main{padding:17px 12px 40px}.panel{padding:15px}.nav-inner button{white-space:nowrap;padding:9px 12px}.grid{grid-template-columns:1fr}.question-title{font-size:19px}}
-
-/* Reading, revision and comparison */
-.guide{background:var(--accent2);padding:1rem 1.15rem;border-radius:12px;border-inline-start:4px solid var(--accent);margin:1rem 0}
-.guide p,.seminar p{margin:.65rem 0}
-.guide small,.seminar small{display:block}
-.seminar{border-block:1px solid var(--line);margin:1.35rem 0;padding:1rem 0}
-.seminar h3{margin:.3rem 0}
-.reading p,.lesson p,.note,.exercise,.worked,.seminar{max-width:76ch;line-height:1.78;text-wrap:pretty}
-.practice-map button,.results-list button{display:block;text-align:left;width:100%;margin:.45rem 0}
-.results-list{max-height:52vh;overflow-y:auto}
-.lesson,.reading,.guide,.seminar,summary,button,.panel,.actions>*{overflow-wrap:anywhere;min-width:0}
-main details,main article{scroll-margin-top:6rem}
-main summary{cursor:pointer;min-height:44px;padding-block:.5rem}
-button,input,select{min-height:44px;touch-action:manipulation}
-button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d88a21;outline-offset:3px}
-main .panel{min-width:0}
-.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.65rem;margin:1rem 0}
-.compare div{padding:.8rem;border:1px solid var(--line);border-radius:10px}
-.compare b{display:block;color:var(--accent)}
-.studyfig{width:100%;max-width:570px;display:block;margin:auto;color:var(--ink)}
-.studyfig text{fill:currentColor;font:13px system-ui}
-@media(max-width:680px){
- main input,main select{font-size:16px;max-width:100%}
- main .reading,main .panel{padding:14px}
- main .lesson{padding:9px}
- .grid,.stats,.mini-stats{min-width:0}
- main table{display:block;max-width:100%;overflow-x:auto}
- main .actions{flex-wrap:wrap}
- main .option,main .qopt{text-align:left;white-space:normal}
- .practice-map button,.results-list button{white-space:normal}
-}
-:root{--ink:#172944;--accent:#116657;--bg:#f4f6f9;--line:#dce4ec}
-body>header{padding-block:14px;background:#102840}
-body>header p,body>header .eyebrow{display:none}
-body>header h1,body>header .brand{font-size:19px;line-height:1.55;margin:0;color:white}
-body>header h1:before,body>header .brand:before{content:"";display:inline-block;width:7px;height:17px;border-radius:2px;background:#7ce6bf;box-shadow:10px -4px 0 #fcca7b;margin:0 23px -2px 0;transform:skewY(-18deg)}
-body>nav{z-index:12}#nav button{white-space:nowrap;min-height:42px}
-main{max-width:1130px}
-.academy{color:var(--ink);overflow-wrap:anywhere;line-height:1.58}
-.academy button{font:600 14px/1.35 system-ui;min-height:44px;padding:10px 13px;border-radius:11px;white-space:normal;cursor:pointer}
-.academy button:focus-visible,.academy summary:focus-visible{outline:3px solid #ca8019;outline-offset:2px}
-.academy button.solid{background:#116657;color:white;border:1px solid #116657}
-.academy h2,.academy h3,.academy h1{line-height:1.22;margin:0;color:inherit;letter-spacing:-.03em}
-.academy h2{font-size:clamp(22px,3vw,28px)}
-.topline,.metricline,.unitmeta,.launch,.stages,.unit>div:last-child{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.topline{margin:12px 0 18px}.academy small{font-size:13px;font-weight:550;letter-spacing:.01em;color:#52637a}
-.launch{background:radial-gradient(ellipse at 87% 130%,#2b8a7a,transparent 58%),#12334c;color:white;border-radius:22px;padding:clamp(20px,4vw,40px);gap:24px}
-.launch>div:first-child{flex:1;min-width:0}.launch h2{font-size:clamp(25px,3.8vw,40px);max-width:26ch;margin:12px 0 23px;text-wrap:balance}
-.launch small{color:#adebdc}.launch .go{color:#093d3b;background:#adf2d5;border:none;padding:14px 21px;font-size:16px}
-.dial{width:148px;height:148px;border-radius:50%;padding:9px;background:conic-gradient(#93f0cc var(--pct),#ffffff36 0)}
-.dial div{border-radius:50%;background:#13394d;color:#ddfffa;display:flex;align-items:center;justify-content:center;flex-direction:column;height:100%;font-size:12px}
-.dial strong{font-size:32px}
-.metricline{background:white;border:1px solid var(--line);border-radius:14px;padding:10px 18px;font-size:14px;margin:12px 0 28px}
-.metricline b{display:block;color:#126557;font-size:17px}
-.studygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(302px,100%),1fr));gap:16px}
-.unit,.academy aside,#paper,.saved,#study-results>details{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 4px 15px #112c4205}
-.unit{display:flex;flex-direction:column;gap:12px;min-width:0}
-.unitmeta span{font:700 15px system-ui;color:#126257;background:#dcf4ea;padding:9px;border-radius:10px}
-.unit:nth-child(3n+2) .unitmeta span{background:#fff0d3;color:#7a5411}.unit:nth-child(3n) .unitmeta span{background:#eceaff;color:#464498}
-.unitmeta small:last-child{margin-left:auto}.unit h3{font-size:21px;flex:1}.unit .bar{margin:0;height:6px}
-.unit>div:last-child{justify-content:flex-start;gap:5px}.unit button{padding-inline:10px}
-.frame{display:grid;grid-template-columns:278px minmax(0,1fr);align-items:start;gap:22px}
-.academy aside{position:sticky;top:82px;max-height:calc(100dvh - 106px);overflow:auto;padding:12px}
-.side,.academy details{border:none;margin:8px 0;padding:0;scroll-margin-top:88px}
-.academy summary{font:650 15px/1.45 system-ui;padding:12px 6px;color:#116657;cursor:pointer}
-.outline button{display:flex;width:100%;text-align:left;align-items:baseline;gap:10px;font-weight:450;background:transparent;color:var(--ink);border:0}
-.outline span{color:#126657;min-width:30px;font-size:12px;font-weight:650}
-.outline button.here,.outline button:hover{background:#e5f6ef;color:#114d45;font-weight:650}
-#paper{min-width:0;padding:clamp(18px,4vw,48px);font-size:18px;line-height:1.78}
-#paper.large{font-size:21px}#paper h1{font-size:clamp(27px,4vw,39px);text-wrap:balance}
-#paper p{font-size:1em;line-height:inherit;margin:.8em 0;max-width:68ch}
-#paper h3{font-size:1.18em;margin:1.5em 0 .6em}
-#paper .topic{scroll-margin-top:82px;border-top:1px solid var(--line);padding:26px 0}
-#paper .topic h2{font-size:1.36em;margin-bottom:16px}
-.stages{justify-content:flex-start;margin:22px 0 10px;gap:5px}
-.stages button{background:#edf3f9;border:none;color:#284661;padding:9px}
-.challenge,#paper .worked{background:#fff6e6;color:#423720;padding:12px 20px;border-radius:14px;margin:20px 0}
-#paper .challenge details[open]{border-top:1px solid #e8d9bf}#paper .worked{background:#eef4fd;color:#1b3653}
-.academy textarea,.academy input{display:block;width:100%;background:white;color:var(--ink);padding:14px;border:1px solid #aebfcb;font:16px/1.6 system-ui;border-radius:12px;margin:8px 0;resize:vertical}
-.academy .saved{padding:10px 16px}.academy .guide{font-size:1em}
-@media(max-width:859px){.frame{display:block}.academy aside{position:static;max-height:none;margin-bottom:12px;padding:9px 14px}.side .outline{max-height:46dvh;overflow:auto}.academy .side{margin:2px 0}main{padding:12px}#paper{font-size:17px}.academy .topline{margin:4px 0 14px}}
-@media(max-width:560px){.dial{width:88px;height:88px;padding:5px}.dial strong{font-size:20px}.dial div{font-size:10px}.launch{gap:12px;align-items:flex-start}.launch .go{font-size:14px;padding:12px}.launch h2{font-size:23px}.metricline{padding:12px}.metricline button{width:100%}.stages button{flex:1 1 43%}.unit{padding:16px}#paper .challenge{padding:9px 13px}.academy .guide{padding:14px}.academy button{max-width:100%}}
-@media(max-width:380px){.launch>div:first-child{flex-basis:100%}.dial{width:100%;height:auto;border-radius:8px;padding:0;background:none}.dial div{background:none;flex-direction:row;gap:10px;justify-content:flex-start;font-size:13px}}
-.try{margin:18px 0;background:#f0f3ff;border-radius:16px;padding:18px;font-size:.94em}
-.try label,.try output{display:block}.try input[type=range]{accent-color:#165e55;padding:0;min-height:36px}
-.strip{display:grid;grid-template-columns: minmax(75px,32%) 1fr 54px;gap:6px;align-items:center;font-size:.84em;margin:10px 0}
-.strip i{height:13px;border-radius:4px;background:#316cba}.strip:nth-of-type(even) i{background:#167360}
-.strip b{text-align:right;font-variant-numeric:tabular-nums}
-#paper .topic>p,#paper .topic>section>p{text-wrap:pretty}
-#paper .topic .guide p{line-height:1.55}
-.academy aside:has(.side[open]) .outline button.here{box-shadow:inset 3px 0 var(--accent)}
-@media print{body>nav,.academy aside,.topline button,.stages,.academy button,.academy textarea{display:none}.frame{display:block}#paper{border:none;box-shadow:none;padding:0}}
-
-.book-block{margin:2rem 0 1rem;border-top:3px solid #337c75;padding-top:1rem;scroll-margin-top:90px}.book-block:focus{outline:none}#paper .book-block h3{margin-top:.5em}.outline strong{font-weight:550;min-width:0}.outline strong small{font-size:.88em;font-weight:400}
-</style></head><body><header><div class="eyebrow" style="color:#a7d8c8">Independent preparation</div><h1>Asset Management Study Lab</h1><p>IAM Certificate &amp; Diploma · Theory, EAM applications and exam practice</p></header><nav><div class="nav-inner" id="nav"></div></nav><main id="main"></main><script id="dataset" type="application/json">__DATA__</script><script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Asset Management | Study Lab</title><meta name="theme-color" content="#F5F6F8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0F161D" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><script>try{var t=localStorage.getItem("study-lab-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><link rel="stylesheet" href="style.css?v=1"></head><body><a class="skip" href="#main">Skip to content</a><div class="shell"><aside class="sidebar" id="sidebar" aria-label="Course navigation"><a class="brandbar" href="./"><span class="logo" aria-hidden="true">IAM</span><span><b>Study Lab</b><small>Asset Management</small></span></a><form class="gsearch" role="search" data-search><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="global-search" type="search" placeholder="Search a concept…" aria-label="Global search: lessons, notes and glossary" autocomplete="off"></form><nav aria-label="Main navigation"><div id="nav"></div></nav><div id="sidephases"></div><div class="sidefoot"><button type="button" class="themebtn" data-theme-toggle>Light / dark mode</button></div></aside><div class="content"><header class="mtop"><a class="brandbar" href="./"><span class="logo" aria-hidden="true">IAM</span><span><b>Study Lab</b><small>Asset Management</small></span></a><button type="button" class="iconbtn" data-open-search aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button type="button" class="iconbtn" data-theme-toggle aria-label="Toggle light or dark mode"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></header><main id="main" tabindex="-1"></main><footer><p>Independent preparation · IAM Certificate &amp; Diploma · Theory, EAM applications and exam practice. Not affiliated with the IAM.</p></footer></div></div><nav class="tabbar" aria-label="Mobile navigation"><div id="tabbar"></div></nav><div class="sheet" id="more-sheet" hidden><div role="dialog" aria-modal="true" aria-label="More sections"><div class="grab" aria-hidden="true"></div><div class="sheetlist" id="sheetlist"></div></div></div><script id="dataset" type="application/json">__DATA__</script><script src="figures.js?v=1"></script><script>
 'use strict';
 const D=JSON.parse(document.getElementById('dataset').textContent), $=id=>document.getElementById(id), root=$('main'), storeKey='iam-study-lab-v1';
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -106,7 +10,24 @@ function stats(qs){let seen=qs.filter(q=>S.answers[q.id]), attempts=seen.reduce(
 function stat(title,val,sub=''){return `<div class="stat"><small>${E(title)}</small><b>${E(val)}</b><small>${E(sub)}</small></div>`}
 function levelButtons(){return `<div class="actions"><button class="${S.level==='certificate'?'active':''}" onclick="setLevel('certificate')">Certificate · 5 modules</button><button class="${S.level==='diploma'?'active':''}" onclick="setLevel('diploma')">Diploma · 12 modules</button></div>`}
 function setLevel(l){if(S.session&&S.session.exam&&!S.session.finished){alert('Finish or abandon the active mock exam before changing level.');return}S.level=l;S.session=null;save();show('Home')}
-function show(p){if(S.session?.exam&&!S.session.finished&&p!=='Mock exam'&&p!=='Home'){page='Mock exam';return renderQuestion()}page=p;clearInterval(timer);timer=null;const nav=['Home','Syllabus','Practice','Mock exam','Flashcards','History','Sources'];$('nav').innerHTML=nav.map(x=>`<button class="${x===p?'active':''}" onclick="show('${x}')">${x}</button>`).join('');({Home:home,Syllabus:catalog,Practice:practice, 'Mock exam':examPage,Flashcards:flashcards,History:history,Sources:sources}[p])();window.scrollTo(0,0)}
+const icons={Home:'<path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>',Syllabus:'<path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2"/><path d="M8 7h6"/>',Practice:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>','Mock exam':'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M10 2h4"/>',Flashcards:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h10M7 14h6"/>',History:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>',Sources:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',More:'<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>',Moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',Target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',Case:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',Pencil:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',Chart:'<path d="M3 3v18h18"/><path d="M7 15l4-5 4 3 5-7"/>',Warn:'<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/>',Book:'<path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2"/>',Sliders:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>'};
+const icon=(k,z=20)=>`<svg width="${z}" height="${z}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[k]||''}</svg>`;
+const navLabels={Home:'Dashboard',Syllabus:'Syllabus',Practice:'Practice',"Mock exam":'Mock exam',Flashcards:'Glossary & flashcards',History:'History',Sources:'Sources'};
+const navBtn=(id,label)=>`<button class="${page===id?'active':''}" onclick="closeSheet();show('${id}')"${page===id?' aria-current="page"':''}>${icon(id)}<span>${E(label)}</span></button>`;
+function renderNav(){
+ $('nav').innerHTML=Object.entries(navLabels).map(([id,l])=>navBtn(id,l)).join('');
+ const tabs={Home:'Home',Syllabus:'Syllabus',Practice:'Practice','Mock exam':'Exam'};
+ if($('tabbar'))$('tabbar').innerHTML=Object.entries(tabs).map(([id,l])=>navBtn(id,l)).join('')+`<button class="${tabs[page]?'':'active'}" onclick="openSheet()" aria-haspopup="dialog">${icon('More')}<span>More</span></button>`;
+ if($('sheetlist'))$('sheetlist').innerHTML=['Flashcards','History','Sources'].map(id=>navBtn(id,navLabels[id])).join('')+`<button onclick="toggleTheme();closeSheet()">${icon('Moon')}<span>Light / dark mode</span></button>`;
+ if($('sidephases'))$('sidephases').innerHTML=`<div class="sidehead">Modules · ${S.level==='certificate'?'Certificate':'Diploma'}</div>`+modules().map(m=>`<button class="sidelink" onclick="openModule('${m.id}')"><em>${E(m.id)} · ${E(m.title)}</em><span>${m.lessons.filter(l=>S.read[l.id]).length}/${m.lessons.length}</span></button>`).join('');
+}
+function show(p){if(S.session?.exam&&!S.session.finished&&p!=='Mock exam'&&p!=='Home'){page='Mock exam';renderNav();return renderQuestion()}page=p;clearInterval(timer);timer=null;setSession(false);renderNav();({Home:home,Syllabus:catalog,Practice:practice, 'Mock exam':examPage,Flashcards:flashcards,History:history,Sources:sources}[p])();window.scrollTo(0,0)}
+function setSession(on){try{document.body?.classList?.toggle('in-session',!!on)}catch{}}
+function logEvent(type,label){S.log=[{t:Date.now(),type,label},...(S.log||[]).filter(x=>!(x.type===type&&x.label===label&&Date.now()-x.t<36e5))].slice(0,40)}
+function toggleTheme(){const r=document.documentElement;if(!r?.setAttribute)return;const cur=r.getAttribute('data-theme')||(typeof window.matchMedia==='function'&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),next=cur==='dark'?'light':'dark';r.setAttribute('data-theme',next);try{localStorage.setItem('study-lab-theme',next)}catch{}}
+function openSheet(){$('more-sheet')?.removeAttribute?.('hidden')}
+function closeSheet(){$('more-sheet')?.setAttribute?.('hidden','')}
+function globalSearch(v){catalog();const box=$('study-search');if(box){box.value=v;findStudy(v)}}
 function dashboard(){if(S.session?.exam&&!S.session.finished){page='Mock exam';return renderQuestion()}let q=stats(pool()),ms=modules(),l=ms.flatMap(x=>x.lessons),read=l.filter(x=>S.read[x.id]).length, ex=currentExam();root.innerHTML=`<div class="row"><div><div class="eyebrow">Study dashboard</div><h2>${E(ex.title)}</h2></div>${levelButtons()}</div>${finder()}${reviewed(modules().flatMap(m=>m.lessons),pool(),false)}${roadmap()}<div class="stats">${stat('Lessons completed',`${read}/${l.length}`)}${stat('Questions attempted',`${q.seen}/${q.total}`)}${stat('Bank coverage',fmt(q.coverage))}${stat('All-attempt accuracy',fmt(q.accuracy),`${q.attempts} answers`)}</div><div class="panel"><div class="row"><h3>Study path</h3><span class="tag">${ex.hours} recommended hours · IAM</span></div>${bar(pct(read,l.length))}<p class="muted">Study the theory, solve the case, practise recall, and attempt timed mocks. Passing this independent question bank does not guarantee success on the official exam.</p><div class="actions"><button class="primary" onclick="show('Syllabus')">Study modules</button><button onclick="show('Practice')">Practise questions</button><button onclick="show('Mock exam')">Mock exam</button></div></div><div class="grid">${ms.map(m=>moduleCard(m)).join('')}</div><div class="footer">${E(D.notice)}</div>`}
 function moduleCard(m){let q=stats(pool(m.id)),r=m.lessons.filter(l=>S.read[l.id]).length;return `<div class="panel"><div class="eyebrow">${m.id} · ${m.certificate?'Core':'Advanced'}</div><div class="module-title">${E(m.title)}</div><p><small>Lessons ${r}/${m.lessons.length} · Questions ${q.seen}/${q.total}</small></p>${bar(q.coverage)}<small>Coverage ${q.coverage}% · Accuracy ${q.accuracy}%</small><div class="actions"><button onclick="openModule('${m.id}')">Study</button><button onclick="startPractice('${m.id}','all')">Quiz</button></div></div>`}
 function roadmap(){
@@ -115,8 +36,8 @@ function roadmap(){
  return {l,m,ok,n:qs.length,read:ids.every(id=>S.read[id])}}))
  return `<details class="panel"><summary>Topic review · ${rows.filter(r=>r.read&&r.ok===r.n).length}/${rows.length} complete</summary><p>Read each linked lesson and answer each question correctly on its latest attempt. This tracks practice, not exam readiness. Open a topic for its decision exercise.</p>${rows.map(({l,m,ok,n,read})=>`<p><button onclick="reader('${l.id}')">${E(l.topic)} · ${E(l.title)}</button> ${read?'✓ Read':'Reading pending'} · ${ok}/${n} correct</p>`).join('')}</details>`}
 function syllabus(){root.innerHTML=`<div class="row"><div><div class="eyebrow">Course material</div><h2>Modules</h2></div>${levelButtons()}</div><p class="muted">The first five modules are shared. Diploma preparation also requires advanced application of the core content and modules 6–12.</p>${finder()}${roadmap()}<div class="grid">${modules().map(moduleCard).join('')}</div>`}
-function openModule(id){selectedModule=id;let m=D.modules.find(x=>x.id===id);page='Syllabus';clearInterval(timer);root.innerHTML=`<div class="actions"><button onclick="show('Syllabus')">← All modules</button><button onclick="startPractice('${id}','all')">Module quiz</button></div><div class="panel"><div class="eyebrow">${id} · ${m.certificate?'Certificate + Diploma':'Diploma'}</div><h2>${E(m.title)}</h2><p class="muted">${m.lessons.length} lessons · syllabus topic references · ${pool(id).length} available practice questions</p>${m.lessons.map(l=>`<details class="lesson" id="${l.id}"><summary>${E(l.topic)} · ${E(l.title)} <small id="status-${l.id}">${S.read[l.id]?'✓ Studied':''}</small></summary>${path(l)}<h4>Theory</h4><p>${E(l.theory)}</p><div class="note"><b>Applied example</b><br>${E(l.example)}</div><div class="note trap"><b>Exam trap</b><br>${E(l.trap)}</div>${seminar(l)}${l.workshop?`<h4>Decision exercise · ${E(l.topic)}</h4><p>${E(l.workshop.prompt)}</p><details><summary>Check your reasoning</summary><p>${E(l.workshop.solution)}</p></details>`:''}${(l.drills||[]).map(c=>`<section class="seminar"><h3>${safe(c.title)}</h3><p>${safe(c.prompt)}</p><details><summary>Review the decision</summary><p>${safe(c.work)}</p><h4>Change the assumption</h4><p>${safe(c.change)}</p><a href="${safe(c.url)}" target="_blank" rel="noopener">${safe(c.label)}</a></details></section>`).join("")}<div class="actions"><button id="mark-${l.id}" onclick="markRead('${l.id}')">${S.read[l.id]?'Undo studied':'Mark as studied'}</button><button onclick="lessonQuiz('${l.id}')">Test this lesson</button></div></details>`).join('')}<div class="panel" style="background:var(--bg)"><div class="eyebrow">Worked case study</div><h3>${E(m.case.title)}</h3><p>${E(m.case.scenario)}</p><details><summary>Reveal model answer</summary><p>${E(m.case.solution)}</p></details></div><h4>Further reading</h4><p><a href="${D.sources[3].url}" target="_blank" rel="noopener">Official syllabus (module ${id.slice(1)})</a> · <a href="${D.sources[4].url}" target="_blank" rel="noopener">IAM Anatomy v4</a> · <a href="${D.sources[5].url}" target="_blank" rel="noopener">GFMAM Landscape v3</a></p></div>`;window.scrollTo(0,0)}
-function markRead(id){S.read[id]=!S.read[id];save();$('status-'+id).textContent=S.read[id]?'✓ Studied':'';$('mark-'+id).textContent=S.read[id]?'Undo studied':'Mark as studied'}
+function openModule(id){selectedModule=id;let m=D.modules.find(x=>x.id===id);page='Syllabus';clearInterval(timer);setSession(false);renderNav();root.innerHTML=`<div class="actions"><button onclick="show('Syllabus')">← All modules</button><button onclick="startPractice('${id}','all')">Module quiz</button></div><div class="panel"><div class="eyebrow">${id} · ${m.certificate?'Certificate + Diploma':'Diploma'}</div><h2>${E(m.title)}</h2><p class="muted">${m.lessons.length} lessons · syllabus topic references · ${pool(id).length} available practice questions</p>${m.lessons.map(l=>`<details class="lesson" id="${l.id}"><summary>${E(l.topic)} · ${E(l.title)} <small id="status-${l.id}">${S.read[l.id]?'✓ Studied':''}</small></summary>${path(l)}<h4>Theory</h4><p>${E(l.theory)}</p><div class="worked"><div class="k">${icon('Case',16)}Applied example</div><p>${E(l.example)}</p></div><div class="trapbox"><div class="k">${icon('Warn',16)}Exam trap</div><p>${E(l.trap)}</p></div>${seminar(l)}${l.workshop?`<h4>Decision exercise · ${E(l.topic)}</h4><p>${E(l.workshop.prompt)}</p><details><summary>Check your reasoning</summary><p>${E(l.workshop.solution)}</p></details>`:''}${(l.drills||[]).map(c=>`<section class="seminar"><h3>${safe(c.title)}</h3><p>${safe(c.prompt)}</p><details><summary>Review the decision</summary><p>${safe(c.work)}</p><h4>Change the assumption</h4><p>${safe(c.change)}</p><a href="${safe(c.url)}" target="_blank" rel="noopener">${safe(c.label)}</a></details></section>`).join("")}<div class="actions"><button id="mark-${l.id}" onclick="markRead('${l.id}')">${S.read[l.id]?'Undo studied':'Mark as studied'}</button><button onclick="lessonQuiz('${l.id}')">Test this lesson</button></div></details>`).join('')}<div class="panel" style="background:var(--bg)"><div class="eyebrow">Worked case study</div><h3>${E(m.case.title)}</h3><p>${E(m.case.scenario)}</p><details><summary>Reveal model answer</summary><p>${E(m.case.solution)}</p></details></div><h4>Further reading</h4><p><a href="${D.sources[3].url}" target="_blank" rel="noopener">Official syllabus (module ${id.slice(1)})</a> · <a href="${D.sources[4].url}" target="_blank" rel="noopener">IAM Anatomy v4</a> · <a href="${D.sources[5].url}" target="_blank" rel="noopener">GFMAM Landscape v3</a></p></div>`;window.scrollTo(0,0)}
+function markRead(id){S.read[id]=!S.read[id];if(S.read[id])logEvent('done','Lesson completed · '+id);save();$('status-'+id).textContent=S.read[id]?'✓ Studied':'';$('mark-'+id).textContent=S.read[id]?'Undo studied':'Mark as studied'}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function practice(){if(S.session&&!S.session.exam&&!S.session.finished){renderQuestion();return}let qs=stats(pool());root.innerHTML=`<div class="eyebrow">Active recall</div><h2>Question practice</h2><p>${qs.seen}/${qs.total} attempted · ${qs.accuracy}% all-attempt accuracy</p><div class="panel"><label for="mod">Module</label><br><select id="mod"><option value="">All modules</option>${modules().map(m=>`<option value="${m.id}">${m.id} — ${E(m.title)}</option>`).join('')}</select><div class="actions"><button class="primary" onclick="startPractice($('mod').value,'all')">All questions</button><button onclick="startPractice($('mod').value,'unseen')">Unanswered</button><button onclick="startPractice($('mod').value,'missed')">Last answer incorrect</button><button onclick="startPractice($('mod').value,'marked')">Bookmarked</button></div><p class="muted">Feedback appears immediately; question and answer order are shuffled each session.</p></div>`}
 function guardSession(){if(S.session&&!S.session.finished&&S.session.exam){alert('A mock exam is active. Resume it or abandon it first.');return false}return true}
@@ -148,7 +69,7 @@ function contrast(q){
 function diagram(l){
  const g=l.graph;if(!g)return "";
  const max=Math.max(...g.values);
- return `<figure style="margin:1rem 0"><svg class="studyfig" role="img" aria-label="${safe(g.caption)}" viewBox="0 0 340 ${g.values.length*34+8}">${g.values.map((v,j)=>`<text x="0" y="${23+j*34}">${safe(g.labels[j])}</text><rect x="119" y="${6+j*34}" width="${v/max*158}" height="22" rx="4" fill="currentColor" opacity="${j%2?.54:.83}"/><text x="284" y="${23+j*34}">${v}</text>`).join("")}</svg><figcaption>${safe(g.caption)}</figcaption></figure>`
+ return `<figure class="figure"><svg class="studyfig" role="img" aria-label="${safe(g.caption)}" viewBox="0 0 340 ${g.values.length*34+8}">${g.values.map((v,j)=>`<text x="0" y="${23+j*34}">${safe(g.labels[j])}</text><rect x="119" y="${6+j*34}" width="${v/max*158}" height="22" rx="4" fill="currentColor" opacity="${j%2?.54:.83}"/><text x="284" y="${23+j*34}">${v}</text>`).join("")}</svg><figcaption>${safe(g.caption)}</figcaption></figure>`
 }
 function reviewed(ls,all,fr){
  const rows=ls.map(l=>{let qs=all.filter(q=>q.lesson===l.id),bad=qs.filter(q=>S.answers[q.id]?.last===false).length;return {l,bad}}).filter(x=>x.bad).sort((a,b)=>b.bad-a.bad);
@@ -172,21 +93,23 @@ function locate(v){
 function path(l){
  if(!l.guide)return '';
  const g=l.guide;
- return `<section class="guide"><small>Learning goal · ${E(l.topic)}</small><b>${E(g.title)}</b><p>${E(g.why)}</p><p lang="fr"><b>Repère</b> · ${E(g.fr)}</p><small>IAM Syllabi v2.0 · topic ${E(l.topic)} · pp. ${l.pages}</small></section>`
+ return `<section class="guide"><div class="k">${icon('Target',16)}Learning goal · ${E(l.topic)}</div><b>${E(g.title)}</b><p>${E(g.why)}</p><p lang="fr"><b>Repère</b> · ${E(g.fr)}</p><small>IAM Syllabi v2.0 · topic ${E(l.topic)} · pp. ${l.pages}</small></section>`
 }
 function seminar(l){
  const a=l.seminar;if(!a)return '';
- return `<section class="seminar"><small>Applied seminar</small><h3>${E(a.title)}</h3>${a.body.map(t=>`<p>${E(t)}</p>`).join('')}${diagram(l)}<b>${E(a.exercise)}</b><details><summary>Compare your reasoning</summary><p>${E(a.solution)}</p></details><small>${E(a.source)}</small></section>`
+ return `<section class="seminar"><div class="k">${icon('Case',16)}Applied seminar</div><h3>${E(a.title)}</h3>${a.body.map(t=>`<p>${E(t)}</p>`).join('')}${diagram(l)}<div class="challenge"><strong>${E(a.exercise)}</strong><details><summary>Compare your reasoning</summary><p>${E(a.solution)}</p></details></div><small>${E(a.source)}</small></section>`
 }
 function startExam(){if(!guardSession())return;let ex=currentExam(),qs=Object.entries(ex.weights).flatMap(([m,n])=>balanced(pool(m),n));S.session=makeSession(qs,true);save();page='Mock exam';renderQuestion()}
-function renderQuestion(){let s=S.session;if(!s||s.finished){show(page);return}if(s.exam&&Date.now()>=s.end){finish(true);return}clearInterval(timer);timer=null;let id=s.ids[s.index],q=qm[id],chosen=s.answers[id],answered=chosen!==undefined,locked=!s.exam&&answered;root.innerHTML=`<div class="row"><div><div class="eyebrow">${s.exam?'Timed mock exam':'Practice mode'}</div><h2>Question ${s.index+1} / ${s.ids.length}</h2></div>${s.exam?'<strong id="clock"></strong>':''}</div>${bar(pct(Object.keys(s.answers).length,s.ids.length))}<small>${Object.keys(s.answers).length} answered · ${s.ids.length-Object.keys(s.answers).length} remaining</small><div class="panel"><div class="row"><span class="tag">${q.module} · ${q.level}</span><button onclick="flag()">${s.exam?(s.flags[id]?'★ Flagged':'☆ Flag'):(S.marks[id]?'★ Saved':'☆ Bookmark')}</button></div><div class="question-title">${E(q.question)}</div>${s.order[id].map((o,i)=>`<button class="qopt ${chosen===o?'chosen':''} ${locked&&o===q.answer?'correct':''} ${locked&&chosen===o&&o!==q.answer?'wrong':''}" ${locked?'disabled':''} onclick="answer(${o})">${'ABCD'[i]}. ${E(q.options[o])}</button>`).join('')}${locked?`<div class="note"><div class="${chosen===q.answer?'result-good':'result-bad'}">${chosen===q.answer?'Correct':'Incorrect'}</div><p><b>Correct answer:</b> ${E(q.options[q.answer])}</p><p>${E(q.explanation)}</p>${contrast(q)}</div>`:''}<div class="actions"><button onclick="move(-1)" ${s.index===0?'disabled':''}>Previous</button><button class="primary" onclick="${s.index===s.ids.length-1?'requestFinish()':'move(1)'}">${s.index===s.ids.length-1?'Finish':'Next'}</button>${s.exam?'<button onclick="requestFinish()">Submit exam</button>':''}<button onclick="abandon()">Abandon</button></div></div>${s.exam?`<div class="panel"><h3>Question navigator</h3><div class="qmap">${s.ids.map((k,i)=>`<button class="${s.answers[k]!==undefined?'answered':''} ${s.flags[k]?'flag':''} ${i===s.index?'current':''}" onclick="jump(${i})">${i+1}</button>`).join('')}</div></div>`:''}`;if(s.exam){const tick=()=>{let left=Math.max(0,Math.ceil((s.end-Date.now())/1000));if($('clock'))$('clock').textContent=`${Math.floor(left/3600)}:${String(Math.floor(left/60)%60).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;if(!left)finish(true)};timer=setInterval(tick,1000);tick()}}
+function renderQuestion(){let s=S.session;if(!s||s.finished){show(page);return}if(s.exam&&Date.now()>=s.end){finish(true);return}clearInterval(timer);timer=null;setSession(true);let id=s.ids[s.index],q=qm[id],chosen=s.answers[id],answered=chosen!==undefined,locked=!s.exam&&answered,done=Object.keys(s.answers).length,last=s.index===s.ids.length-1;root.innerHTML=`<div class="qhead"><div><div class="eyebrow">${s.exam?'Timed mock exam · '+E(D.exams[s.level].title):'Practice mode'}</div><h1>Question ${s.index+1} / ${s.ids.length}</h1></div>${s.exam?`<strong class="clock" id="clock" role="timer" aria-label="Time remaining">${icon('Mock exam',15)}<span></span></strong>`:''}</div>${bar(pct(done,s.ids.length))}<p class="muted">${done} answered · ${s.ids.length-done} remaining${s.exam?' · '+Object.values(s.flags).filter(Boolean).length+' flagged':''}</p><section class="panel question"><div class="row"><span class="tag">${q.module} · ${q.level}</span><button class="flagbtn ${(s.exam?s.flags[id]:S.marks[id])?'on':''}" onclick="flag()" aria-pressed="${!!(s.exam?s.flags[id]:S.marks[id])}">${s.exam?(s.flags[id]?'★ Flagged for review':'☆ Flag for review'):(S.marks[id]?'★ Saved':'☆ Bookmark')}</button></div><h2>${E(q.question)}</h2><div role="group" aria-label="Answers">${s.order[id].map((o,i)=>`<button class="option ${chosen===o?'selected':''} ${locked&&o===q.answer?'correct':''} ${locked&&chosen===o&&o!==q.answer?'wrong':''}" ${locked?'disabled':''} onclick="answer(${o})" aria-pressed="${chosen===o}"><span>${'ABCD'[i]}</span> ${E(q.options[o])}</button>`).join('')}</div>${locked?`<div class="feedback ${chosen===q.answer?'good':'bad'}" role="status"><b>${chosen===q.answer?'Correct':'Incorrect'}</b><p><b>Correct answer:</b> ${E(q.options[q.answer])}</p><p>${E(q.explanation)}</p>${contrast(q)}</div>`:''}${s.exam?'<p class="examhint">Exam mode: no feedback until submission.</p>':''}<div class="qbar sticky">${s.index>0?'<button onclick="move(-1)">← Previous</button>':''}<button class="primary grow" onclick="${last?'requestFinish()':'move(1)'}">${last?'Finish':'Next →'}</button></div><div class="actions">${s.exam?'<button onclick="requestFinish()">Submit exam</button>':''}<button onclick="abandon()">Abandon</button></div></section>${s.exam?`<section class="panel"><h2>Question navigator</h2><p class="muted">Grey: answered · amber: flagged.</p><div class="qmap">${s.ids.map((k,i)=>`<button class="${s.answers[k]!==undefined?'answered':''} ${s.flags[k]?'flagged':''} ${i===s.index?'current':''}" onclick="jump(${i})" aria-label="Question ${i+1}${s.answers[k]!==undefined?', answered':''}${s.flags[k]?', flagged':''}">${i+1}</button>`).join('')}</div></section>`:''}`;if(s.exam){const tick=()=>{let left=Math.max(0,Math.ceil((s.end-Date.now())/1000));const c=$('clock');if(c){const t=`${Math.floor(left/3600)}:${String(Math.floor(left/60)%60).padStart(2,'0')}:${String(left%60).padStart(2,'0')}`;const sp=c.querySelector?.('span');if(sp)sp.textContent=t;else c.textContent=t}if(!left)finish(true)};timer=setInterval(tick,1000);tick()}}
 function flag(){let s=S.session,id=s.ids[s.index];if(s.exam)s.flags[id]=!s.flags[id];else S.marks[id]=!S.marks[id];save();renderQuestion()}
 function record(id,correct){let a=S.answers[id]||{n:0,c:0,last:false};a.n++;if(correct)a.c++;a.last=correct;S.answers[id]=a}
 function answer(o){let s=S.session;if(!s||s.finished)return;if(s.exam&&Date.now()>=s.end)return finish(true);let id=s.ids[s.index];if(!s.exam&&s.answers[id]!==undefined)return;s.answers[id]=o;if(!s.exam)record(id,o===qm[id].answer);save();renderQuestion()}
 function move(d){S.session.index+=d;save();renderQuestion();window.scrollTo(0,0)}function jump(i){S.session.index=i;save();renderQuestion();window.scrollTo(0,0)}
 function requestFinish(){let s=S.session,un=s.ids.length-Object.keys(s.answers).length;if(s.exam&&!confirm(`Submit exam? ${un} unanswered question(s) will be scored incorrect.`))return;finish(false)}
-function finish(timed){let s=S.session;if(!s||s.finished)return;clearInterval(timer);timer=null;s.finished=true;let counts={};for(const id of s.ids){let q=qm[id],a=s.answers[id],ok=a===q.answer;counts[q.module]??={correct:0,total:0};counts[q.module].total++;if(ok)counts[q.module].correct++;if(s.exam&&a!==undefined)record(id,ok)}let correct=Object.values(counts).reduce((a,x)=>a+x.correct,0),total=s.ids.length,pass=correct/total>=.65&&Object.values(counts).every(x=>x.correct/x.total>=.5);let result={date:new Date().toISOString(),level:s.level,exam:s.exam,correct,total,pass,distinction:s.exam&&s.level==='diploma'&&pass&&correct/total>=.75,counts,timed,ids:s.ids,answers:s.answers};if(s.exam)S.history.unshift(result);save();showResult(result)}
-function showResult(r){let score=pct(r.correct,r.total);root.innerHTML=`<div class="eyebrow">${r.exam?'Mock exam result':'Practice result'}</div><h2>${r.correct}/${r.total} · ${score}% ${r.exam?(r.pass?'— '+(r.distinction?'Distinction':'Pass'):'— Not passed'):''}</h2>${r.timed?'<p>Time expired; answers submitted automatically.</p>':''}<div class="panel"><table><thead><tr><th>Module</th><th>Score</th><th>${r.exam?'Threshold':'Correct'}</th></tr></thead><tbody>${Object.entries(r.counts).sort((a,b)=>Number(a[0].slice(1))-Number(b[0].slice(1))).map(([k,v])=>`<tr><td>${k}</td><td>${v.correct}/${v.total} (${pct(v.correct,v.total)}%)</td><td class="${v.correct/v.total>=.5?'result-good':'result-bad'}">${r.exam?(v.correct/v.total>=.5?'Met':'Not met'):v.correct}</td></tr>`).join('')}</tbody></table><p class="muted">${r.exam?'Pass uses unrounded ratios: ≥65% overall and ≥50% in every module. For a five-question module you need at least three correct.':'Unanswered items are counted incorrect in this session; bank accuracy counts actual attempts.'}</p></div><div class="actions"><button class="primary" onclick="show('Home')">Dashboard</button><button onclick="show('${r.exam?'Mock exam':'Practice'}')">New session</button></div><div class="panel"><h3>Review answers</h3>${r.ids.map((id,i)=>{let q=qm[id],a=r.answers[id],ok=a===q.answer;return `<details class="lesson"><summary class="${ok?'result-good':'result-bad'}">${i+1}. ${E(q.question)} ${ok?'✓':'×'}</summary><p>Your answer: ${a===undefined?'Unanswered':E(q.options[a])}</p><p><b>Correct:</b> ${E(q.options[q.answer])}</p><p>${E(q.explanation)}</p>${contrast(q)}</details>`}).join('')}</div>`;window.scrollTo(0,0)}
+function finish(timed){let s=S.session;if(!s||s.finished)return;clearInterval(timer);timer=null;s.finished=true;let counts={};for(const id of s.ids){let q=qm[id],a=s.answers[id],ok=a===q.answer;counts[q.module]??={correct:0,total:0};counts[q.module].total++;if(ok)counts[q.module].correct++;if(s.exam&&a!==undefined)record(id,ok)}let correct=Object.values(counts).reduce((a,x)=>a+x.correct,0),total=s.ids.length,pass=correct/total>=.65&&Object.values(counts).every(x=>x.correct/x.total>=.5);let result={date:new Date().toISOString(),level:s.level,exam:s.exam,correct,total,pass,distinction:s.exam&&s.level==='diploma'&&pass&&correct/total>=.75,counts,timed,ids:s.ids,answers:s.answers};if(s.exam)S.history.unshift(result);logEvent(s.exam?'exam':'quiz',(s.exam?'Mock exam '+D.exams[s.level].title:'Practice session')+' · '+pct(correct,total)+'%');save();showResult(result)}
+let currentResult=null;
+function showResult(r){currentResult=r;setSession(false);let score=pct(r.correct,r.total),wrong=r.ids.filter(id=>r.answers[id]!==qm[id].answer).length;root.innerHTML=`<div class="eyebrow">${r.exam?'Mock exam result':'Practice result'}</div><h1>${r.correct}/${r.total} · ${score}% ${r.exam?(r.pass?'— '+(r.distinction?'Distinction':'Pass'):'— Not passed'):''}</h1><section class="panel"><div class="score"><strong>${score}%</strong>${r.exam?(r.pass?`<span class="chip ok">${r.distinction?'Distinction':'Pass'}</span>`:'<span class="chip ko">Not passed</span>'):'<span class="chip neutral">Practice score</span>'}</div>${r.timed?'<p>Time expired; answers submitted automatically.</p>':''}<div class="actions">${wrong?`<button class="primary" onclick="retryWrong()">Rework the ${wrong} mistakes</button>`:''}<button class="${wrong?'':'primary'}" onclick="show('Home')">Dashboard</button><button onclick="show('${r.exam?'Mock exam':'Practice'}')">New session</button></div></section><section class="panel"><h2>Score by module</h2><div class="tablewrap"><table><thead><tr><th>Module</th><th>Score</th><th>${r.exam?'Threshold':'Correct'}</th></tr></thead><tbody>${Object.entries(r.counts).sort((a,b)=>Number(a[0].slice(1))-Number(b[0].slice(1))).map(([k,v])=>{const p=pct(v.correct,v.total);return `<tr><td>${k}</td><td>${v.correct}/${v.total} (${p}%)<div class="bar ${p<50?'bad':p<65?'warn':''}"><span style="width:${p}%"></span></div></td><td class="${v.correct/v.total>=.5?'result-good':'result-bad'}">${r.exam?(v.correct/v.total>=.5?'Met':'Not met'):v.correct}</td></tr>`}).join('')}</tbody></table></div><p class="muted">${r.exam?'Pass uses unrounded ratios: ≥65% overall and ≥50% in every module. For a five-question module you need at least three correct.':'Unanswered items are counted incorrect in this session; bank accuracy counts actual attempts.'}</p></section><section class="panel"><h2>Review answers</h2>${r.ids.map((id,i)=>{let q=qm[id],a=r.answers[id],ok=a===q.answer;return `<details class="review"><summary class="${ok?'result-good':'result-bad'}">${i+1}. ${E(q.question)} ${ok?'✓':'×'}</summary><p>Your answer: ${a===undefined?'Unanswered':E(q.options[a])}</p><p><b>Correct:</b> ${E(q.options[q.answer])}</p><p>${E(q.explanation)}</p>${contrast(q)}</details>`}).join('')}</section>`;window.scrollTo(0,0)}
+function retryWrong(){if(!currentResult||!guardSession())return;const qs=currentResult.ids.filter(id=>currentResult.answers[id]!==qm[id].answer).map(id=>qm[id]).filter(Boolean);if(!qs.length)return;S.session=makeSession(qs);save();page='Practice';renderNav();renderQuestion()}
 function abandon(){if(confirm('Abandon this session? Mock exams are not added to history; practice answers already recorded are retained.')){S.session=null;save();show('Home')}}
 function flashcards(){let g=D.glossary[flashIndex];root.innerHTML=`<div class="eyebrow">Vocabulary</div><h2>Flashcards</h2><small>${flashIndex+1} / ${D.glossary.length}</small><div class="panel flash" onclick="flip()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flip()}"><div><div class="eyebrow">${flashShown?'Definition':'Term'}</div><b>${E(flashShown?g.definition:g.term)}</b><p class="muted">Tap to flip</p></div></div><div class="actions"><button onclick="flashMove(-1)">Previous</button><button class="primary" onclick="flip()">Flip</button><button onclick="flashMove(1)">Next</button><button onclick="flashRandom()">Random</button></div><div class="panel"><h3>Search glossary</h3><input type="search" placeholder="Search terms and definitions" oninput="glossary(this.value)"><div id="gloss"></div></div>`;glossary('')}
 function flip(){flashShown=!flashShown;flashcards()}function flashMove(n){flashIndex=(flashIndex+n+D.glossary.length)%D.glossary.length;flashShown=false;flashcards()}function flashRandom(){flashIndex=Math.floor(Math.random()*D.glossary.length);flashShown=false;flashcards()}
@@ -206,22 +129,40 @@ const statusOf=l=>S.read[l.id]?'✓':S.bookmarks?.[l.id]?'★':'';
 function home(){
  if(S.session?.exam&&!S.session.finished&&!french){page='Mock exam';return renderQuestion()}
  const ms=shelf(),ls=currentList(),id=resumeId(ls),l=ls.find(x=>x.id===id),m=ms.find(x=>x.lessons.includes(l)),n=countRead(ls),q=stats(pool());
+ const all=pool(),missed=all.filter(x=>S.answers[x.id]&&!S.answers[x.id].last).length;
+ const weak=ls.map(x=>({l:x,s:stats(all.filter(y=>y.lesson===x.id))})).filter(x=>x.s.attempts>=2).sort((a,b)=>a.s.accuracy-b.s.accuracy||b.s.attempts-a.s.attempts).slice(0,4);
+ const tone=v=>v<50?'bad':v<65?'warn':'',when=t=>new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+ const log=(S.log||[]).slice(0,6),hist=S.history.slice(0,4),ex=currentExam(),hr=new Date().getHours();
  root.innerHTML=`<section class="academy">
- <div class="topline"><h2>${tr('My learning','Ma formation')}</h2>${levelButtons()}</div>
- ${french?activeBanner():S.session&&!S.session.finished?act('practice','Resume your practice →'):''}
+ <div class="topline"><div><div class="eyebrow">${E(ex.title)} · ${ls.length} lessons</div><h1>${hr<12?'Good morning':hr<18?'Good afternoon':'Good evening'}</h1></div>${levelButtons()}</div>
+ ${S.session&&!S.session.finished?`<div class="notice"><b>Practice session in progress.</b><div class="actions">${act('practice','Resume practice →','','solid')}</div></div>`:''}
  <section class="launch">
- <div><small>${safe(m.id)} &nbsp; / &nbsp; ${safe(m.title)}</small><h2>${safe(l.title)}</h2>
- ${act('lesson',(S.reader?.[S.level]?tr('Resume lesson','Reprendre le cours'):tr('Start learning','Commencer le cours'))+' &nbsp; →',id,'go')}
- </div><div class="dial" style="--pct:${pct(n,ls.length)}%"><div><strong>${pct(n,ls.length)}%</strong>${n} / ${ls.length} ${tr('lessons','leçons')}</div></div></section>
- <div class="metricline"><span>${tr('Questions attempted','Questions traitées')} <b>${q.seen}/${q.total} · ${q.coverage}%</b></span><span>${tr('Accuracy','Réussite')} <b>${q.attempts?q.accuracy+'%':'—'}</b></span>${act('stats',tr('Full dashboard','Bilan détaillé')+' →')}</div>
- <div class="topline"><h2>${tr('Learning path','Parcours')}</h2>${act('catalog',tr('Search all lessons','Rechercher un cours'))}</div>
- ${ls.some(l=>S.bookmarks?.[l.id]||S.notes?.[l.id])?`<details class="saved"><summary>★ ${tr('Saved lessons & notes','Favoris et notes')}</summary>${ls.filter(l=>S.bookmarks?.[l.id]||S.notes?.[l.id]).map(l=>act('lesson',safe(l.title),l.id)).join('')}</details>`:''}
- ${outcomeIndex()}${referenceGuide()}${bookIndex(currentList())}<div class="studygrid">${ms.map((m,i)=>{
+ <div><span class="kicker">${S.reader?.[S.level]?'Pick up where you left off':'Start the course'}</span><small>${safe(m.id)} · ${safe(m.title)} · ${safe(l.topic)}</small><h2>${safe(l.title)}</h2>
+ ${act('lesson',(S.reader?.[S.level]?'Resume lesson':'Start learning')+' &nbsp; →',id,'go')}
+ </div><div class="dial" style="--pct:${pct(n,ls.length)}%" role="img" aria-label="${pct(n,ls.length)}% of lessons studied"><div><strong>${pct(n,ls.length)}%</strong>${n} / ${ls.length} lessons</div></div></section>
+ <div class="kpis">
+ <div class="kpi"><span>Overall progress</span><strong>${pct(n,ls.length)}%</strong>${bar(pct(n,ls.length))}</div>
+ <div class="kpi"><span>Lessons completed</span><strong>${n} <em>/ ${ls.length}</em></strong><small>${ls.length-n} to study</small></div>
+ <div class="kpi"><span>Question accuracy</span><strong>${q.attempts?q.accuracy+'%':'—'}</strong><small>${q.attempts} answers</small></div>
+ <div class="kpi"><span>Questions attempted</span><strong>${q.seen} <em>/ ${q.total}</em></strong><small>${missed} to review</small></div>
+ </div>
+ <div class="cols">
+ <section class="panel"><h2>Weak points</h2>${weak.length?`<div class="weak">${weak.map(({l,s})=>`<button data-learn="lesson" data-value="${safe(l.id)}"><span class="wrow"><span>${safe(l.topic)} · ${safe(l.title)}</span><b class="${s.accuracy<50?'text-bad':''}">${s.accuracy}%</b></span><span class="bar ${tone(s.accuracy)}"><span style="width:${s.accuracy}%"></span></span></button>`).join('')}</div>`:'<p class="muted">Answer a few questions: lessons with the lowest accuracy will appear here.</p>'}
+ <div class="actions">${missed?`<button class="primary" onclick="startPractice('','missed')">Rework my ${missed} mistakes</button>`:''}${act('stats','Full dashboard →')}</div></section>
+ <section class="panel"><h2>Recent mock exams</h2>${hist.length?hist.map((r,i)=>`<div class="res"><span>${E(D.exams[r.level]?.title||r.level)}<br><small>${when(r.date)}</small></span><span><b class="${r.pass?'text-good':'text-bad'}">${pct(r.correct,r.total)}%</b> <button onclick="showResult(S.history[${i}])">Review</button></span></div>`).join(''):'<p class="muted">No completed mock exam yet.</p>'}
+ <div class="actions"><button onclick="show('Mock exam')">Mock exam</button><button onclick="show('Practice')">Practice</button></div></section>
+ </div>
+ <section class="panel"><h2>Accuracy by module</h2><div class="phasebars">${ms.map(m=>{const s=stats(pool(m.id));return `<div class="pbar"><span>${E(m.id)} · ${E(m.title)}</span>${bar(s.attempts?s.accuracy:0)}<b>${s.attempts?s.accuracy+'%':'—'}</b></div>`}).join('')}</div><p class="muted" style="margin:12px 0 0">All-attempt accuracy on questions already practised. Mock pass rule: ≥65% overall and ≥50% in every module.</p></section>
+ ${log.length?`<section class="panel"><h2>Learning history</h2><ul class="timeline">${log.map(e=>`<li><time>${when(e.t)}</time><span>${safe(e.label)}</span></li>`).join('')}</ul></section>`:''}
+ <div class="topline"><h2>Learning path</h2>${act('catalog','Search all lessons')}</div>
+ ${ls.some(l=>S.bookmarks?.[l.id]||S.notes?.[l.id])?`<details class="saved" open><summary>★ Saved lessons & notes</summary><div class="outline">${ls.filter(l=>S.bookmarks?.[l.id]||S.notes?.[l.id]).map(l=>act('lesson','<span>'+safe(l.topic)+'</span><strong>'+safe(l.title)+'</strong>',l.id)).join('')}</div></details>`:''}
+ <div class="studygrid">${ms.map((m,i)=>{
  const r=countRead(m.lessons),a=m.lessons.find(l=>!S.read[l.id])||m.lessons[0],items=pool(m.id),b=stats(items);
- return `<section class="unit"><div class="unitmeta"><span>${String(i+1).padStart(2,'0')}</span><small>${french?safe(m.id):m.certificate?'Certificate · Diploma':'Diploma'}</small><small>${r}/${m.lessons.length}</small></div>
- <h3>${safe(m.title)}</h3>${bar(pct(r,m.lessons.length))}<small>${tr('Questions','QCM')} · ${b.seen}/${b.total} &nbsp; ${tr('Accuracy','Réussite')} · ${b.attempts?b.accuracy+'%':'—'}</small>
- <div>${act('lesson',tr('Study','Étudier')+' →',a.id,'solid')}${act('module',tr('Outline','Sommaire'),m.id)}${act('quiz','Quiz',m.id)}</div></section>`
- }).join('')}</div><p class="muted">${safe(D.notice)}</p></section>`;
+ return `<section class="unit"><div class="unitmeta"><span>${String(i+1).padStart(2,'0')}</span><small>${m.certificate?'Certificate · Diploma':'Diploma'}</small><small>${r}/${m.lessons.length}</small></div>
+ <h3>${safe(m.title)}</h3>${bar(pct(r,m.lessons.length))}<small>Questions · ${b.seen}/${b.total} &nbsp; Accuracy · ${b.attempts?b.accuracy+'%':'—'}</small>
+ <div>${act('lesson','Study →',a.id,'solid')}${act('module','Outline',m.id)}${act('quiz','Quiz',m.id)}</div></section>`
+ }).join('')}</div>
+ <div class="topline"><h2>Study another way</h2></div>${outcomeIndex()}${referenceGuide()}${bookIndex(currentList())}<p class="muted">${safe(D.notice)}</p></section>`;
 }
 function outline(ls,id){return ls.map(l=>act('lesson',`<span>${statusOf(l)||safe(l.id.split('-').pop())}</span> ${safe(l.title)}`,l.id,id===l.id?'here':'')).join('')}
 function findStudy(term){
@@ -231,41 +172,56 @@ function findStudy(term){
  const hits=m.lessons.filter(l=>terms.every(t=>norm(m.title+' '+JSON.stringify(l)+' '+(S.notes?.[l.id]||'')).includes(t)));
  return hits.length?`<details ${term.trim()?'open':''}><summary>${safe(m.title)} · ${hits.length}</summary>${outline(hits)}</details>`:''
  }).join('')||tr('No result at this level.','Aucun résultat à ce niveau.');
+ const gl=term.trim()?(D.glossary||[]).filter(g=>terms.every(t=>norm(g.term+' '+g.definition).includes(t))).slice(0,12):[];
+ if(gl.length)$('study-results').innerHTML+=`<div class="searchhits"><h3>Glossary · ${gl.length}</h3>${gl.map(g=>`<div class="gloss"><b>${safe(g.term)}</b><p>${safe(g.definition)}</p></div>`).join('')}</div>`;
 }
 function catalog(){
- page=bookPage;if(french)nav();else if($('nav').querySelectorAll)for(const button of $('nav').querySelectorAll('button'))button.classList.toggle('active',button.textContent===page);
+ page=bookPage;renderNav();
  root.innerHTML=`<div class="academy"><div class="topline"><h2>${tr('Course directory','Sommaire des cours')}</h2>${levelButtons()}</div><label>${tr('Search by concept, reference or note','Chercher une notion, une référence ou une note')}<input type="search" id="study-search" placeholder="${tr('e.g. 6.01, downtime','Ex. ANOVA, D03')}"></label>${outcomeIndex()}${referenceGuide()}${bookIndex(currentList())}<div class="outline" id="study-results"></div></div>`;
  findStudy('');window.scrollTo(0,0)
 }
 function reader(id){
  const ms=shelf(),ls=currentList(),l=ls.find(x=>x.id===id)||ls.find(x=>x.id===resumeId(ls)),m=ms.find(x=>x.lessons.includes(l)),i=ls.indexOf(l),j=m.lessons.indexOf(l),g=french?l:m.lessons.find(x=>x.topic===l.topic&&x.guide);
  const next=ls[i+1],prev=ls[i-1],items=pool().filter(q=>q.lesson===l.id),score=stats(items);
- page=bookPage;if(french)nav();else if($('nav').querySelectorAll)for(const button of $('nav').querySelectorAll('button'))button.classList.toggle('active',button.textContent===page);
- S.reader={...S.reader,[S.level]:l.id};save();
- const para=s=>`<p>${safe(s)}</p>`;
- const goal=french?`<section class="guide"><small>Objectif · ${safe(l.guide.method)}</small><b>${safe(l.guide.title)}</b>${para(l.guide.why)}</section>`:g?path(g):'';
- const check=(q,a)=>`<div class="challenge">${para(q)}<details><summary>${tr('Check your reasoning','Comparer mon raisonnement')}</summary>${para(a)}</details></div>`;
- const deep=(l.master||[]).map(t=>`<section><h3>${safe(t.title)}</h3>${t.body.map(para).join('')}<small>${safe(t.ref)}</small>${check(t.ask,t.answer)}</section>`).join('');
- const drills=(l.drills||[]).map(c=>`<h3>${safe(c.title)}</h3>${check(c.prompt,c.work)}<details><summary>${tr('Change the assumption','Modifier une hypothèse')}</summary>${para(c.change)}<a href="${safe(c.url)}" target="_blank" rel="noopener">${safe(c.label)}</a></details>`).join('');
- const paired=french?[]:m.lessons.filter(t=>t.topic===l.topic&&t.id!==l.id);
- const related=paired.length?'<h3>Same topic</h3>'+outline(paired):'';
+ page=bookPage;renderNav();setSession(false);
+ S.reader={...S.reader,[S.level]:l.id};logEvent('lesson','Lesson opened · '+l.topic+' '+l.title);save();
+ const para=s=>`<p>${safe(s)}</p>`,K=(ic,t)=>`<div class="k">${icon(ic,16)}${t}</div>`;
+ const goal=g?path(g):'';
+ const check=(q,a,label='Exercise')=>`<div class="challenge">${K('Pencil',label)}${para(q)}<details><summary>${tr('Check your reasoning','Comparer mon raisonnement')}</summary>${para(a)}</details></div>`;
+ const deep=(l.master||[]).map(t=>`<section><h3>${safe(t.title)}</h3>${t.body.map(para).join('')}<small>${safe(t.ref)}</small>${check(t.ask,t.answer,'Check')}</section>`).join('');
+ const drills=(l.drills||[]).map(c=>`<h3>${safe(c.title)}</h3>${check(c.prompt,c.work,'Drill')}<details class="opt"><summary>${tr('Change the assumption','Modifier une hypothèse')}</summary>${para(c.change)}<a href="${safe(c.url)}" target="_blank" rel="noopener">${safe(c.label)}</a></details>`).join('');
+ const paired=m.lessons.filter(t=>t.topic===l.topic&&t.id!==l.id);
+ const related=paired.length?'<h3>Same topic</h3><div class="outline">'+outline(paired)+'</div>':'';
+ const optional=(title,body)=>body?`<details class="opt"><summary>${title}<span class="tag optional">Optional</span></summary>${body}</details>`:'';
+ const fg=(window.LSS_FIGURES||{})[l.id],figure=fg?`<figure class="figure">${K('Chart','Diagram')}<b>${safe(fg.title)}</b><div class="figscroll" tabindex="0" aria-label="${safe(fg.title)}">${fg.svg}</div><figcaption>${safe(fg.caption)}</figcaption></figure>`:'';
  const sections=[
- [tr('Understand','Comprendre'),goal+lessonReadings(l)+(french?l.theory:[l.theory]).map(para).join('')+deep+interactive(l)+bookNotes(l)],
- [tr('Worked example','Exemple commenté'),`<div class="worked">${para(l.example)}</div>`+(french?'':`<h3>Exam trap</h3>${para(l.trap)}`+seminar(l))],
- [tr('Practise','À toi de jouer'),(french?check(l.exercise,l.solution)+'<h3>Cas de synthèse</h3>':'')+(l.workshop?'<h4>'+tr('Decision exercise','Mise en situation')+'</h4>'+check(l.workshop.prompt,l.workshop.solution):'')+(french?diagram(l):'')+drills+related+(french?'':`<details><summary>Module case · ${safe(m.case.title)}</summary>${check(m.case.scenario,m.case.solution)}</details>`)],
- [tr('Review','Réviser'),`<label>${tr('Explain the decision in your own words','Explique la méthode avec tes mots')}<textarea id="study-note" rows="4" placeholder="${tr('My notes…','Mes notes…')}">${safe(S.notes?.[l.id]||'')}</textarea></label><small>${tr('Notes are local and included in progress exports.','Notes locales incluses dans l’export de progression.')}</small><p>${score.seen}/${items.length} ${tr('questions attempted','QCM traités')} · ${score.attempts?score.accuracy+'%': '—'} ${tr('accuracy','de réussite')}</p>${act('test',tr('Test this lesson','QCM du chapitre'),l.id,'solid')}${act('done',S.read[l.id]?tr('✓ Studied · undo','✓ Étudié · annuler'):tr('Mark as studied','Marquer comme étudié'),l.id)}<p class="muted">${french?safe(l.refs):'IAM Syllabi v2.0 · '+safe(l.topic)+' · pp. '+safe(g?.pages||'see syllabus')} · ${act('refs',tr('Further reading','Sources'))}</p>`]
+ ['Understand',goal+lessonReadings(l)+[l.theory].map(para).join('')+figure+interactive(l)+optional('Going further · '+(l.master||[]).length,deep)+optional('Book studies · Anatomy v4 / GFMAM · '+(l.book||[]).length,bookNotes(l))],
+ ['Worked example',`<div class="worked">${K('Case','Professional example')}${para(l.example)}</div><div class="trapbox">${K('Warn','Exam trap')}${para(l.trap)}</div>`+seminar(l)],
+ ['Practise',(l.workshop?'<h4>Decision exercise</h4>'+check(l.workshop.prompt,l.workshop.solution,'Case'):'')+drills+related+`<details class="opt"><summary>Module case · ${safe(m.case.title)}</summary>${check(m.case.scenario,m.case.solution,'Case study')}</details>`],
+ ['Review',`<div class="recap">${K('Book','Consolidate')}<label>Explain the decision in your own words<textarea id="study-note" rows="4" placeholder="My notes…">${safe(S.notes?.[l.id]||'')}</textarea></label><small>Notes are local and included in progress exports.</small><p>${score.seen}/${items.length} questions attempted · ${score.attempts?score.accuracy+'%': '—'} accuracy</p><div class="actions">${act('test','Test this lesson',l.id,'solid')}${act('done',S.read[l.id]?'✓ Studied · undo':'Mark as studied',l.id)}</div><p class="muted">IAM Syllabi v2.0 · ${safe(l.topic)} · pp. ${safe(g?.pages||'see syllabus')} · ${act('refs','Further reading')}</p></div>`]
  ];
  root.innerHTML=`<div class="academy frame"><aside>
- ${act('catalog','☰ &nbsp; '+tr('All modules','Toutes les phases'))}
- <details class="side" ${typeof window.matchMedia==='function'&&window.matchMedia('(min-width: 860px)').matches?'open':''}><summary>${safe(m.title)} · ${countRead(m.lessons)}/${m.lessons.length}</summary>
+ ${act('catalog','☰ &nbsp; All modules')}
+ <details class="side" ${typeof window.matchMedia==='function'&&window.matchMedia('(min-width: 900px)').matches?'open':''}><summary>${safe(m.id)} · ${countRead(m.lessons)}/${m.lessons.length}</summary>
  <div class="outline">${outline(m.lessons,l.id)}</div></details>
  </aside><article id="paper" class="${S.large?'large':''}">
- <div class="topline"><small>${safe(l.id)} · ${tr('Lesson','Leçon')} ${j+1}/${m.lessons.length} · ${french?(l.level==='Y'?'Yellow + Green':'Green'):safe(l.level)}</small>
- <div>${act('size','Aa',l.id)}${act('star',S.bookmarks?.[l.id]?'★ '+tr('Saved','Favori'):'☆ '+tr('Save','Favori'),l.id)}</div></div>
- <h1>${safe(l.title)}</h1><div class="stages">${sections.map(([title],n)=>act('jump',(n+1)+' · '+title,n)).join('')}</div>
- ${sections.map(([title,s],n)=>`<section class="topic" id="step-${n}"><h2>${title}</h2>${s}</section>`).join('')}
- <div class="topline">${prev?act('lesson','← '+tr('Previous','Précédent'),prev.id):''}${next?act('lesson',tr('Next lesson','Leçon suivante')+' →',next.id,'solid'):act('stats',tr('Review progress','Voir le bilan'))}</div></article></div>`;
- window.scrollTo(0,0)
+ <header class="lessonhead"><div class="badges"><span class="tag">Exam syllabus</span><span class="tag ${l.level==='Core'?'lvl-g':'lvl-y'}">${l.level==='Core'?'Core · Certificate + Diploma':E(l.level)+' only'}</span><span class="tag mono">Topic ${safe(l.topic)}</span></div>
+ <h1>${safe(l.title)}</h1><p class="meta">${safe(l.id)} · Lesson ${j+1}/${m.lessons.length} · ${safe(m.title)} · ${items.length} questions${S.read[l.id]?' · ✓ Studied':''}</p>
+ <div class="bar" role="progressbar" aria-label="Position in module" aria-valuenow="${pct(j+1,m.lessons.length)}" aria-valuemin="0" aria-valuemax="100"><span style="width:${pct(j+1,m.lessons.length)}%"></span></div>
+ <div class="lessontools">${act('size','Aa',l.id,S.large?'on':'')}${act('star',S.bookmarks?.[l.id]?'★ Saved':'☆ Save',l.id,S.bookmarks?.[l.id]?'on':'')}${act('test','Quiz · '+items.length,l.id)}</div></header>
+ <nav class="stages" aria-label="Lesson outline">${sections.map(([title],n)=>act('jump',(n+1)+' · '+title,n)).join('')}</nav>
+ ${sections.map(([title,s],n)=>`<section class="topic" id="step-${n}"><h2><span>${n+1}</span>${title}</h2>${s}</section>`).join('')}
+ <nav class="lessonnav" aria-label="Lessons">${prev?act('lesson','<small>← Previous</small>'+safe(prev.topic+' · '+prev.title),prev.id):'<span></span>'}${next?act('lesson','<small>Next lesson →</small>'+safe(next.topic+' · '+next.title),next.id,'solid'):act('stats','Review progress','','solid')}</nav></article>
+ <nav class="toc" aria-label="Lesson outline"><div class="sidehead">In this lesson</div>${sections.map(([title],n)=>act('jump',title,n,n===0?'on':'')).join('')}</nav></div>`;
+ window.scrollTo(0,0);watchToc()
+}
+let tocObserver=null;
+function watchToc(){
+ if(typeof IntersectionObserver!=='function'||!document.querySelectorAll)return;
+ tocObserver?.disconnect();
+ const btns=[...document.querySelectorAll('.toc button')];
+ tocObserver=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const n=e.target.id.split('-')[1];btns.forEach(b=>b.classList.toggle('on',b.dataset.value===n))}},{rootMargin:'0px 0px -70% 0px'});
+ document.querySelectorAll('#paper .topic').forEach(t=>tocObserver.observe(t));
 }
 root.addEventListener('input',e=>{
  if(e.target.id==='whatif')$('projection').innerHTML=readModel(e.target.dataset.model,Number(e.target.value));
@@ -279,7 +235,7 @@ root.addEventListener('click',e=>{
  case 'book':{
    const [id,n]=v.split(':');reader(id);
    const target=$('reading-'+id+'-'+n);
-   if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
+   if(target){const box=target.closest?.('details');if(box)box.open=true;target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
    break;
  }
  case 'lesson':reader(v);break;
@@ -291,14 +247,14 @@ root.addEventListener('click',e=>{
  case 'stats':dashboard();window.scrollTo(0,0);break;
  case 'refs':show('Sources');break;
  case 'jump':$('step-'+v).scrollIntoView({block:'start'});break;
- case 'size':S.large=!S.large;$('paper').classList.toggle('large',S.large);save();break;
- case 'star':S.bookmarks={...S.bookmarks,[v]:!S.bookmarks?.[v]};save();b.textContent=S.bookmarks[v]?'★ '+tr('Saved','Favori'):'☆ '+tr('Save','Favori');break;
- case 'done':S.read[v]=!S.read[v];save();reader(v);$('step-3').scrollIntoView({block:'start'});break;
+ case 'size':S.large=!S.large;$('paper').classList.toggle('large',S.large);b.classList?.toggle('on',S.large);save();break;
+ case 'star':S.bookmarks={...S.bookmarks,[v]:!S.bookmarks?.[v]};save();b.textContent=S.bookmarks[v]?'★ Saved':'☆ Save';b.classList?.toggle('on',!!S.bookmarks[v]);break;
+ case 'done':S.read[v]=!S.read[v];if(S.read[v])logEvent('done','Lesson completed · '+v);save();reader(v);$('step-3').scrollIntoView({block:'start'});break;
  }
 });
 function lessonReadings(l){
  if(!l.book?.length)return '';
- return '<div class="outline">'+l.book.map((b,j)=>act('book','<span>↘</span><strong>'+safe(b.title)+'</strong>',l.id+':'+j)).join('')+'</div>';
+ return '<div class="readlinks"><div class="k">'+icon('Book',16)+'Linked book studies</div><div class="outline">'+l.book.map((b,j)=>act('book','<span>↘</span><strong>'+safe(b.title)+'</strong>',l.id+':'+j)).join('')+'</div></div>';
 }
 function bookNotes(l){
  if(!l.book)return '';
@@ -358,8 +314,12 @@ function readModel(id,x){
 }
 function interactive(l){
  const a=models[l.id];if(!a)return '';
- return `<div class="try"><small>${tr('Explore the assumptions','Faire varier les hypothèses')}</small><label>${a[0]}<input id="whatif" data-model="${l.id}" type="range" min="${a[2]}" max="${a[3]}" step="${a[5]}" value="${a[4]}"></label><output id="projection" aria-live="polite">${readModel(l.id,a[4])}</output></div>`
+ return `<div class="try"><div class="k">${icon('Sliders',16)}Explore the assumptions</div><label>${a[0]}<input id="whatif" data-model="${l.id}" type="range" min="${a[2]}" max="${a[3]}" step="${a[5]}" value="${a[4]}"></label><output id="projection" aria-live="polite">${readModel(l.id,a[4])}</output></div>`
 }
 
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+document.addEventListener('click',e=>{const t=e.target;if(!t?.closest)return;if(t.id==='more-sheet')closeSheet();if(t.closest('[data-theme-toggle]'))toggleTheme();if(t.closest('[data-open-search]')){globalSearch('');$('study-search')?.focus?.()}});
+document.addEventListener('submit',e=>{if(e.target?.matches?.('[data-search]')){e.preventDefault();globalSearch($('global-search').value)}});
+$('global-search')?.addEventListener?.('input',e=>globalSearch(e.target.value));
 show('Home');
 </script></body></html>
