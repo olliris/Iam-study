@@ -1,6 +1,6 @@
 # Asset Management Study Lab — IAM Certificate & Diploma
 
-## 4.4 · 18 December 2026 · [Study application](https://olliris.github.io/Iam-study/)
+## 4.5 · 18 December 2026 · [Study application](https://olliris.github.io/Iam-study/)
 
 [SYLLABUS.csv](SYLLABUS.csv) records the source pages, study evidence, lessons and a reviewed question for each numbered topic. Certificate 27/27 and Diploma 58/58 including the Certificate topics. 57 additional topics were checked against the descriptions in [IAM Qualifications Syllabi v2.0](https://www.theiam.org/media/1387/iam-qualifications-syllabi-ver-20.pdf). The 100% figure measures coverage of those numbered outcomes with explanation, application and feedback. It does not certify mastery, equivalence to live examination questions or exhaustive coverage of the books. Module 6 uses decision scenarios for the published headings. The hypothetical cases are teaching choices.
 
@@ -8,7 +8,9 @@
 
 **Review boundary** · [MANUAL.csv](MANUAL.csv) remains a reading map. Resume full-text comparison at Anatomy §7.2.1 and Landscape §1.1. The complete [SSG collection](https://theiam.org/knowledge-library/subject-specific-guidelines-ssg/) and licensed ISO 55000:2024, 55001:2024 and 55002:2018 texts were not available for verifying every normative statement, exception or application detail. The [ISO/TC 251 changes](https://committee.iso.org/sites/tc251/home/projects/published/iso-55001.html) are a summary. Targeted reading of [Pathway v3.0 §§4.3.1–2](https://theiam.org/media/9185/iam-the-pathway-to-excellence-2026-v30-final.pdf), [Competences v3 part 1, unit 5.1](https://theiam.org/media/3487/iam-competences-framework-v3-2014-part-1.pdf) and [part 2 §2.5](https://theiam.org/media/3488/iam-competences-framework-v3-2014-part-2.pdf) is not a full-text review.
 
-**Questions** · [QUESTIONS.csv](QUESTIONS.csv) · 196/480 individually checked including 186 this round. 284 pending, beginning with M4-Q001. All original question IDs and correct indices retained.
+**Questions** · [QUESTIONS.csv](QUESTIONS.csv) · 480/480 individually checked including 470 this round. All recorded items have option-level feedback. All original question IDs and correct indices retained.
+
+**Second pass** · The first 477 questions and the three additions are individually logged. Corrected mismatched scenarios and time horizons, including Case-M1-D03, Case-M1-D05 and Case-M12-D02. Distinguished record completeness from validity and tested each response and score independently of display order. Review status is internal, without external psychometric calibration.
 
 **Tests** · audit_check.py, check_math.py and node qa.cjs verify fingerprints, course and embedded data, study links, reviewed option feedback, scoring, exam timing and local backup in a simulated browser. No physical iOS run. Older reports below use historical counts.
 

@@ -218,3 +218,90 @@ def verify_iam3_bank():
     assert round(10000+2000/1.05+1000/1.05**2)==12812
 verify_iam3_bank()
 
+
+def _iam45_arithmetic():
+    from fractions import Fraction as F
+    from math import isclose
+    losses=[(100000,5),(80000,10),(40000,20),(250000,4),(60000,15),(50000,8)]
+    assert [F(a*p,100)for a,p in losses]==[5000,8000,8000,10000,9000,4000]
+    periods=[(30,8),(50,12),(16,6),(40,10),(90,25),(25,7)]
+    assert [round(100*F(a,b))for a,b in periods]==[375,417,267,400,360,357]
+    receipts=[(11000,1,10),(15000,2,5),(20000,3,4),(12000,4,6),(18000,2,8),(5000,5,3)]
+    assert [round(a*F(100,100+r)**n)for a,n,r in receipts]==[10000,13605,17780,9505,15432,4313]
+    assert 12000-5000-4000==3000 and 33000*F(100,110)-30000==0
+    assert 150*(60-50)==1500 and 150*60-200*50==-1000
+    assert F(10,100)*F(25,100)==F(25,1000)
+    assert round(100*(55*F(10,11)+55*F(10,11)**2-100))==-455
+    assert (110-100)*50==500 and 110*55-100*50==1050 and 110*(55-50)==550
+    assert 100*80-3000==5000 and 30+max(70,90)+20==140 and 121*F(10,11)**2==100
+_iam45_arithmetic()
+print('IAM modules 4 and 5 question checks passed')
+
+
+def _check_m11_m12():
+    from math import ceil,sqrt
+    assert (80+100+120)/3==100 and 50*.90==45
+    assert [ceil(d/(r*p/100))for d,r,p in [(1400,600,80),(1200,400,90),(2500,1000,85),(400,250,80),(3200,800,90),(1100,500,95)]]==[3,4,3,2,5,3]
+    assert round(sqrt((10**2+20**2+30**2)/3),1)==21.6 and round(20/3,2)==6.67
+    assert 100/2-max(0,(100-60)/2)==30
+    assert 1050/1.05==1000 and 3*70+40==250 and 21000/3==7000
+    assert [round(c/sum((1+r/100)**(-t)for t in range(1,n+1)))for c,n,r in [(60000,5,5),(80000,8,5),(40000,4,4),(100000,10,6),(35000,6,3),(75000,7,7)]]==[13858,12378,11020,13587,6461,13916]
+    assert .6*(60-80)+.4*(90-40)==8 and round(100*40/70,2)==57.14
+_check_m11_m12()
+
+
+def _module6_decision_checks():
+    from fractions import Fraction as F
+    from itertools import combinations
+    assert 90-50==40 and 100-8-15==77
+    assert 3*(120-70-30)==60
+    # Positive discount factors strictly reduce each of the three receipts.
+    for rate in [F(1,1000),F(5,100),F(2,1)]:
+        assert sum(20/(1+rate)**t for t in (1,2,3)) < 60
+    costs={'A':6,'B':5,'C':5}
+    assert [p for n in range(1,4) for p in combinations(costs,n) if 'A' in p and sum(costs[x]for x in p)<=10]==[('A',)]
+    assert 8000*F(1,10)-500==300
+    assert 32+18-9-3==38 and 30-(4+14+5)-3==4
+    assert F(5,100)+F(95,100)*F(20,100)**2==F(88,1000)
+    assert 32-(18-4)==18<2000*F(1,100)
+    cash=100*80-2000
+    assert [round(sum(value*F(10,11)**t for t in [1,2])-10000)for value in (cash,8000,22000)]==[413,3884,28182]
+    assert 30+50<=80<60+30 and 58-12-42==4
+    assert (75+5*2)*2-75*2==20
+    assert 100-(62+8*5+3-9)==4
+    assert F(9,2000)/F(15,5000)==F(3,2)
+    assert 240-(18+15-6)==213 and (90-30)/10-(3+1)==2
+_module6_decision_checks()
+print('IAM module 6 decision cases, thresholds and risk calculations OK')
+
+
+# IAM modules 7 and 8. Independent cross-checks for each worked result.
+def check_iam_m78_calculations():
+    from fractions import Fraction
+    assert Fraction(100,125)==Fraction(80,100)
+    assert 95-50==45 and round(50/95*100,2)==52.63
+    assert 970/1000==.97 and round(900/970*100,2)==92.78
+    assert (2+4+5+9)/4==5
+    for (u,r),ans in zip([(120,8),(80,20),(200,10),(250,25),(90,10),(60,15),(400,20),(150,5)],[93.75,80,95.24,90.91,90,80,95.24,96.77],strict=True):
+        assert round(100/(1+r/u),2)==ans
+    for (a,b),ans in zip([(108,120),(60,75),(186,200),(225,250),(72,90),(152,160)],[90,80,93,90,80,95],strict=True):
+        assert 100*(b-a)/b==100-ans
+    assert 2*60-100==20 and 900/(900+30+70)==.90
+    assert 3*(12000-8000)-15000==-3000 and 1000-980==20
+    assert 12000/4000==3 and 15000/6000==2.5 and 12<=13<15
+    assert (900+20)/1000==.92 and min(24,8,10)==8
+    assert 3+12+4-18==1 and round(12*10000/(15*6000),2)==1.33
+    assert round(100*.90**10)==35 and 6*1600*.75-7000==200
+    assert round(5000/(50+2+8),2)==83.33
+check_iam_m78_calculations()
+
+
+def _check_m9_m10():
+    from fractions import Fraction
+    assert 60/12==5 and 8*12-60==36
+    before, after=Fraction(4,200),Fraction(6,600)
+    assert (before-after)/before==Fraction(1,2)
+    assert min(40,31)-24==7 and 40-31==9 and 40-24==16
+    assert 2*Fraction(1,4)==Fraction(1,2)
+_check_m9_m10()
+
