@@ -27,6 +27,9 @@ function boot(){
 }
 (async()=>{
  let ev=boot();
+ if(!lean){
+  ev('assert.equal(guidedUnits.length,135);assert.equal(new Set(guidedUnits.map(u=>u.id)).size,135);assert(D.modules.flatMap(m=>m.lessons).every(l=>guidedById[l.id]&&IAM_GUIDED_INTROS[l.topic]));show("Guided");assert(root.innerHTML.includes("0/135"));guidedRender("F01",2);guidedAction("answer","F01:0");guidedAction("done","F01");assert(!guidedDone("F01"));guidedAction("answer","F01:1");guidedAction("done","F01");assert(guidedDone("F01"));assert.equal(guidedNext().id,"F02");for(const l of Object.values(guidedLessons)){reader(l.id);assert(root.innerHTML.includes("Revenir au parcours guidé"));guidedPages(l.id).forEach((p,i)=>{guidedRender(l.id,i);assert(root.innerHTML.includes(E(p[0])))})}guidedRender("M1-L01",guidedPages("M1-L01").length-1);guidedAction("done","M1-L01");assert(!guidedDone("M1-L01"));guidedAction("quiz","M1-L01");assert(S.session.ids.every(id=>qm[id].lesson==="M1-L01"));for(let id of S.session.ids)record(id,true);S.session=null;guidedAction("done","M1-L01");assert(guidedDone("M1-L01"));assert(S.read["M1-L01"]);guidedAction("certificate");assert.equal(S.level,"certificate");guidedAction("quiz","M7-L01");assert.equal(S.level,"diploma");assert(S.session.ids.every(id=>qm[id].lesson==="M7-L01"));S=fresh();save();show("Home")');
+ }
  for(const level of lean?["Y","G"]:["certificate","diploma"]){
   ev('setLevel("'+level+'");catalog();findStudy("a");dashboard();home();assert(root.innerHTML.includes("launch"))');
   const paths=ev('outcomeIndex()');
